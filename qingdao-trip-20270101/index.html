@@ -1,0 +1,3093 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>青岛冬日 8 小时跨湾速游攻略｜2027 年 1 月 1 日（元旦）</title>
+<meta name="description" content="2027年1月1日元旦：11:10抵达青岛站，19:51红岛站乘车21:30到威海。含交互路线图、实景图集、美食与景点好差评、地铁换乘、天气分析、预算与清单。" />
+<style>
+  :root {
+    --bg: #f6f3ed;
+    --bg-alt: #efeae0;
+    --surface: #ffffff;
+    --surface-soft: #faf8f4;
+    --ink: #1a242c;
+    --ink-2: #435361;
+    --ink-3: #6c7b88;
+    --line: #e4ddd0;
+    --sea: #0d4f6c;
+    --sea-deep: #09354a;
+    --sea-soft: #e6f0f4;
+    --tile: #c84b31;
+    --tile-soft: #f9ebe7;
+    --good: #1f7a52;
+    --good-soft: #e8f5ee;
+    --warn: #b4690e;
+    --warn-soft: #fdf3e3;
+    --bad: #b42334;
+    --bad-soft: #fdecee;
+    /* Official Qingdao Metro colors */
+    --m1: #EAAA00;
+    --m3: #0057B8;
+    --m8: #DF1995;
+    --taxi: #475569;
+    --radius: 16px;
+    --radius-sm: 10px;
+    --shadow: 0 8px 28px rgba(15, 35, 50, 0.06);
+    --shadow-lg: 0 18px 48px rgba(15, 35, 50, 0.14);
+    --maxw: 1220px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--sea); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img { display: block; max-width: 100%; }
+  button { font-family: inherit; cursor: pointer; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    min-height: 540px;
+    display: flex;
+    align-items: flex-end;
+    color: #fff;
+    overflow: hidden;
+    background: var(--sea-deep);
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+    filter: saturate(1.06) brightness(0.84);
+    transform: scale(1.02);
+  }
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, rgba(9,32,46,0.52) 0%, rgba(9,32,46,0.28) 38%, rgba(9,32,46,0.88) 100%),
+      linear-gradient(90deg, rgba(9,32,46,0.62) 0%, rgba(9,32,46,0.12) 65%);
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    min-width: 0;
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 56px 24px 42px;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.16);
+    border: 1px solid rgba(255,255,255,0.28);
+    backdrop-filter: blur(10px);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    margin-bottom: 16px;
+  }
+  .hero-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #ff8e6b;
+    box-shadow: 0 0 0 4px rgba(255,142,107,0.28);
+  }
+  .hero h1 {
+    margin: 0 0 12px;
+    font-size: clamp(32px, 5vw, 56px);
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.3);
+  }
+  .hero-sub {
+    margin: 0 0 24px;
+    max-width: 720px;
+    font-size: clamp(15px, 1.7vw, 18px);
+    color: rgba(255,255,255,0.92);
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 880px;
+    margin-bottom: 24px;
+  }
+  .kpi {
+    padding: 13px 16px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.22);
+    backdrop-filter: blur(12px);
+  }
+  .kpi-label { font-size: 12px; color: rgba(255,255,255,0.78); margin-bottom: 2px; }
+  .kpi-val { font-size: 20px; font-weight: 800; letter-spacing: -0.01em; }
+  .kpi-sub { font-size: 11px; color: rgba(255,255,255,0.76); margin-top: 2px; }
+
+  .route-switcher-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .route-pill-group {
+    display: inline-flex;
+    background: rgba(12,28,39,0.58);
+    border: 1px solid rgba(255,255,255,0.24);
+    border-radius: 999px;
+    padding: 4px;
+    backdrop-filter: blur(10px);
+  }
+  .route-pill {
+    border: 0;
+    background: transparent;
+    color: rgba(255,255,255,0.84);
+    padding: 9px 18px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 650;
+    transition: all 0.2s ease;
+  }
+  .route-pill.active {
+    background: #ffffff;
+    color: var(--sea-deep);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+  }
+  .hero-action {
+    border: 1px solid rgba(255,255,255,0.35);
+    background: rgba(200,75,49,0.92);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 650;
+    transition: background 0.2s;
+  }
+  .hero-action:hover { background: #b23f27; text-decoration: none; }
+  .hero-credit {
+    position: absolute;
+    right: 16px;
+    bottom: 12px;
+    z-index: 3;
+    font-size: 11px;
+    color: rgba(255,255,255,0.68);
+  }
+  .hero-credit a { color: rgba(255,255,255,0.86); }
+
+  /* STICKY NAV */
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(246, 243, 237, 0.92);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    height: 54px;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a {
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+    padding: 6px 11px;
+    border-radius: 999px;
+    transition: all 0.16s;
+  }
+  .nav-links a:hover, .nav-links a.active {
+    background: var(--sea-soft);
+    color: var(--sea);
+    text-decoration: none;
+  }
+  .nav-route-mini {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: var(--bg-alt);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px;
+    flex-shrink: 0;
+  }
+  .nav-route-mini button {
+    border: 0;
+    background: transparent;
+    color: var(--ink-2);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 11px;
+    border-radius: 999px;
+  }
+  .nav-route-mini button.active {
+    background: var(--sea);
+    color: #fff;
+  }
+
+  /* SECTIONS */
+  .wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  section {
+    padding: 52px 0 8px;
+    scroll-margin-top: 66px;
+  }
+  .sec-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+  .sec-kicker {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--tile);
+    margin-bottom: 4px;
+  }
+  .sec-head h2 {
+    margin: 0;
+    font-size: clamp(23px, 3vw, 31px);
+    line-height: 1.22;
+    letter-spacing: -0.02em;
+  }
+  .sec-desc {
+    margin: 4px 0 0;
+    color: var(--ink-2);
+    font-size: 14.5px;
+    max-width: 720px;
+  }
+
+  /* CARDS */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .pad { padding: 20px; }
+
+  /* TRANSPARENCY BANNER */
+  .source-banner {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 13px 16px;
+    margin-top: 22px;
+    border-radius: 12px;
+    background: #eef4f7;
+    border: 1px solid #cddde5;
+    font-size: 13px;
+    color: var(--ink-2);
+  }
+  .source-banner strong { color: var(--sea-deep); }
+
+  /* ALERT STRIP */
+  .alert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+  }
+  .alert-card {
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid transparent;
+  }
+  .alert-card.red { background: var(--bad-soft); border-color: #f3c4cb; }
+  .alert-card.amber { background: var(--warn-soft); border-color: #efd4a2; }
+  .alert-card.teal { background: var(--sea-soft); border-color: #c2dce7; }
+  .alert-title {
+    font-size: 14px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 5px;
+  }
+  .alert-card.red .alert-title { color: var(--bad); }
+  .alert-card.amber .alert-title { color: var(--warn); }
+  .alert-card.teal .alert-title { color: var(--sea); }
+  .alert-card p { margin: 0; font-size: 13.2px; color: var(--ink-2); }
+
+  /* WEATHER + LUGGAGE */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 18px;
+    margin-top: 18px;
+  }
+  .weather-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .temp-big {
+    font-size: 38px;
+    font-weight: 800;
+    color: var(--sea-deep);
+    line-height: 1;
+  }
+  .weather-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    color: var(--ink-2);
+  }
+  .tag.sea { background: var(--sea-soft); border-color: #c6dce6; color: var(--sea); }
+  .tag.tile { background: var(--tile-soft); border-color: #ecc5bb; color: var(--tile); }
+  .tag.good { background: var(--good-soft); border-color: #b7dec9; color: var(--good); }
+  .tag.bad { background: var(--bad-soft); border-color: #f0c0c7; color: var(--bad); }
+  .tag.warn { background: var(--warn-soft); border-color: #edd09a; color: var(--warn); }
+
+  .spark-box {
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px 8px;
+  }
+  .spark-caption {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--ink-3);
+    margin-bottom: 6px;
+  }
+
+  .luggage-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.2px;
+    margin-top: 8px;
+  }
+  .luggage-table th, .luggage-table td {
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  .luggage-table th:nth-child(1), .luggage-table td:nth-child(1) { width: 22%; white-space: nowrap; }
+  .luggage-table th:nth-child(2), .luggage-table td:nth-child(2) { width: 20%; white-space: nowrap; }
+  .luggage-table .tag { white-space: nowrap; }
+  .luggage-table th { font-size: 12px; color: var(--ink-3); font-weight: 700; }
+  .luggage-table tr:last-child td { border-bottom: 0; }
+
+  .planb-box {
+    margin-top: 18px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .planb-toggle {
+    width: 100%;
+    border: 0;
+    background: var(--surface-soft);
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14.5px;
+    font-weight: 750;
+    color: var(--sea-deep);
+  }
+  .planb-body {
+    display: none;
+    padding: 16px 20px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 13.8px;
+    color: var(--ink-2);
+  }
+  .planb-box.open .planb-body { display: block; }
+
+  /* INTERACTIVE MAP */
+  .map-shell {
+    overflow: hidden;
+  }
+  .map-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 18px;
+    background: var(--surface-soft);
+    border-bottom: 1px solid var(--line);
+  }
+  .map-tabs { display: inline-flex; gap: 6px; }
+  .map-tab {
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink-2);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .map-tab.active {
+    background: var(--sea);
+    color: #fff;
+    border-color: var(--sea);
+  }
+  .map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--ink-2);
+    align-items: center;
+  }
+  .leg-item { display: inline-flex; align-items: center; gap: 5px; }
+  .leg-line { width: 18px; height: 4px; border-radius: 3px; display: inline-block; }
+  .leg-dash { width: 18px; height: 0; border-top: 3px dashed var(--taxi); display: inline-block; }
+
+  .map-grid {
+    display: grid;
+    grid-template-columns: 1.65fr 1fr;
+    min-height: 430px;
+  }
+  .map-stage {
+    position: relative;
+    background: #dcebf2;
+    overflow: hidden;
+  }
+  .map-svg {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    display: block;
+  }
+  .map-svg.hidden { display: none; }
+  .map-pin { cursor: pointer; transition: transform 0.15s ease; transform-box: fill-box; transform-origin: center; }
+  .map-pin:hover { transform: scale(1.16); }
+  .map-pin.selected circle.pin-bg { stroke: #111827; stroke-width: 3; }
+  .dimmed { opacity: 0.22; }
+  .route-active-glow { filter: drop-shadow(0 0 4px rgba(13,79,108,0.35)); }
+
+  .map-badge-floating {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(13,79,108,0.16);
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--sea-deep);
+  }
+  .map-scale-note {
+    position: absolute;
+    right: 12px;
+    bottom: 10px;
+    font-size: 10.5px;
+    color: #365263;
+    background: rgba(255,255,255,0.78);
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+
+  .map-inspector {
+    border-left: 1px solid var(--line);
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+  }
+  .insp-img-wrap {
+    position: relative;
+    height: 190px;
+    background: var(--bg-alt);
+    overflow: hidden;
+  }
+  .insp-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: zoom-in;
+  }
+  .insp-noimg {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    text-align: center;
+    background: linear-gradient(135deg, #e7eff3, #f3e8e2);
+    color: var(--sea-deep);
+    font-size: 13px;
+  }
+  .insp-body { padding: 16px 18px 18px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+  .insp-time { font-size: 12px; font-weight: 800; color: var(--tile); }
+  .insp-title { margin: 0; font-size: 19px; line-height: 1.25; }
+  .insp-desc { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .insp-mini-list { margin: 0; padding-left: 16px; font-size: 12.8px; color: var(--ink-2); }
+  .insp-actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; padding-top: 6px; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    padding: 7px 12px;
+    border-radius: 9px;
+    font-size: 12.5px;
+    font-weight: 650;
+    transition: all 0.16s;
+  }
+  .btn:hover { background: var(--bg); border-color: #c8bfae; text-decoration: none; }
+  .btn.primary { background: var(--sea); color: #fff; border-color: var(--sea); }
+  .btn.primary:hover { background: var(--sea-deep); }
+  .btn.xhs { background: #ff2442; color: #fff; border-color: #ff2442; }
+  .btn.xhs:hover { background: #e01b37; }
+
+  .metro-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    padding: 14px 18px;
+    background: var(--surface-soft);
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+  }
+  .metro-pill {
+    display: inline-block;
+    padding: 1px 7px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 800;
+    font-size: 11px;
+    margin-right: 4px;
+  }
+  .mp-1 { background: #d49800; }
+  .mp-3 { background: var(--m3); }
+  .mp-8 { background: var(--m8); }
+
+  /* TIMELINE */
+  .timeline-summary-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .tl-progress-wrap { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--ink-2); }
+  .progress-bar { width: 140px; height: 8px; border-radius: 999px; background: var(--bg-alt); overflow: hidden; }
+  .progress-fill { height: 100%; background: var(--good); width: 0%; transition: width 0.25s ease; }
+
+  .timeline { position: relative; display: flex; flex-direction: column; gap: 14px; }
+  .tl-item {
+    display: grid;
+    grid-template-columns: 118px 28px 1fr;
+    gap: 14px;
+    align-items: stretch;
+  }
+  .tl-time-col {
+    text-align: right;
+    padding-top: 16px;
+  }
+  .tl-time {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--sea-deep);
+    line-height: 1.2;
+  }
+  .tl-dur { font-size: 11.5px; color: var(--ink-3); margin-top: 3px; }
+  .tl-rail {
+    position: relative;
+    display: flex;
+    justify-content: center;
+  }
+  .tl-rail::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: -16px;
+    width: 2px;
+    background: var(--line);
+  }
+  .tl-item:last-child .tl-rail::before { bottom: 50%; }
+  .tl-dot {
+    position: relative;
+    z-index: 2;
+    margin-top: 18px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--sea);
+    border: 3px solid var(--bg);
+    box-shadow: 0 0 0 2px var(--sea);
+    transition: all 0.2s;
+  }
+  .tl-dot.food { background: var(--tile); box-shadow: 0 0 0 2px var(--tile); }
+  .tl-dot.transit { background: var(--m8); box-shadow: 0 0 0 2px var(--m8); }
+  .tl-dot.alert { background: var(--bad); box-shadow: 0 0 0 2px var(--bad); }
+  .tl-card {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    overflow: hidden;
+    transition: all 0.2s ease;
+  }
+  .tl-card.no-photo { grid-template-columns: 1fr; }
+  .tl-card.done { opacity: 0.66; }
+  .tl-thumb {
+    position: relative;
+    background: var(--bg-alt);
+    overflow: hidden;
+    height: 172px;
+  }
+  .tl-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: zoom-in;
+    transition: transform 0.35s ease;
+  }
+  .tl-thumb img:hover { transform: scale(1.05); }
+  .tl-thumb-cap {
+    position: absolute;
+    left: 8px; bottom: 8px;
+    background: rgba(10,24,34,0.68);
+    color: #fff;
+    font-size: 10.5px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    backdrop-filter: blur(4px);
+  }
+  .tl-body { padding: 15px 18px; }
+  .tl-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 6px;
+  }
+  .tl-title { margin: 0; font-size: 17px; font-weight: 800; line-height: 1.3; }
+  .tl-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: var(--ink-3);
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+  }
+  .tl-check input { accent-color: var(--good); width: 15px; height: 15px; cursor: pointer; }
+  .tl-desc { margin: 0 0 9px; font-size: 13.7px; color: var(--ink-2); }
+  .tl-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 9px; }
+  .tl-foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+  /* FOOD & SPOT REVIEW GRIDS */
+  .card-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .card-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .review-card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .rc-img {
+    position: relative;
+    height: 196px;
+    background: var(--bg-alt);
+    overflow: hidden;
+  }
+  .rc-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: zoom-in;
+    transition: transform 0.35s ease;
+  }
+  .rc-img img:hover { transform: scale(1.04); }
+  .rc-img-placeholder {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #0d4f6c 0%, #246a87 55%, #c84b31 120%);
+    color: #fff;
+  }
+  .rc-img-placeholder strong { font-size: 18px; margin-bottom: 6px; }
+  .rc-img-placeholder span { font-size: 12px; opacity: 0.88; }
+  .rc-badge {
+    position: absolute;
+    left: 12px; top: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 800;
+    color: #fff;
+    background: rgba(13,79,108,0.88);
+    backdrop-filter: blur(6px);
+  }
+  .rc-badge.pick { background: rgba(200,75,49,0.94); }
+  .rc-badge.warn { background: rgba(180,35,52,0.92); }
+  .rc-img-note {
+    position: absolute;
+    right: 8px; bottom: 8px;
+    font-size: 10.5px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(10,20,30,0.62);
+    color: rgba(255,255,255,0.92);
+  }
+  .rc-body {
+    padding: 16px 18px 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+  }
+  .rc-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .rc-title-row h3 { margin: 0; font-size: 18px; line-height: 1.25; }
+  .rc-price { font-size: 13px; font-weight: 800; color: var(--tile); white-space: nowrap; }
+  .rc-sub { font-size: 12.5px; color: var(--ink-3); margin-top: -6px; }
+  .pros-cons {
+    display: grid;
+    gap: 8px;
+    font-size: 13px;
+  }
+  .pc-block {
+    padding: 9px 11px;
+    border-radius: 10px;
+    line-height: 1.5;
+  }
+  .pc-block.pro { background: var(--good-soft); color: #194d36; border: 1px solid #c9e6d6; }
+  .pc-block.con { background: var(--bad-soft); color: #6e1a25; border: 1px solid #f4cfd5; }
+  .pc-label { font-weight: 800; margin-right: 4px; }
+  .pc-block ul { margin: 4px 0 0; padding-left: 17px; }
+  .rc-tip {
+    font-size: 12.6px;
+    color: var(--ink-2);
+    padding: 8px 10px;
+    border-left: 3px solid var(--sea);
+    background: var(--surface-soft);
+    border-radius: 0 8px 8px 0;
+  }
+  .rc-actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 7px; padding-top: 4px; }
+
+  .blacklist-box {
+    margin-top: 16px;
+    padding: 15px 18px;
+    border-radius: 14px;
+    background: var(--bad-soft);
+    border: 1px solid #f0c2c9;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13.5px;
+    color: #6b1622;
+  }
+
+  /* GALLERY */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+  }
+  .gal-item {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    background: var(--bg-alt);
+    cursor: zoom-in;
+    border: 1px solid var(--line);
+  }
+  .gal-item img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 0.35s ease;
+  }
+  .gal-item:hover img { transform: scale(1.06); }
+  .gal-cap {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 20px 10px 8px;
+    background: linear-gradient(transparent, rgba(8,22,34,0.82));
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  /* EVACUATION & WEIHAI */
+  .evac-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .evac-card {
+    padding: 18px 20px;
+    border: 2px solid var(--line);
+    transition: border-color 0.2s;
+  }
+  .evac-card.highlight { border-color: var(--sea); background: #fcfefe; }
+  .evac-card h3 { margin: 0 0 6px; font-size: 17px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .evac-card p, .evac-card li { font-size: 13.5px; color: var(--ink-2); }
+  .evac-card ol, .evac-card ul { margin: 8px 0 0; padding-left: 19px; }
+
+  .hub-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+  }
+  .hub-card { overflow: hidden; }
+  .hub-card img { width: 100%; height: 156px; object-fit: cover; cursor: zoom-in; }
+  .hub-body { padding: 15px 17px; font-size: 13.2px; color: var(--ink-2); }
+  .hub-body h4 { margin: 0 0 7px; font-size: 15.5px; color: var(--ink); }
+  .hub-body ul { margin: 0; padding-left: 17px; }
+
+  .weihai-banner {
+    margin-top: 18px;
+    padding: 18px 22px;
+    border-radius: 16px;
+    background: linear-gradient(125deg, #103247, #1c4e6b);
+    color: #fff;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 16px;
+    align-items: center;
+  }
+  .weihai-banner h3 { margin: 0 0 6px; font-size: 18px; }
+  .weihai-banner p { margin: 0; font-size: 13.6px; color: rgba(255,255,255,0.88); }
+
+  /* BUDGET + CHECKLIST */
+  .budget-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .ctrl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .ctrl-label { font-size: 13px; font-weight: 700; color: var(--ink-2); width: 78px; flex-shrink: 0; }
+  .seg-btn {
+    border: 1px solid var(--line);
+    background: var(--surface-soft);
+    color: var(--ink-2);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12.8px;
+    font-weight: 650;
+  }
+  .seg-btn.active { background: var(--sea); color: #fff; border-color: var(--sea); }
+  .budget-result {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .br-box {
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+  }
+  .br-box.main { background: var(--sea-soft); border-color: #bfd9e5; }
+  .br-k { font-size: 12px; color: var(--ink-3); }
+  .br-v { font-size: 28px; font-weight: 800; color: var(--sea-deep); line-height: 1.15; margin-top: 2px; }
+  .budget-bar {
+    height: 14px;
+    border-radius: 999px;
+    overflow: hidden;
+    display: flex;
+    background: var(--bg-alt);
+    margin: 10px 0 12px;
+  }
+  .b-seg { height: 100%; transition: width 0.25s ease; }
+  .budget-items { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .budget-items td { padding: 7px 4px; border-bottom: 1px dashed var(--line); }
+  .budget-items td:last-child { text-align: right; font-weight: 700; }
+
+  .cl-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .cl-group-title {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--sea);
+    margin: 12px 0 6px;
+    letter-spacing: 0.03em;
+  }
+  .cl-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 7px 8px;
+    border-radius: 9px;
+    font-size: 13.3px;
+    cursor: pointer;
+    transition: background 0.14s;
+  }
+  .cl-item:hover { background: var(--surface-soft); }
+  .cl-item input { margin-top: 4px; accent-color: var(--good); cursor: pointer; }
+  .cl-item.checked span { text-decoration: line-through; color: var(--ink-3); }
+
+  /* SOURCES & XHS */
+  .xhs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .xhs-link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 13px 15px;
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid #f2cfd5;
+    color: var(--ink);
+    transition: all 0.16s;
+  }
+  .xhs-link-card:hover {
+    text-decoration: none;
+    border-color: #ff2442;
+    background: #fff7f8;
+    transform: translateY(-1px);
+  }
+  .xhs-pill {
+    font-size: 11px;
+    font-weight: 800;
+    color: #fff;
+    background: #ff2442;
+    padding: 2px 8px;
+    border-radius: 999px;
+    flex-shrink: 0;
+  }
+  .phone-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .phone-card { padding: 13px 15px; font-size: 13px; }
+  .phone-card strong { display: block; margin-bottom: 3px; color: var(--sea-deep); }
+  .credits-details { margin-top: 16px; }
+  .credits-details summary {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 13.5px;
+    color: var(--sea);
+    padding: 10px 0;
+  }
+  .credits-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    color: var(--ink-2);
+  }
+  .credits-table th, .credits-table td {
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+  }
+
+  footer {
+    margin-top: 56px;
+    padding: 28px 24px 44px;
+    border-top: 1px solid var(--line);
+    background: var(--bg-alt);
+    text-align: center;
+    font-size: 12.8px;
+    color: var(--ink-3);
+  }
+
+  /* LIGHTBOX */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(8, 18, 26, 0.92);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .lightbox.open { display: flex; }
+  .lb-img {
+    max-width: min(1160px, 92vw);
+    max-height: 78vh;
+    border-radius: 10px;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+    object-fit: contain;
+  }
+  .lb-cap {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(255,255,255,0.92);
+    font-size: 13.5px;
+    background: rgba(0,0,0,0.55);
+    padding: 8px 16px;
+    border-radius: 999px;
+    max-width: 90vw;
+    text-align: center;
+  }
+  .lb-btn {
+    position: fixed;
+    border: 0;
+    background: rgba(255,255,255,0.16);
+    color: #fff;
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    font-size: 20px;
+    display: grid;
+    place-items: center;
+    backdrop-filter: blur(8px);
+  }
+  .lb-btn:hover { background: rgba(255,255,255,0.28); }
+  .lb-close { top: 20px; right: 20px; }
+  .lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+  .lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
+
+  /* TOAST */
+  .toast {
+    position: fixed;
+    bottom: 26px;
+    right: 24px;
+    z-index: 120;
+    background: #102a38;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: all 0.22s ease;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .map-grid { grid-template-columns: 1fr; }
+    .map-inspector { border-left: 0; border-top: 1px solid var(--line); }
+    .card-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .metro-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 820px) {
+    .hero-kpis, .alert-grid, .two-col, .evac-grid, .hub-grid, .xhs-grid, .phone-grid, .card-grid-2 {
+      grid-template-columns: 1fr;
+    }
+    .card-grid-3 { grid-template-columns: 1fr; }
+    .tl-item { grid-template-columns: 1fr; gap: 6px; }
+    .tl-time-col { text-align: left; padding-top: 0; display: flex; gap: 10px; align-items: baseline; }
+    .tl-rail { display: none; }
+    .tl-card { grid-template-columns: 1fr; }
+    .tl-thumb { height: 180px; }
+    .weihai-banner { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .nav-route-mini { display: none; }
+  }
+  @media (max-width: 600px) {
+    .hero { min-height: 490px; }
+    .hero-inner { padding: 32px 16px 28px; width: 100%; max-width: 100%; }
+    .hero-eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; width: 100%; font-size: 11.5px; line-height: 1.45; border-radius: 12px; padding: 7px 11px; }
+    .hero h1 { font-size: 30px; }
+    .hero-sub { font-size: 14px; }
+    .hero-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .kpi { padding: 10px 11px; min-width: 0; }
+    .kpi-val { font-size: 16.5px; }
+    .route-switcher-bar { width: 100%; min-width: 0; }
+    .route-pill-group { display: flex; flex-direction: column; width: 100%; border-radius: 14px; }
+    .route-pill { width: 100%; text-align: center; padding: 9px 10px; font-size: 12.5px; white-space: normal; }
+    .hero-action { width: 100%; text-align: center; }
+    .hero-credit { display: none; }
+    .wrap { padding: 0 14px; }
+    .nav-inner { padding: 0 12px; max-width: 100%; }
+  }
+
+  /* PRINT */
+  /* XHS LIVE NOTES SECTION */
+  .alert-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+  }
+  .xhs-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .xhs-filter-btn {
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink-2);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 650;
+    transition: all 0.16s;
+  }
+  .xhs-filter-btn.active {
+    background: #ff2442;
+    border-color: #ff2442;
+    color: #fff;
+  }
+  .xhs-live-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .xhs-note-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow);
+  }
+  .xhs-note-cover {
+    position: relative;
+    height: 220px;
+    background: var(--bg-alt);
+    overflow: hidden;
+  }
+  .xhs-note-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 26%;
+    cursor: zoom-in;
+    transition: transform 0.35s ease;
+  }
+  .xhs-note-cover img:hover { transform: scale(1.04); }
+  .xhs-cat-badge {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    background: rgba(255,36,66,0.92);
+    color: #fff;
+  }
+  .xhs-date-badge {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(12,26,38,0.72);
+    color: #fff;
+    backdrop-filter: blur(4px);
+  }
+  .xhs-note-body {
+    padding: 14px 16px 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+  }
+  .xhs-note-title {
+    margin: 0;
+    font-size: 15.5px;
+    font-weight: 800;
+    line-height: 1.35;
+    color: var(--ink);
+  }
+  .xhs-note-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--ink-3);
+  }
+  .xhs-note-excerpt {
+    margin: 0;
+    font-size: 13px;
+    color: var(--ink-2);
+    line-height: 1.55;
+  }
+  .xhs-cmt-quote {
+    margin: 0;
+    padding: 8px 10px;
+    border-radius: 9px;
+    background: #fff6f7;
+    border-left: 3px solid #ff2442;
+    font-size: 12.2px;
+    color: #5c242c;
+  }
+  .xhs-note-foot {
+    margin-top: auto;
+    padding-top: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  @media (max-width: 1024px) {
+    .xhs-live-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .alert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 720px) {
+    .xhs-live-grid { grid-template-columns: 1fr; }
+  }
+  @media print {
+    .sticky-nav, .hero-action, .route-pill-group, .map-tabs, .lb-btn, .toast, .btn.xhs, .xhs-filters { display: none !important; }
+    body { background: #fff; }
+    .hero { min-height: 260px; color: #000; background: #fff; }
+    .hero-bg, .hero-scrim, .hero-credit { display: none; }
+    .hero-inner { padding: 12px 0; color: #000; }
+    .kpi { border: 1px solid #ccc; color: #000; background: #f8f8f8; }
+    .kpi-label, .kpi-sub, .hero-sub { color: #333; }
+    .card { box-shadow: none; break-inside: avoid; }
+    section { padding: 20px 0 4px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <img class="hero-bg" src="assets/images/hero_harbour.jpg" alt="青岛浮山湾与五四广场海岸线全景" />
+  <div class="hero-scrim"></div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow"><span class="hero-dot"></span> 2027 年 1 月 1 日（周五·元旦）｜青岛站 11:10 → 红岛站 19:51 → 威海 21:30</div>
+    <h1>青岛冬日 8 小时<br/>跨湾速游全攻略</h1>
+    <p class="hero-sub">午餐避坑、栈桥喂海鸥、老城红瓦漫步、精确到分钟的撤离动线与威海深夜衔接——打开即可离线照着走。</p>
+
+    <div class="hero-kpis">
+      <div class="kpi">
+        <div class="kpi-label">实际吃玩窗口</div>
+        <div class="kpi-val num">≈ 6h 50m</div>
+        <div class="kpi-sub">11:10 出站 ～ 18:00 撤离</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">元旦天气趋势</div>
+        <div class="kpi-val num">0℃ ～ 4℃</div>
+        <div class="kpi-sub">晴间多云 · 北风干冷</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">当日日落时间</div>
+        <div class="kpi-val num">16:54</div>
+        <div class="kpi-sub">不到 5 点天黑，早玩早收</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">季节限定亮点</div>
+        <div class="kpi-val">红嘴鸥巅峰</div>
+        <div class="kpi-sub">1 月栈桥万鸥齐飞</div>
+      </div>
+    </div>
+
+    <div class="route-switcher-bar">
+      <div class="route-pill-group" role="tablist" aria-label="选择行程路线">
+        <button class="route-pill active" data-route="A" onclick="setRoute('A')">路线 A｜老城闭环（有大行李箱推荐）</button>
+        <button class="route-pill" data-route="B" onclick="setRoute('B')">路线 B｜五四广场 8 号线直达（轻装推荐）</button>
+      </div>
+      <a class="hero-action" href="#map-section">查看双视图路线图 ↓</a>
+      <button class="hero-action" style="background:rgba(255,255,255,0.16);border-color:rgba(255,255,255,0.4);" onclick="window.print()">打印 / 存为 PDF</button>
+    </div>
+  </div>
+  <div class="hero-credit">封面实景：<a href="https://commons.wikimedia.org/wiki/File:Qingdao_Harbour_51341-Qingdao_(49055637186).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></div>
+</header>
+
+<!-- STICKY NAV -->
+<nav class="sticky-nav" aria-label="页面导航">
+  <div class="nav-inner">
+    <div class="nav-links">
+      <a href="#overview">概览与天气</a>
+      <a href="#xhs-live" style="color:#d61f3a;">小红书真实笔记</a>
+      <a href="#map-section">交互路线图</a>
+      <a href="#timeline">完整时间表</a>
+      <a href="#food">美食与评价</a>
+      <a href="#spots">景点评价与图集</a>
+      <a href="#evac">撤离红岛站</a>
+      <a href="#budget">预算与清单</a>
+      <a href="#sources">小红书与来源</a>
+    </div>
+    <div class="nav-route-mini">
+      <button class="active" data-route="A" onclick="setRoute('A')">路线 A</button>
+      <button data-route="B" onclick="setRoute('B')">路线 B</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- SECTION 1: OVERVIEW & WEATHER -->
+  <section id="overview">
+    <div class="source-banner" style="background:#edf8f1;border-color:#b9e2c9;">
+      <div>✅</div>
+      <div>
+        <strong>已通过 TikHub 实时接入 15 篇真实小红书笔记（2026 年 10–12 月）：</strong>此前我只测了 TikHub 的 <code>app_v2/search_notes</code>（仍返回 HTTP 400）就停下了；重新排查后确认你的 API Key 余额与权限正常，且 TikHub <strong>蒲公英（<code>pgy/*</code>）与 <code>web_v3</code>/<code>search_users</code> 通道完全可用</strong>！本页现已拉入 <strong>15 篇真实可点开的小红书原帖（含 <code>xsec_token</code> 原链接、真实点赞/收藏/阅读数、评论区反馈及 12 月最新实拍图）</strong>，并剔除了软广内容。
+      </div>
+    </div>
+
+    <div class="alert-grid">
+      <div class="alert-card red">
+        <div class="alert-title">🚨 最晚撤离红线（已含演唱会缓冲）</div>
+        <p id="deadline-alert-text">路线 A：<strong>17:45</strong> 回青岛站取箱，<strong>17:50</strong> 上地铁 <strong>1 号线</strong>（比 3 号线快 20 分钟！）→ 青岛北站换 8 号线；目标 <strong>18:55–19:05</strong> 抵红岛站。</p>
+      </div>
+      <div class="alert-card red" style="background:#fff1f2;border-color:#f9b8c2;">
+        <div class="alert-title">🎤 1/1 演唱会客流预警！</div>
+        <p>据小红书 2027 跨年汇总：<strong>1 月 1 日 19:00 有 ONER 演唱会 @ 青岛市民健身中心体育馆</strong>（就在红岛站前 2 站！）18 点后 <strong>8 号线</strong>人会明显变多，<strong>比平时再提前 10 分钟进站！</strong></p>
+      </div>
+      <div class="alert-card amber">
+        <div class="alert-title">🍱 红岛站无正餐警告</div>
+        <p>红岛站站内及步行范围内餐饮极度匮乏，周边仍多为未开发空地。<strong>务必在市区吃完早晚饭或打包干粮与热水</strong>，切勿空腹进站！</p>
+      </div>
+      <div class="alert-card teal">
+        <div class="alert-title">💡 灯光秀 & 跨年市集</div>
+        <p>浮山湾跨年有<strong>「万市鸥 K」市集</strong>，小红书实测灯光秀约 <strong>18:30 亮灯</strong>（官方以当日为准），但赶 19:51 火车 <strong>18:05 前</strong>必须进 8 号线站台，别恋战！</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <!-- WEATHER -->
+      <div class="card pad">
+        <div class="weather-top">
+          <div>
+            <div class="sec-kicker">WEATHER & SEASON</div>
+            <h3 style="margin:0;font-size:20px;">2027 年 1 月 1 日（元旦）天气研判</h3>
+            <p style="margin:4px 0 0;font-size:12.5px;color:var(--ink-3);">截至 2026-12-26 中期趋势汇总 · <strong>请于 12/30–31 在中国天气网复核临近预警</strong></p>
+          </div>
+          <div style="text-align:right;">
+            <div class="temp-big num">0℃~4℃</div>
+            <div style="font-size:12px;color:var(--ink-3);">最低 -5℃ ~ -3℃</div>
+          </div>
+        </div>
+
+        <div class="weather-tags">
+          <span class="tag sea">🌤 晴到多云为主</span>
+          <span class="tag warn">💨 北/西北风明显（体感零下）</span>
+          <span class="tag tile">🌅 日落约 16:54</span>
+          <span class="tag good">🕊 1 月红嘴鸥高峰</span>
+          <span class="tag">💧 降水概率低（防前期冷流残冰）</span>
+        </div>
+
+        <div class="spark-box" style="margin-top:14px;">
+          <div class="spark-caption">
+            <span>全天体感温度与光照窗口（示意曲线）</span>
+            <span class="num">11:10 → 19:51</span>
+          </div>
+          <svg viewBox="0 0 520 120" width="100%" aria-label="气温变化示意图">
+            <defs>
+              <linearGradient id="tempGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#c84b31" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="#0d4f6c" stop-opacity="0.03"/>
+              </linearGradient>
+              <linearGradient id="dayGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ffe7b3" stop-opacity="0.35"/>
+                <stop offset="68%" stop-color="#ffd59a" stop-opacity="0.22"/>
+                <stop offset="72%" stop-color="#19354d" stop-opacity="0.16"/>
+                <stop offset="100%" stop-color="#19354d" stop-opacity="0.22"/>
+              </linearGradient>
+            </defs>
+            <rect x="20" y="10" width="480" height="82" rx="6" fill="url(#dayGrad)"/>
+            <line x1="358" y1="10" x2="358" y2="92" stroke="#c84b31" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <text x="358" y="24" text-anchor="middle" font-size="10.5" fill="#c84b31" font-weight="700">日落 16:54</text>
+            <path d="M 28 54 C 90 34, 150 28, 200 32 C 260 36, 310 46, 358 56 C 410 68, 460 76, 494 82 L 494 92 L 28 92 Z" fill="url(#tempGrad)"/>
+            <path d="M 28 54 C 90 34, 150 28, 200 32 C 260 36, 310 46, 358 56 C 410 68, 460 76, 494 82" fill="none" stroke="#c84b31" stroke-width="2.5"/>
+            <circle cx="28" cy="54" r="4" fill="#0d4f6c"/>
+            <circle cx="145" cy="30" r="4.5" fill="#c84b31"/>
+            <circle cx="268" cy="38" r="4" fill="#0d4f6c"/>
+            <circle cx="358" cy="56" r="4" fill="#c84b31"/>
+            <circle cx="430" cy="72" r="4" fill="#DF1995"/>
+            <circle cx="494" cy="82" r="4" fill="#1a242c"/>
+            <text x="28" y="108" text-anchor="start" font-size="9.8" fill="#435361">11:10 青岛站</text>
+            <text x="145" y="108" text-anchor="middle" font-size="9.8" fill="#c84b31" font-weight="700">13:00 喂海鸥最暖</text>
+            <text x="268" y="108" text-anchor="middle" font-size="9.8" fill="#435361">15:00 信号山</text>
+            <text x="358" y="108" text-anchor="middle" font-size="9.8" fill="#c84b31" font-weight="700">16:54</text>
+            <text x="418" y="108" text-anchor="middle" font-size="9.8" fill="#DF1995" font-weight="700">18:10 撤离</text>
+            <text x="500" y="108" text-anchor="end" font-size="9.8" fill="#1a242c">19:51 发车</text>
+            <text x="145" y="22" text-anchor="middle" font-size="10" fill="#c84b31" font-weight="700">≈ 3~4℃</text>
+            <text x="496" y="72" text-anchor="end" font-size="10" fill="#1a242c">-2~-4℃</text>
+          </svg>
+        </div>
+
+        <p style="margin:12px 0 0;font-size:13px;color:var(--ink-2);">
+          <strong>穿衣核心：</strong>壳面防风的长羽绒服/冲锋衣羽绒内胆 + <strong>帽子/围巾/手套三件套</strong>（海边吹半小时就会冻透）+ 防滑平底鞋 + <strong>暖宝宝（多带两片贴手机背面防低温关机！）</strong>。
+        </p>
+      </div>
+
+      <!-- LUGGAGE DECISION -->
+      <div class="card pad">
+        <div class="sec-kicker">LUGGAGE STRATEGY</div>
+        <h3 style="margin:0 0 6px;font-size:20px;">行李怎么放，决定了你选哪条路线</h3>
+        <p style="margin:0 0 8px;font-size:13px;color:var(--ink-3);">别在青岛站存了箱子又跑去五四广场——回头取箱子会白白浪费 45 分钟！</p>
+        <table class="luggage-table">
+          <thead>
+            <tr>
+              <th>行李情况</th>
+              <th>推荐方案</th>
+              <th>操作方式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>24寸+ 大箱子</strong></td>
+              <td><span class="tag sea">路线 A</span></td>
+              <td>存<strong>青岛站东广场 / 地铁 G 口附近</strong>（“途简单/存知己”小程序查点，小件约 ¥5/天，大件约 ¥10/天）；17:50 回站取箱 → 1 号线换 8 号线或打车去红岛。</td>
+            </tr>
+            <tr>
+              <td><strong>双肩包 / 轻装</strong></td>
+              <td><span class="tag tile">路线 B</span></td>
+              <td>全程背着不走回头路！下午 3 号线到<strong>五四广场看日落 + 万象城吃饭吹暖气</strong>，18:15 直接乘 <strong>8 号线直达红岛站</strong>。</td>
+            </tr>
+            <tr>
+              <td><strong>20寸登机箱 + 多人</strong></td>
+              <td><span class="tag">打车灵活</span></td>
+              <td>可拖着先吃午饭或存青岛站；若 3–4 人同行，直接从老城/五四广场<strong>打车走胶州湾大桥</strong>去红岛（人均 ¥35–45），省心免扛箱换乘。</td>
+            </tr>
+          </tbody>
+        </table>
+        <div style="margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--warn-soft);font-size:12.5px;color:#7a4706;">
+          <strong>元旦小提醒：</strong>12 月 26 日起青岛刚经历寒潮冷空气；若遇结冰或 6 级+大风预警，青岛地铁永远比地面打车准点。
+        </div>
+      </div>
+    </div>
+
+    <!-- PLAN B -->
+    <div class="planb-box" id="planb">
+      <button class="planb-toggle" onclick="document.getElementById('planb').classList.toggle('open')">
+        <span>❄️ 如果 1 月 1 日突遇强降温 / 大风 / 冷流雪怎么办？（点击展开 Plan B 室内替代动线）</span>
+        <span>展开 / 收起 ▾</span>
+      </button>
+      <div class="planb-body">
+        <p style="margin-top:0;"><strong>策略：压缩海边暴露，改为「老建筑 + 室内咖啡/书店」慢节奏动线，撤离一律优先坐地铁！</strong></p>
+        <ol style="margin:0;padding-left:20px;display:grid;gap:6px;">
+          <li><strong>11:30–12:45 午餐</strong>：优先吃热气腾腾的 <strong>万和春排骨砂锅米饭</strong> 或 <strong>老方子锅贴甜沫</strong>，迅速补热。</li>
+          <li><strong>12:45–13:15 栈桥快闪</strong>：只在避风处看海鸥 15–20 分钟，跳过礁石区防滑。</li>
+          <li><strong>13:15–14:30 银鱼巷 + 圣弥厄尔教堂</strong>：进 <strong>M Stand / Berry Beans（银鱼巷店）</strong> 喝热拿铁暖手；教堂广场快速拍照后若正常开放可入内避风。</li>
+          <li><strong>14:30–16:00 良友书坊（安徽路塔楼 1901）/ 大鲍岛室内街区</strong>：百年德式建筑复古阅读+咖啡空间，极大提升恶劣天气体验。</li>
+          <li><strong>16:00–17:50 提前吃晚饭 + 备干粮</strong>：避开琴屿路海风与大风天可能临停的信号山旋转楼；直接去中山路/万象城（路线 B）吹暖气。</li>
+          <li><strong>17:55–18:15 撤离红岛站</strong>：遇道路结冰或大风预警，<strong>优先选择地铁 1→8 或 8 号线直达</strong>，避免高架/大桥拥堵封控风险。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1.5: LIVE VERIFIED XIAOHONGSHU NOTES -->
+  <section id="xhs-live">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">VERIFIED VIA TIKHUB · DEC 2026</div>
+        <h2>精选 15 篇真实小红书攻略原帖（可直点打开）</h2>
+        <p class="sec-desc">以下全部通过 TikHub 蒲公英接口（<code>pgy/*</code>）实时拉取自 <strong>2026 年 10 月–12 月 22 日</strong>，保留真实作者、发布时间、互动数据、干货摘要与评论区原话；已过滤纯软广段落。点击「打开原帖」可跳转小红书查看全部图片和评论。</p>
+      </div>
+    </div>
+    <div class="xhs-filters" id="xhs-filters">
+      <button class="xhs-filter-btn active" data-cat="all" onclick="filterXhs('all')">全部（15）</button>
+      <button class="xhs-filter-btn" data-cat="route" onclick="filterXhs('route')">冬日实况路线</button>
+      <button class="xhs-filter-btn" data-cat="food" onclick="filterXhs('food')">美食与咖啡</button>
+      <button class="xhs-filter-btn" data-cat="tips" onclick="filterXhs('tips')">避坑与导航</button>
+      <button class="xhs-filter-btn" data-cat="ny" onclick="filterXhs('ny')">2027 元旦跨年</button>
+    </div>
+    <div class="xhs-live-grid" id="xhs-live-grid"></div>
+  </section>
+
+  <!-- SECTION 2: INTERACTIVE DUAL ROUTE MAP -->
+  <section id="map-section">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">INTERACTIVE ROUTE MAP</div>
+        <h2>双视图精准坐标路线图（点击编号看详情）</h2>
+        <p class="sec-desc">按青岛真实经纬度等比例投影绘制，支持切换<strong>「老城区步行/地铁图」</strong>与<strong>「胶州湾跨湾全景撤离图」</strong>，并随路线 A / B 自动高亮对应路段。完全离线可用，无第三方地图加载失败风险。</p>
+      </div>
+    </div>
+
+    <div class="card map-shell">
+      <div class="map-toolbar">
+        <div class="map-tabs">
+          <button class="map-tab active" data-map="old" onclick="setMapView('old')">① 老城区精细漫游图</button>
+          <button class="map-tab" data-map="bay" onclick="setMapView('bay')">② 胶州湾跨湾撤离全景图</button>
+        </div>
+        <div class="map-legend">
+          <span class="leg-item"><span class="leg-line" style="background:var(--tile);"></span>步行游玩线</span>
+          <span class="leg-item"><span class="leg-line" style="background:var(--m1);"></span>1 号线</span>
+          <span class="leg-item"><span class="leg-line" style="background:var(--m3);"></span>3 号线</span>
+          <span class="leg-item"><span class="leg-line" style="background:var(--m8);"></span>8 号线（全线贯通）</span>
+          <span class="leg-item"><span class="leg-dash"></span>打车（胶州湾大桥）</span>
+        </div>
+      </div>
+
+      <div class="map-grid">
+        <div class="map-stage">
+          <div class="map-badge-floating" id="map-route-badge">当前高亮：路线 A｜老城闭环（青岛站取箱）</div>
+
+          <!-- MAP 1: OLD TOWN (accurate GPS projection 1040x420) -->
+          <svg id="svg-old" class="map-svg" viewBox="0 0 1040 420" role="img" aria-label="青岛老城区至五四广场精细路线图">
+            <defs>
+              <pattern id="seaGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+                <path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(13,79,108,0.05)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <!-- Sea -->
+            <rect width="1040" height="420" fill="#cde3ee"/>
+            <rect width="1040" height="420" fill="url(#seaGrid)"/>
+
+            <!-- Stylized real coastline of Shinan District (north is land, south is sea) -->
+            <path d="M 0 0 L 1040 0 L 1040 198 C 970 196, 920 202, 882 204 C 820 206, 760 220, 720 265 C 675 316, 625 352, 588 352 C 556 352, 520 315, 495 270 C 460 228, 410 232, 372 276 C 340 292, 315 278, 294 268 C 280 260, 272 232, 260 190 C 242 162, 210 158, 175 168 C 125 182, 85 186, 40 200 L 0 205 Z" fill="#f3ede1" stroke="#b9c7ce" stroke-width="2"/>
+            <!-- Subtle green hills (Signal Hill & park zones) -->
+            <ellipse cx="343" cy="126" rx="46" ry="30" fill="#d9e6d0" opacity="0.72"/>
+            <ellipse cx="395" cy="245" rx="34" ry="20" fill="#d9e6d0" opacity="0.65"/>
+            <ellipse cx="590" cy="312" rx="58" ry="26" fill="#d9e6d0" opacity="0.58"/>
+            <ellipse cx="478" cy="115" rx="55" ry="28" fill="#e2e8d6" opacity="0.55"/>
+
+            <!-- Zhanqiao pier jutting south + Xiaoqingdao causeway -->
+            <line x1="223.6" y1="162.8" x2="226.6" y2="210.0" stroke="#7c6f5e" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="226.6" cy="210.0" r="8" fill="#c84b31" opacity="0.28"/>
+            <line x1="299.0" y1="264.7" x2="268.0" y2="288.0" stroke="#8f8372" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="264.8" cy="293.3" rx="18" ry="12" fill="#d7e4ce" stroke="#9eb398" stroke-width="1.5"/>
+
+            <!-- Bay & district labels -->
+            <text x="155" y="295" font-size="13" fill="#4f7c91" font-weight="700" letter-spacing="3">青岛湾</text>
+            <text x="415" y="346" font-size="13" fill="#4f7c91" font-weight="700" letter-spacing="3">汇泉湾</text>
+            <text x="815" y="295" font-size="13" fill="#4f7c91" font-weight="700" letter-spacing="3">浮山湾</text>
+            <text x="588" y="378" text-anchor="middle" font-size="11" fill="#5e7266" font-weight="600">八大关 / 太平角（延展参考）</text>
+            <text x="26" y="64" font-size="11" fill="#8b8273" font-weight="700">市南老城区（德式红瓦风貌）</text>
+            <text x="845" y="136" text-anchor="middle" font-size="11" fill="#6b5e50" font-weight="700">青岛万象城（晚饭吹暖气）</text>
+            <text x="470" y="38" text-anchor="middle" font-size="11" fill="#d49800" font-weight="700">↑ 1 号线往青岛北站（36 分钟，推荐）</text>
+            <text x="900" y="38" text-anchor="middle" font-size="11" fill="#DF1995" font-weight="700">↑ 8 号线直达红岛火车站</text>
+
+            <!-- Metro Line 1 north from Qingdao Station -->
+            <path id="old-m1" d="M 153.3 157.8 C 165 110, 215 55, 290 25 L 400 10" fill="none" stroke="#EAAA00" stroke-width="5" stroke-linecap="round"/>
+            <text x="236" y="44" font-size="10.5" fill="#b88400" font-weight="800">1号线</text>
+
+            <!-- Metro Line 8 south terminus at May Fourth Square -->
+            <path id="old-m8" d="M 883.7 195.1 L 880 120 L 892 15" fill="none" stroke="#DF1995" stroke-width="5.5" stroke-linecap="round"/>
+            <text x="900" y="96" font-size="10.5" fill="#DF1995" font-weight="800">8号线</text>
+
+            <!-- Metro Line 3 from Qingdao Station east to May Fourth Square -->
+            <path id="old-m3-west" d="M 153.3 157.8 C 200 190, 320 202, 414.5 197.6" fill="none" stroke="#0057B8" stroke-width="4" stroke-dasharray="6 4" opacity="0.55"/>
+            <path id="old-m3-east" d="M 414.5 197.6 L 499.9 210.0 C 600 220, 740 206, 883.7 195.1" fill="none" stroke="#0057B8" stroke-width="4.5" stroke-linecap="round"/>
+            <text x="688" y="198" text-anchor="middle" font-size="10.5" fill="#0057B8" font-weight="800">3号线 人民会堂 → 五四广场（约12-15分钟）</text>
+
+            <!-- Walking Route (main Old Town loop) -->
+            <path id="old-walk" d="M 153.3 157.8 L 196.5 125.5 L 210.5 140.4 L 223.6 162.8 L 226.6 210.0 L 223.6 162.8 L 216.6 130.5 L 234.7 110.6 L 343.2 125.5 L 397.4 175.2 L 352.2 275.9 L 299.0 264.7" fill="none" stroke="#c84b31" stroke-width="3.5" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Route A return dash (Qinyu Rd -> Qingdao Station) -->
+            <path id="old-return-a" d="M 299.0 264.7 C 260 245, 200 208, 153.3 157.8" fill="none" stroke="#c84b31" stroke-width="2.8" stroke-dasharray="3 5" opacity="0.85"/>
+            <!-- Route B connection (Qinyu Rd -> Renmin Huitang Metro) -->
+            <path id="old-connect-b" d="M 352.2 275.9 L 414.5 197.6" fill="none" stroke="#0057B8" stroke-width="3" stroke-dasharray="4 4"/>
+
+            <!-- Compass -->
+            <g transform="translate(990, 360)">
+              <circle r="18" fill="rgba(255,255,255,0.82)" stroke="#9ab0bd"/>
+              <path d="M0 -11 L4 2 L0 -1 L-4 2 Z" fill="#c84b31"/>
+              <text y="12" text-anchor="middle" font-size="9" font-weight="800" fill="#1a242c">N</text>
+            </g>
+
+            <!-- MixC subtle marker -->
+            <rect x="838" y="142" width="16" height="16" rx="4" fill="#fff" stroke="#c84b31" stroke-width="2"/>
+            <text x="846" y="153.5" text-anchor="middle" font-size="9" font-weight="800" fill="#c84b31">食</text>
+
+            <!-- Badaguan reference dot -->
+            <circle cx="590.3" cy="340.5" r="5" fill="#6b8075" stroke="#fff" stroke-width="2"/>
+
+            <!-- Metro station transfer node: Renmin Huitang -->
+            <g class="map-pin" data-stop="rmht" onclick="selectStop('rmht')">
+              <circle class="pin-bg" cx="414.5" cy="197.6" r="9" fill="#0057B8" stroke="#fff" stroke-width="2.5"/>
+              <text x="414.5" y="201" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">M</text>
+              <text x="427" y="218" font-size="10.5" font-weight="700" fill="#0057B8">人民会堂站</text>
+            </g>
+
+            <!-- Numbered interactive landmark pins -->
+            <g class="map-pin" data-stop="qd_station" onclick="selectStop('qd_station')">
+              <circle class="pin-bg" cx="153.3" cy="157.8" r="13" fill="#0d4f6c" stroke="#fff" stroke-width="2.5"/>
+              <text x="153.3" y="162" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">1</text>
+              <text x="134" y="154" text-anchor="end" font-size="12" font-weight="800" fill="#0d4f6c">青岛站</text>
+              <text x="134" y="168" text-anchor="end" font-size="10" fill="#435361">11:10 抵达</text>
+            </g>
+
+            <g class="map-pin" data-stop="jiulong" onclick="selectStop('jiulong')">
+              <circle class="pin-bg" cx="196.5" cy="125.5" r="11" fill="#c84b31" stroke="#fff" stroke-width="2.5"/>
+              <text x="196.5" y="129.5" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">2</text>
+              <text x="180" y="114" text-anchor="end" font-size="11" font-weight="700" fill="#a23822">九龙餐厅/万和春</text>
+            </g>
+
+            <g class="map-pin" data-stop="zhanqiao" onclick="selectStop('zhanqiao')">
+              <circle class="pin-bg" cx="226.6" cy="210.0" r="12" fill="#0d4f6c" stroke="#fff" stroke-width="2.5"/>
+              <text x="226.6" y="214" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">3</text>
+              <text x="208" y="220" text-anchor="end" font-size="11.5" font-weight="800" fill="#0d4f6c">栈桥 & 回澜阁</text>
+              <text x="208" y="233" text-anchor="end" font-size="9.5" fill="#435361">喂海鸥高峰</text>
+            </g>
+
+            <g class="map-pin" data-stop="yinyu" onclick="selectStop('yinyu')">
+              <circle class="pin-bg" cx="216.6" cy="130.5" r="10.5" fill="#0d4f6c" stroke="#fff" stroke-width="2"/>
+              <text x="216.6" y="134" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">4</text>
+              <text x="216" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="#1a242c">银鱼巷</text>
+            </g>
+
+            <g class="map-pin" data-stop="cathedral" onclick="selectStop('cathedral')">
+              <circle class="pin-bg" cx="234.7" cy="110.6" r="11.5" fill="#0d4f6c" stroke="#fff" stroke-width="2.5"/>
+              <text x="234.7" y="114.5" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">5</text>
+              <text x="234" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#0d4f6c">圣弥厄尔教堂</text>
+            </g>
+
+            <g class="map-pin" data-stop="signal_hill" onclick="selectStop('signal_hill')">
+              <circle class="pin-bg" cx="343.2" cy="125.5" r="12" fill="#0d4f6c" stroke="#fff" stroke-width="2.5"/>
+              <text x="343.2" y="129.5" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">6</text>
+              <text x="362" y="124" text-anchor="start" font-size="11.5" font-weight="800" fill="#0d4f6c">信号山公园</text>
+              <text x="362" y="137" text-anchor="start" font-size="9.5" fill="#1f7a52" font-weight="700">推荐北门进</text>
+            </g>
+
+            <g class="map-pin" data-stop="daxue" onclick="selectStop('daxue')">
+              <circle class="pin-bg" cx="397.4" cy="175.2" r="11.5" fill="#0d4f6c" stroke="#fff" stroke-width="2.5"/>
+              <text x="397.4" y="179" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">7</text>
+              <text x="415" y="172" font-size="11.5" font-weight="800" fill="#0d4f6c">大学路网红墙</text>
+            </g>
+
+            <g class="map-pin" data-stop="luxun" onclick="selectStop('luxun')">
+              <circle class="pin-bg" cx="352.2" cy="275.9" r="11" fill="#0d4f6c" stroke="#fff" stroke-width="2.5"/>
+              <text x="352.2" y="279.8" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">8</text>
+              <text x="370" y="287" font-size="11" font-weight="700" fill="#0d4f6c">鲁迅公园</text>
+            </g>
+
+            <g class="map-pin" data-stop="qinyu" onclick="selectStop('qinyu')">
+              <circle class="pin-bg" cx="299.0" cy="264.7" r="11.5" fill="#0d4f6c" stroke="#fff" stroke-width="2.5"/>
+              <text x="299.0" y="268.6" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">9</text>
+              <text x="299" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#0d4f6c">琴屿路</text>
+            </g>
+
+            <g class="map-pin" data-stop="xiaoqingdao" onclick="selectStop('xiaoqingdao')">
+              <circle class="pin-bg" cx="264.8" cy="293.3" r="9.5" fill="#527b8a" stroke="#fff" stroke-width="2"/>
+              <text x="264.8" y="296.8" text-anchor="middle" font-size="9" font-weight="800" fill="#fff">岛</text>
+              <text x="264" y="318" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3a5d6c">小青岛（远眺）</text>
+            </g>
+
+            <g class="map-pin" data-stop="may_fourth" onclick="selectStop('may_fourth')">
+              <circle class="pin-bg" cx="883.7" cy="195.1" r="13.5" fill="#DF1995" stroke="#fff" stroke-width="2.8"/>
+              <text x="883.7" y="199.5" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">10</text>
+              <text x="904" y="193" font-size="12" font-weight="800" fill="#DF1995">五四广场</text>
+              <text x="904" y="208" font-size="10" fill="#435361">路线 B 起点 / 8号线</text>
+            </g>
+          </svg>
+
+          <!-- MAP 2: JIAOZHOU BAY PANORAMA EVACUATION (960x560 accurate GPS projection) -->
+          <svg id="svg-bay" class="map-svg hidden" viewBox="0 0 960 560" role="img" aria-label="胶州湾跨湾前往红岛站全景交通图">
+            <rect width="960" height="560" fill="#f1ebe0"/>
+            <!-- Jiaozhou Bay water body -->
+            <path d="M 190 220 C 165 280, 170 390, 225 470 C 295 520, 420 510, 495 472 C 515 445, 535 390, 560 330 C 570 280, 560 225, 515 205 C 460 185, 395 155, 330 165 C 265 175, 215 185, 190 220 Z" fill="#c7e0ec" stroke="#99b9c8" stroke-width="2"/>
+            <!-- Yellow Sea south -->
+            <path d="M 480 480 C 540 500, 620 495, 700 475 C 790 455, 890 465, 960 445 L 960 560 L 0 560 L 0 510 C 120 515, 280 515, 480 480 Z" fill="#c7e0ec" stroke="#99b9c8" stroke-width="1.5"/>
+
+            <!-- Geographic Labels -->
+            <text x="360" y="365" text-anchor="middle" font-size="22" font-weight="800" fill="#5b889c" letter-spacing="8" opacity="0.72">胶州湾</text>
+            <text x="760" y="528" font-size="14" font-weight="700" fill="#4e798d" letter-spacing="4">黄海</text>
+            <text x="815" y="275" text-anchor="middle" font-size="13.5" font-weight="700" fill="#8b8170">李沧 / 市北 / 市南城区</text>
+            <text x="165" y="130" font-size="13" font-weight="700" fill="#8b8170">城阳 / 红岛街道</text>
+            <text x="115" y="360" font-size="12" fill="#8f8678">黄岛 / 西海岸</text>
+            <text x="321" y="152" text-anchor="middle" font-size="10.5" fill="#b42334" font-weight="700">周边荒凉无正餐！</text>
+
+            <!-- High-speed rail to Weihai -->
+            <path d="M 321.1 98.6 C 450 68, 630 58, 880 48" fill="none" stroke="#1a242c" stroke-width="3" stroke-dasharray="10 5"/>
+            <polygon points="888,47 874,41 875,54" fill="#1a242c"/>
+            <text x="645" y="45" text-anchor="middle" font-size="12" font-weight="800" fill="#1a242c">🚄 19:51 高铁前往威海（21:30 抵达）</text>
+
+            <!-- Northwest to Jiaodong Airport -->
+            <path d="M 321.1 98.6 L 270.1 54.0" fill="none" stroke="#DF1995" stroke-width="3.5" stroke-dasharray="5 5"/>
+            <text x="242" y="42" text-anchor="middle" font-size="10.5" fill="#DF1995" font-weight="700">↖ 8号线往胶东机场 / 胶州北站</text>
+
+            <!-- Jiaozhou Bay Bridge (Taxi route) -->
+            <path id="bay-taxi" d="M 516.3 461.6 C 555 410, 582 355, 591.4 304.0 L 480.0 278.0 L 436.4 220.0 C 400 175, 360 135, 321.1 98.6" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round"/>
+            <rect x="275" y="295" width="276" height="22" rx="11" fill="rgba(255,255,255,0.88)" stroke="#cbd5e1"/>
+            <text x="413" y="310" text-anchor="middle" font-size="10.8" font-weight="800" fill="#334155">🚗 胶州湾大桥（打车 40-50 min / ¥120-160）</text>
+
+            <!-- Metro Line 3 (slower alternative from Qingdao Station) -->
+            <path id="bay-m3" d="M 516.3 461.6 C 555 490, 610 492, 633.7 467.6 C 685 410, 695 320, 616.1 251.4" fill="none" stroke="#0057B8" stroke-width="3.8" stroke-dasharray="5 5" opacity="0.58"/>
+            <text x="725" y="405" font-size="10.5" fill="#0057B8" font-weight="700">3号线（绕行 22 站约 46 min，较慢）</text>
+
+            <!-- Metro Line 1 (Route A fast path: Qingdao Station -> Qingdao North) -->
+            <path id="bay-m1" d="M 516.3 461.6 C 540 390, 560 325, 616.1 251.4" fill="none" stroke="#EAAA00" stroke-width="6.5" stroke-linecap="round"/>
+            <text x="530" y="388" text-anchor="end" font-size="11.5" font-weight="800" fill="#b88400">1号线（12站 ≈36 min，推荐）</text>
+
+            <!-- Metro Line 8 full trunk (May Fourth -> Qingdao North -> Hongdao) -->
+            <path id="bay-m8-south" d="M 633.7 467.6 L 627.0 410.0 C 625 340, 622 295, 616.1 251.4" fill="none" stroke="#DF1995" stroke-width="6.5" stroke-linecap="round"/>
+            <path id="bay-m8-north" d="M 616.1 251.4 C 585 228, 545 218, 507.5 208.0 L 468.7 168.0 C 440 152, 415 142, 387.9 134.0 L 321.1 98.6" fill="none" stroke="#DF1995" stroke-width="6.5" stroke-linecap="round"/>
+            <text x="642" y="346" font-size="11.5" font-weight="800" fill="#DF1995">8号线南段（2026.9.22开通）</text>
+            <text x="530" y="160" font-size="11" font-weight="800" fill="#DF1995">8号线跨海段（青岛北→红岛 ≈15-20 min）</text>
+
+            <!-- Distance annotation -->
+            <line x1="516" y1="461" x2="321" y2="99" stroke="rgba(180,35,52,0.28)" stroke-width="1.5" stroke-dasharray="3 4"/>
+            <rect x="348" y="232" width="118" height="22" rx="11" fill="rgba(255,255,255,0.9)" stroke="#e2b4ba"/>
+            <text x="407" y="247" text-anchor="middle" font-size="10.5" font-weight="800" fill="#b42334">车程约 35~45 km</text>
+
+            <!-- Minor 8号线 stops -->
+            <circle cx="627.0" cy="410.0" r="4" fill="#fff" stroke="#DF1995" stroke-width="2"/>
+            <text x="640" y="414" font-size="9.5" fill="#555">西吴家村(换4号线)</text>
+            <circle cx="507.5" cy="208.0" r="4" fill="#fff" stroke="#DF1995" stroke-width="2"/>
+            <text x="520" y="213" font-size="9.5" fill="#555">大洋</text>
+            <circle cx="468.7" cy="168.0" r="4" fill="#fff" stroke="#DF1995" stroke-width="2"/>
+            <text x="480" y="172" font-size="9.5" fill="#555">红岛科技馆(方特)</text>
+            <circle cx="387.9" cy="134.0" r="4" fill="#fff" stroke="#DF1995" stroke-width="2"/>
+            <text x="398" y="129" font-size="9.5" fill="#555">健康中心</text>
+
+            <!-- Major hub pins -->
+            <g class="map-pin" data-stop="qd_station" onclick="selectStop('qd_station')">
+              <circle class="pin-bg" cx="516.3" cy="461.6" r="13" fill="#0d4f6c" stroke="#fff" stroke-width="3"/>
+              <text x="516.3" y="465.6" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">起</text>
+              <text x="498" y="458" text-anchor="end" font-size="12" font-weight="800" fill="#0d4f6c">青岛站</text>
+              <text x="498" y="473" text-anchor="end" font-size="10" fill="#435361">18:00 上1号线</text>
+            </g>
+
+            <g class="map-pin" data-stop="may_fourth" onclick="selectStop('may_fourth')">
+              <circle class="pin-bg" cx="633.7" cy="467.6" r="13" fill="#DF1995" stroke="#fff" stroke-width="3"/>
+              <text x="633.7" y="471.6" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">B</text>
+              <text x="652" y="465" font-size="12" font-weight="800" fill="#DF1995">五四广场站</text>
+              <text x="652" y="480" font-size="10" fill="#435361">18:15 直达8号线</text>
+            </g>
+
+            <g class="map-pin" data-stop="qd_north" onclick="selectStop('qd_north')">
+              <circle class="pin-bg" cx="616.1" cy="251.4" r="13" fill="#0d4f6c" stroke="#fff" stroke-width="3"/>
+              <text x="616.1" y="255.4" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">换</text>
+              <text x="636" y="248" font-size="12" font-weight="800" fill="#0d4f6c">青岛北站</text>
+              <text x="636" y="263" font-size="10" fill="#435361">1 / 3 / 8 号线同站换乘</text>
+            </g>
+
+            <g class="map-pin" data-stop="hongdao" onclick="selectStop('hongdao')">
+              <circle class="pin-bg" cx="321.1" cy="98.6" r="15" fill="#b42334" stroke="#fff" stroke-width="3"/>
+              <text x="321.1" y="103" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">终</text>
+              <text x="300" y="96" text-anchor="end" font-size="13" font-weight="800" fill="#b42334">红岛火车站</text>
+              <text x="300" y="112" text-anchor="end" font-size="10.5" fill="#435361">目标 19:00-19:10 到</text>
+            </g>
+          </svg>
+
+          <div class="map-scale-note">基于真实经纬度投影 · 点击任意编号查看详情与地址</div>
+        </div>
+
+        <!-- INSPECTOR -->
+        <aside class="map-inspector" id="map-inspector">
+          <div class="insp-img-wrap" id="insp-img-wrap">
+            <img src="assets/images/qingdao_station_alt.jpg" alt="青岛站" onclick="openLightbox('assets/images/qingdao_station_alt.jpg','青岛站（德国古典主义风格红瓦建筑，出站即老城区）')" />
+          </div>
+          <div class="insp-body" id="insp-body"></div>
+        </aside>
+      </div>
+
+      <div class="metro-strip">
+        <div><span class="metro-pill mp-1">1号线</span>青岛站 ↔ 青岛北站 <strong>12 站 ≈ 36 分钟</strong>，比 3 号线快 20 分钟。</div>
+        <div><span class="metro-pill mp-3">3号线</span>人民会堂 ↔ 五四广场 ≈ 12–15 分钟；全程到北站需 46 分钟。</div>
+        <div><span class="metro-pill mp-8">8号线</span>2026-09-22 南段贯通！<strong>五四广场直达红岛火车站</strong> ≈ 30–40 分钟。</div>
+        <div style="color:var(--bad);"><strong>⚠ 间隔与快车：</strong>8 号线平峰/周末约 <strong>12–16 分钟一班</strong>；<strong>大站快车不停红岛火车站</strong>，上车看清屏显！</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: DYNAMIC TIMELINE -->
+  <section id="timeline">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">MINUTE-BY-MINUTE ITINERARY</div>
+        <h2 id="tl-heading">完整时间表｜路线 A（老城闭环 · 适合有大箱子）</h2>
+        <p class="sec-desc">每一段都留足元旦等位、冬季穿行与进站安检缓冲。勾选「已完成」会保存在当前浏览器，方便当天边走边核对。</p>
+      </div>
+      <div class="route-pill-group" style="background:var(--bg-alt);border-color:var(--line);">
+        <button class="route-pill active" style="color:var(--ink-2);" data-route="A" onclick="setRoute('A')">路线 A｜老城闭环</button>
+        <button class="route-pill" style="color:var(--ink-2);" data-route="B" onclick="setRoute('B')">路线 B｜五四广场直达</button>
+      </div>
+    </div>
+
+    <div class="timeline-summary-bar">
+      <div id="tl-route-desc" style="font-size:13.5px;color:var(--ink-2);"><strong>核心逻辑：</strong>行李存青岛站 → 吃完一路向东逛老城 → 17:50 回站取箱 → 1 号线转 8 号线 / 打车去红岛。</div>
+      <div class="tl-progress-wrap">
+        <span>行程打卡进度</span>
+        <div class="progress-bar"><div class="progress-fill" id="tl-progress-fill"></div></div>
+        <strong class="num" id="tl-progress-text">0/0</strong>
+      </div>
+    </div>
+
+    <div class="timeline" id="timeline-container"></div>
+  </section>
+
+  <!-- SECTION 4: FOOD RECOMMENDATIONS & REVIEWS -->
+  <section id="food">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">LUNCH NEAR QINGDAO STATION</div>
+        <h2>青岛站附近午餐精选 & 真实口碑（好差评对照）</h2>
+        <p class="sec-desc">均位于青岛站步行 10–18 分钟辐射圈内，尽量 <strong>11:35 前到店</strong>避开元旦 12:00 排队潮。注：以下餐品图均为<strong>菜品示意参考图</strong>（非门店实拍）。</p>
+      </div>
+    </div>
+
+    <div class="card-grid-3" id="food-grid"></div>
+
+    <div class="blacklist-box">
+      <div>
+        <strong>🚫 重点避坑黑名单：火车站正对面主动拉客的“海鲜大排档” & 无明码标价小馆</strong><br/>
+        <span style="font-size:12.6px;">点单前务必看清计价单位是<strong>“两”还是“斤/份”</strong>，只选老字号、连锁或口碑明码标价小馆；红岛站也几乎没吃的，下午离开市区前务必垫饱或买面包/饭团。</span>
+      </div>
+      <a class="btn xhs" href="https://www.xiaohongshu.com/search_result?keyword=%E9%9D%92%E5%B2%9B%E7%AB%99%E9%99%84%E8%BF%91%E7%BE%8E%E9%A3%9F%E9%81%BF%E5%9D%91" target="_blank" rel="noopener">小红书搜最新避坑 ↗</a>
+    </div>
+  </section>
+
+  <!-- SECTION 5: LANDMARK REVIEWS & PHOTO GALLERY -->
+  <section id="spots">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">SPOTS, HONEST REVIEWS & PHOTOS</div>
+        <h2>沿途景点真实评价（好评为主 + 几条大实话槽点）</h2>
+        <p class="sec-desc">不加滤镜，把值得去的地方和真实缺点都写清楚，方便你在刮冷风的时候果断取舍。点击任意图片可放大预览。</p>
+      </div>
+    </div>
+
+    <div class="card-grid-3" id="spots-grid"></div>
+
+    <div style="margin-top:28px;">
+      <h3 style="margin:0 0 4px;font-size:20px;">📸 青岛实景图集预览（点击放大 · 支持 ← → 键切换）</h3>
+      <p style="margin:0;font-size:13px;color:var(--ink-3);">以下 18 张均为 Wikimedia Commons 真实摄影作品（含部分冬季实景，含八大关花石楼供延展参考），点击任意照片可放大预览。</p>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: EVACUATION & WEIHAI -->
+  <section id="evac">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">TRANSFER TO HONGDAO & WEIHAI</div>
+        <h2>胶州湾撤离方案 & 威海 21:30 深夜衔接</h2>
+        <p class="sec-desc">青岛站距红岛站约 <strong>35–45 公里</strong>，绝不是顺手就能到的近郊站。按你的行李和同行人数直接对号入座：</p>
+      </div>
+    </div>
+
+    <div class="evac-grid" id="evac-cards">
+      <div class="card evac-card highlight" data-evac="A">
+        <h3><span class="tag sea">路线 A · 地铁首选</span> 青岛站 → 红岛站</h3>
+        <ol>
+          <li><strong>17:45 前</strong>回青岛站附近取完行李（注意东/西广场位置）。</li>
+          <li><strong>17:50 上地铁</strong>（已含 1/1 晚间演唱会客流缓冲）：乘 <span class="metro-pill mp-1">1号线</span>（往东郭庄方向，12 站约 <strong>36 分钟</strong>，<strong>千万别坐更慢的 3 号线！</strong>）。</li>
+          <li>约 <strong>18:26</strong> 抵<strong>青岛北站</strong>，看头顶洋红色标识站内换乘 <span class="metro-pill mp-8">8号线</span>（往胶州北站方向，约 5 站 <strong>15–20 分钟</strong>，等车留 12–16 分钟）。</li>
+          <li>约 <strong>18:55–19:05</strong> 抵红岛火车站，票价约 <strong>¥6–7</strong>。</li>
+        </ol>
+      </div>
+
+      <div class="card evac-card" data-evac="B">
+        <h3><span class="tag tile">路线 B · 地铁直达最顺</span> 五四广场站 → 红岛站</h3>
+        <ol>
+          <li>在万象城提前吃好晚饭、买好水和干粮。</li>
+          <li><strong>18:05（最晚 18:10）</strong>进<strong>五四广场站</strong>，乘 <span class="metro-pill mp-8">8号线</span>（2026-09-22 全线贯通！往胶州北站方向，免换乘直达）。</li>
+          <li>跨海运行约 <strong>30–40 分钟</strong>（共 12 站间隔），加上等车及 1/1 演唱会客流缓冲，约 <strong>18:55–19:05</strong> 到站，票价约 <strong>¥6</strong>。</li>
+          <li><strong>核对提醒</strong>：上车前看屏显确认是<strong>各站停的常规列车</strong>，大站快车不停红岛站！</li>
+        </ol>
+      </div>
+
+      <div class="card evac-card">
+        <h3><span class="tag">打车 / 网约车备选</span> 走胶州湾大桥</h3>
+        <ul>
+          <li><strong>出发时间</strong>：<strong>18:10–18:15</strong>（无论青岛站还是五四广场出发）。</li>
+          <li><strong>耗时</strong>：不堵车约 40–50 分钟；元旦傍晚返程留足 <strong>60 分钟</strong>缓冲。</li>
+          <li><strong>费用</strong>：约 <strong>¥120–160</strong>（含大桥/高速通行费，以实时预估为准）。</li>
+          <li><strong>适合</strong>：大件行李多、3–4 人AA（人均 ¥35–45），省去上下地铁搬箱子。若遇大雪/结冰/封桥请果断改乘地铁！</li>
+        </ul>
+      </div>
+
+      <div class="card evac-card">
+        <h3><span class="tag warn">换乘避坑</span> 为什么要避开 3 号线长途 & 误坐快车</h3>
+        <ul>
+          <li>青岛站→青岛北站：<strong>1 号线 12 站约 36 分钟</strong> vs 3 号线 22 站约 45–47 分钟，走错白白多耗 10–20 分钟。</li>
+          <li>8 号线早晚开行“大站快车”（仅停五四广场、西吴家村、青岛北站、胶东机场、胶州北站），<strong>不停红岛站</strong>。虽正常 18:15 不在快车时段，仍建议顺眼看清屏显。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="hub-grid">
+      <div class="card hub-card">
+        <img src="assets/images/qingdao_station_alt.jpg" alt="青岛站外观" onclick="openLightbox('assets/images/qingdao_station_alt.jpg','青岛站外观（东广场靠近栈桥、地铁 A/B/C/G/K/L 口）')" />
+        <div class="hub-body">
+          <h4>青岛站 · 出入口实操</h4>
+          <ul>
+            <li><strong>东广场（主力）</strong>：近胶济铁路博物馆、栈桥方向，地铁 <strong>A / B / C / K / L / G 口</strong>均在这里（<strong>G 口配无障碍电梯</strong>，去栈桥方便）。</li>
+            <li><strong>西广场</strong>：费县路/西镇方向，可经站内通道或 C 口步行。</li>
+            <li>去九龙餐厅建议从东广场/D 口方向步行约 14 分钟。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card hub-card">
+        <img src="assets/images/qingdao_north.jpg" alt="青岛北站外观" onclick="openLightbox('assets/images/qingdao_north.jpg','青岛北站（1/3/8 号线三线换乘枢纽）')" />
+        <div class="hub-body">
+          <h4>青岛北站 · 1→8 换乘指引</h4>
+          <ul>
+            <li>青岛北站是 <strong>1 / 3 / 8 号线三线换乘枢纽</strong>，并无缝衔接国铁。</li>
+            <li>下车后抬头盯紧<strong>洋红色（8 号线）</strong>与<strong>“红岛火车站/胶州北站”</strong>方向指引牌，走扶梯/换乘通道即可到达，通常只需几分钟。</li>
+            <li>记得提前用<strong>青岛地铁 APP</strong> 看下一班 8 号线实时倒计时！</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card hub-card">
+        <img src="assets/images/hongdao_station.jpg" alt="红岛站航拍（周边较为空旷）" onclick="openLightbox('assets/images/hongdao_station.jpg','红岛站航拍实景——可以看到站房规模极大，但周边尚未成熟开发，几乎无餐饮配套')" />
+        <div class="hub-body">
+          <h4>红岛站 · 进站与检票</h4>
+          <ul>
+            <li>从航拍也能看出：<strong>站体大、周边空旷、基本无餐饮</strong>，顶多自动贩卖机。</li>
+            <li>高铁一般开车前 <strong>15–20 分钟开始检票、前 5 分钟停止检票</strong>（19:51 发车 → 19:46 停检）。</li>
+            <li>预留 <strong>40–50 分钟</strong>安检、实名核验及找检票口最稳妥。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="weihai-banner">
+      <div>
+        <h3>🌙 别忘了 21:30 抵达威海站！（很多人都忽略了这一点）</h3>
+        <p><strong>威海目前没有地铁 / 轻轨！</strong>晚上 21:30 常规公交绝大多数已收车。出站后直接去<strong>出租车乘车点</strong>或地下停车场<strong>网约车上车点</strong>（旅客集中到达时可能排队，快到站前可提前叫车）。住宿推荐直接订在<strong>威海站 / 韩乐坊商圈</strong>（车程约 10 分钟、酒店与便利店密集），<strong>务必提前下单并致电前台说明预计 22:00 左右晚到</strong>！威海夜间海风同样极冷，出站记得戴好帽子围巾。</p>
+      </div>
+      <div style="text-align:right;">
+        <div class="num" style="font-size:26px;font-weight:800;">21:30</div>
+        <div style="font-size:12px;opacity:0.82;">无地铁 · 提前叫车</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: BUDGET & CHECKLIST -->
+  <section id="budget">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">BUDGET & CHECKLIST</div>
+        <h2>交互式预算估算器 & 行前 / 当天清单</h2>
+        <p class="sec-desc">按人数、交通和餐标实时算出人均与总预算；清单勾选状态自动保存在你的浏览器中。</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <!-- BUDGET -->
+      <div class="card pad">
+        <h3 style="margin:0 0 12px;font-size:19px;">💰 1 月 1 日青岛 8 小时预算估算器</h3>
+        <div class="budget-controls">
+          <div class="ctrl-row">
+            <span class="ctrl-label">同行人数</span>
+            <button class="seg-btn active" data-b-people="1" onclick="setBudget('people',1)">1 人</button>
+            <button class="seg-btn" data-b-people="2" onclick="setBudget('people',2)">2 人</button>
+            <button class="seg-btn" data-b-people="3" onclick="setBudget('people',3)">3 人</button>
+            <button class="seg-btn" data-b-people="4" onclick="setBudget('people',4)">4 人</button>
+          </div>
+          <div class="ctrl-row">
+            <span class="ctrl-label">撤离交通</span>
+            <button class="seg-btn active" data-b-mode="mA" onclick="setBudget('mode','mA')">路线 A 地铁</button>
+            <button class="seg-btn" data-b-mode="mB" onclick="setBudget('mode','mB')">路线 B 地铁</button>
+            <button class="seg-btn" data-b-mode="taxi" onclick="setBudget('mode','taxi')">打车走大桥</button>
+          </div>
+          <div class="ctrl-row">
+            <span class="ctrl-label">餐饮档位</span>
+            <button class="seg-btn" data-b-food="low" onclick="setBudget('food','low')">平价快手</button>
+            <button class="seg-btn active" data-b-food="mid" onclick="setBudget('food','mid')">本地馆子(九龙/水饺)</button>
+            <button class="seg-btn" data-b-food="high" onclick="setBudget('food','high')">海鲜正餐</button>
+          </div>
+        </div>
+
+        <div class="budget-result">
+          <div class="br-box main">
+            <div class="br-k">预计人均花费（不含往返火车票）</div>
+            <div class="br-v num" id="b-per">¥135</div>
+          </div>
+          <div class="br-box">
+            <div class="br-k" id="b-total-label">1 人总计（元）</div>
+            <div class="br-v num" id="b-total">¥135</div>
+          </div>
+        </div>
+
+        <div class="budget-bar" id="budget-bar"></div>
+        <table class="budget-items" id="budget-items"></table>
+        <p style="margin:10px 0 0;font-size:11.5px;color:var(--ink-3);">注：以上为参考估算，实际价格以门店菜单、地铁计价、网约车实时报价及寄存点收费为准。</p>
+      </div>
+
+      <!-- CHECKLIST -->
+      <div class="card pad">
+        <div class="cl-head">
+          <h3 style="margin:0;font-size:19px;">✅ 行前与当天必备清单</h3>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <strong class="num" style="font-size:13px;color:var(--good);" id="cl-count">0/0</strong>
+            <button class="btn" style="padding:4px 9px;font-size:11.5px;" onclick="resetChecklist()">重置</button>
+          </div>
+        </div>
+        <div class="progress-bar" style="width:100%;margin-bottom:8px;"><div class="progress-fill" id="cl-progress"></div></div>
+        <div id="checklist-container"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: SOURCES, XHS SHORTCUTS & CREDITS -->
+  <section id="sources">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">REFERENCES & SHORTCUTS</div>
+        <h2>小红书搜索快捷入口、官方查询与 37 张图源许可</h2>
+        <p class="sec-desc">上方已嵌入 <strong>15 篇 TikHub 实时拉取的小红书原帖</strong>（经 <code>pgy/*</code> 通道，<code>app_v2/search_notes</code> 当前仍 HTTP 400）。如需自行继续搜最新动态，点下面快捷入口直达：</p>
+      </div>
+    </div>
+
+    <div class="xhs-grid">
+      <a class="xhs-link-card" href="https://www.xiaohongshu.com/search_result?keyword=%E9%9D%92%E5%B2%9B%E7%AB%99%E9%99%84%E8%BF%91%E7%BE%8E%E9%A3%9F%E5%8D%88%E9%A4%90" target="_blank" rel="noopener">
+        <div><strong>青岛站附近美食午餐</strong><div style="font-size:12px;color:var(--ink-3);">查看最新实拍排队与推荐</div></div>
+        <span class="xhs-pill">小红书</span>
+      </a>
+      <a class="xhs-link-card" href="https://www.xiaohongshu.com/search_result?keyword=%E4%B9%9D%E9%BE%99%E9%A4%90%E5%8E%85%20%E9%9D%92%E5%B2%9B" target="_blank" rel="noopener">
+        <div><strong>九龙餐厅（大沽路）</strong><div style="font-size:12px;color:var(--ink-3);">核对点单必点与真实排队</div></div>
+        <span class="xhs-pill">小红书</span>
+      </a>
+      <a class="xhs-link-card" href="https://www.xiaohongshu.com/search_result?keyword=%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5%E6%B5%B7%E9%B8%A5%201%E6%9C%88" target="_blank" rel="noopener">
+        <div><strong>1 月栈桥海鸥机位</strong><div style="font-size:12px;color:var(--ink-3);">近期海鸥密度与喂鸥技巧</div></div>
+        <span class="xhs-pill">小红书</span>
+      </a>
+      <a class="xhs-link-card" href="https://www.xiaohongshu.com/search_result?keyword=%E4%BF%A1%E5%8F%B7%E5%B1%B1%E5%8C%97%E9%97%A8%20%E6%97%8B%E8%BD%AC%E8%A7%82%E6%99%AF%E6%A5%BC" target="_blank" rel="noopener">
+        <div><strong>信号山北门省力攻略</strong><div style="font-size:12px;color:var(--ink-3);">看红蘑菇楼与踏浪观景台</div></div>
+        <span class="xhs-pill">小红书</span>
+      </a>
+      <a class="xhs-link-card" href="https://www.xiaohongshu.com/search_result?keyword=%E5%A4%A7%E5%AD%A6%E8%B7%AF%E7%BD%91%E7%BA%A2%E5%A2%99%20%E7%90%B4%E5%B1%BF%E8%B7%AF" target="_blank" rel="noopener">
+        <div><strong>大学路网红墙 & 琴屿路</strong><div style="font-size:12px;color:var(--ink-3);">最新机位与周边咖啡馆</div></div>
+        <span class="xhs-pill">小红书</span>
+      </a>
+      <a class="xhs-link-card" href="https://www.xiaohongshu.com/search_result?keyword=%E9%9D%92%E5%B2%9B%E7%AB%99%E5%88%B0%E7%BA%A2%E5%B2%9B%E7%AB%99%20%E5%9C%B0%E9%93%818%E5%8F%B7%E7%BA%BF" target="_blank" rel="noopener">
+        <div><strong>8 号线直达红岛站实测</strong><div style="font-size:12px;color:var(--ink-3);">核对最新发车间隔与体验</div></div>
+        <span class="xhs-pill">小红书</span>
+      </a>
+    </div>
+
+    <div class="phone-grid">
+      <div class="card phone-card">
+        <strong>信号山公园咨询</strong>
+        <a href="tel:0532-66991166" class="num">0532-66991166</a>
+        <div style="font-size:11.5px;color:var(--ink-3);">大风/降雪确认旋转楼开放</div>
+      </div>
+      <div class="card phone-card">
+        <strong>青岛地铁服务热线</strong>
+        <a href="tel:0532-55770000" class="num">0532-55770000</a>
+        <div style="font-size:11.5px;color:var(--ink-3);">首末车 / 失物 / 换乘咨询</div>
+      </div>
+      <div class="card phone-card">
+        <strong>中国天气网（青岛）</strong>
+        <a href="https://www.weather.com.cn/" target="_blank" rel="noopener">weather.com.cn ↗</a>
+        <div style="font-size:11.5px;color:var(--ink-3);">12/30–31 必查元旦预警</div>
+      </div>
+      <div class="card phone-card">
+        <strong>铁路官方 12306</strong>
+        <a href="https://www.12306.cn/" target="_blank" rel="noopener">12306.cn / 12306 ↗</a>
+        <div style="font-size:11.5px;color:var(--ink-3);">检票口、正晚点与退改签</div>
+      </div>
+    </div>
+
+    <div class="card pad credits-details">
+      <details>
+        <summary>展开查看全部 37 张图片真实来源、许可协议与说明（18 Wikimedia + 15 小红书实拍 + 4 菜品示意）</summary>
+        <table class="credits-table" id="credits-table"></table>
+        <p style="margin:10px 0 0;font-size:12px;color:var(--ink-3);">
+          • 数据参考：青岛地铁 8 号线南段 2026-09-22 开通公告及公开报道、Wikipedia（站点与景点坐标）、携程/Trip.com/去哪儿/大众点评公开索引口碑。<br/>
+          • 4 张美食图（<code>food_jiulong.jpg</code>、<code>food_paigu_rice.jpg</code>、<code>food_seafood_jiaozi.jpg</code>、<code>food_guotie_tianmo.jpg</code>）为 AI 生成的菜品示意参考图，已在对应卡片明确标注“菜品示意”，并非特定门店实拍。<br/>
+          • 15 张小红书 2026 年 10–12 月实拍封面图通过 TikHub 蒲公英接口（<code>pgy/*</code>）获取，保存于本地 <code>assets/images/xhs/</code>，仅作个人出行攻略参考，版权归原帖作者所有，每张均附带可直达的原帖 <code>noteLink</code>。<br/>
+          • 其余 18 张地标、街景、海鸥、跨海大桥及车站图均为 Wikimedia Commons / Wikipedia 实景摄影作品，保存于本地 <code>assets/images/</code>。
+        </p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div>青岛冬日 8 小时跨湾速游攻略｜2027 年 1 月 1 日（元旦）定制版 · 本地离线交互页面</div>
+  <div style="margin-top:4px;">出行前请务必再次核对 12306 车次/检票口、青岛地铁实时发车及 12 月 30–31 日最新天气预警。</div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览" onclick="if(event.target===this)closeLightbox()">
+  <button class="lb-btn lb-close" onclick="closeLightbox()" aria-label="关闭">×</button>
+  <button class="lb-btn lb-prev" onclick="stepLightbox(-1)" aria-label="上一张">‹</button>
+  <img class="lb-img" id="lb-img" src="" alt="" />
+  <button class="lb-btn lb-next" onclick="stepLightbox(1)" aria-label="下一张">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">已复制到剪贴板</div>
+
+<script>
+const STOPS = {
+  qd_station: {
+    title: "青岛站",
+    time: "11:10 抵达 · 路线 A 18:00 撤离",
+    img: "assets/images/qingdao_station_alt.jpg",
+    cap: "青岛站（红瓦德式古典建筑，出站即老城区核心）",
+    addr: "山东省青岛市市南区泰安路2号青岛站东广场",
+    desc: "全国罕见的“下车就能走去看海”的高铁站。东广场出站靠近栈桥、中山路及地铁 A/B/C/G/K/L 口（G 口带无障碍电梯）。",
+    bullets: ["推荐路线 A 的旅客把大箱子存东广场/地铁 G 口周边（途简单/存知己可查）", "去红岛站务必乘 1 号线（12 站 ≈36 min），比 3 号线快约 20 分钟！"],
+    jump: "#spot-qd_station"
+  },
+  jiulong: {
+    title: "九龙餐厅 / 万和春（午餐区）",
+    time: "11:35–12:45",
+    img: "assets/images/food_jiulong.jpg",
+    cap: "菜品示意参考图：辣炒蛤蜊、炸大排、葱拌八带（非门店实拍）",
+    addr: "山东省青岛市市南区大沽路6号九龙餐厅",
+    desc: "青岛老城区高人气午餐聚集带。首选九龙餐厅（大沽路，步行约 14 分钟），赶时间不想排队可选万和春排骨米饭（湖北路/中山路悦喜客来）。",
+    bullets: ["九龙午市 11:00–14:00，尽量 11:35 前到店少排队", "必点：五花肉炒比管、辣大肠、辣炒蛤蜊、香炸大排"],
+    jump: "#food"
+  },
+  zhanqiao: {
+    title: "栈桥 & 回澜阁",
+    time: "12:45–13:30",
+    img: "assets/images/zhanqiao.jpg",
+    cap: "栈桥、回澜阁及远景小青岛灯塔（2024 实拍）",
+    addr: "山东省青岛市市南区太平路12号栈桥",
+    desc: "1 月是西伯利亚红嘴鸥越冬最高峰！午后阳光柔和、比清晨暖和，非常适合拍人鸥同框。",
+    bullets: ["免费全天开放；喂海鸥自备无盐无糖白面包，忌油条重油零食", "长堤海风极硬，戴紧帽子手套，别在桥上买高价鸥粮"],
+    jump: "#spot-zhanqiao"
+  },
+  yinyu: {
+    title: "银鱼巷（宁阳路历史街区）",
+    time: "13:30–13:55",
+    img: "assets/images/zhongshan_club.jpg",
+    cap: "中山路/上街里冬日实景：百年红瓦街区（冬季穿羽绒服实拍）",
+    addr: "山东省青岛市市南区宁阳路银鱼巷",
+    desc: "百年里院改造的文艺街区，紧邻青岛站与教堂。冬日太冷时最适合拐进 M Stand 或 Berry Beans 喝杯热咖啡缓口气。",
+    bullets: ["街区免费开放，室内咖啡馆密集", "顺路可瞄一眼中山路老字号与大鲍岛风貌"],
+    jump: "#spot-yinyu"
+  },
+  cathedral: {
+    title: "圣弥厄尔教堂（天主教堂）",
+    time: "13:55–14:20",
+    img: "assets/images/cathedral.png",
+    cap: "圣弥厄尔教堂哥特双塔立面（Wikimedia 实景）",
+    addr: "山东省青岛市市南区浙江路15号圣弥厄尔天主教堂",
+    desc: "标志性哥特式与罗马式双塔教堂，蓝天下红顶黄墙非常出片。广场常有白鸽与拍婚纱的新人。",
+    bullets: ["广场免费；内部约 ¥10（08:30–17:00，遇活动暂停入内）", "避坑：广场偏小，退到浙江路/安徽路拐角仰拍更好看；拒绝陌生人“免费帮拍”"],
+    jump: "#spot-cathedral"
+  },
+  signal_hill: {
+    title: "信号山公园 & 旋转观景楼",
+    time: "14:20–15:20",
+    img: "assets/images/xhs/xhs_chujiu_1222.jpg",
+    cap: "信号山红蘑菇楼与黄县路老城实拍 · @初九没烦恼（小红书 2026-12-22）",
+    xhs: "https://www.xiaohongshu.com/explore/6b2a4b7c000000000902f899?xsec_token=MBuQZbigXWyL28XoQfJqHALl7OcNcyONo3tLDrJgUkhsc=&xsec_source=pc_pgy",
+    addr: "山东省青岛市市南区齐东路信号山公园北门",
+    desc: "俯瞰青岛老城“红瓦绿树、碧海蓝天”的冠军机位！切记导航「信号山公园北门」（齐东路），全程平缓坡道约 10 分钟轻松登顶（西门龙山路全是陡台阶！）。",
+    bullets: ["公园免费；旋转观景楼约 ¥10，冬季 09:00–17:30（17:00 停售）", "旋转楼排队多就去露天平台/踏浪观景台，视野同样绝佳"],
+    jump: "#spot-signal_hill"
+  },
+  daxue: {
+    title: "大学路网红墙（青岛市美术馆外墙）",
+    time: "15:20–15:45",
+    img: "assets/images/xhs/xhs_yuki_oldtown.jpg",
+    cap: "老城区文艺街区实拍 · @Yuki🐳（小红书 2026-12-02）",
+    xhs: "https://www.xiaohongshu.com/explore/6b10fa8a000000000b03ba8a?xsec_token=MB8FcWPzILtZ1iTSQu-zBu9uBqe1HJIBif7s7gdgHHb4s=&xsec_source=pc_pgy",
+    addr: "山东省青岛市市南区大学路与鱼山路交叉口",
+    desc: "务必直接导航「大学路与鱼山路交叉口」！红墙与老洋房撞色转角，紧挨黄县路/龙江路漫画墙与独立咖啡馆。",
+    bullets: ["免费街区，但非步行街，拍照一定注意来往车辆！", "冷了可直接进大学路咖啡馆暖手坐会儿"],
+    jump: "#spot-daxue"
+  },
+  luxun: {
+    title: "鲁迅公园",
+    time: "15:45–16:00（风大可跳过）",
+    img: "assets/images/luxun_park.jpg",
+    cap: "鲁迅公园标志性红礁石海岸与松林（Wikimedia 实景）",
+    addr: "山东省青岛市市南区琴屿路1号鲁迅公园",
+    desc: "赤红礁石、松林与冬日湛蓝海水交错的滨海公园，免费开放，紧邻琴屿路与人民会堂地铁站。",
+    bullets: ["沿木栈道看冬浪拍礁石很有质感，但海风强", "注意台阶湿滑，路线 B 可从这里顺路走去人民会堂站坐 3 号线"],
+    jump: "#spot-qinyu"
+  },
+  qinyu: {
+    title: "琴屿路",
+    time: "16:00–16:25（视风力）",
+    img: "assets/images/qinyu_1.jpg",
+    cap: "琴屿路2号牌匾与蓝天梧桐（Wikimedia 实景）",
+    addr: "山东省青岛市市南区琴屿路",
+    desc: "一边海浪一边老院子的网红海滨小路，尽头连接小青岛白色灯塔，日落前后氛围感拉满。",
+    bullets: ["免费，但路面极窄且人车混行，走路靠边留心车辆", "大风刺骨或阴雾天果断跳过，去咖啡馆更舒服"],
+    jump: "#spot-qinyu"
+  },
+  xiaoqingdao: {
+    title: "小青岛（琴岛 · 建议远眺）",
+    time: "仅远眺，不建议硬挤进岛",
+    img: "assets/images/xiaoqingdao.jpg",
+    cap: "小青岛与标志性白色灯塔（Wikimedia 实景）",
+    addr: "山东省青岛市市南区琴屿路26号小青岛公园",
+    desc: "海上小岛与洁白灯塔，半日游时间偏紧，在栈桥或琴屿路远眺拍灯塔与海浪即可。",
+    bullets: ["小红书 2026-12-09 实测小青岛公园免费无需门票", "无需为进岛压缩撤离红岛站的缓冲时间"],
+    jump: "#spot-qinyu"
+  },
+  rmht: {
+    title: "人民会堂站（地铁 3 号线）",
+    time: "路线 B 约 16:05 上车",
+    img: "assets/images/may_fourth_alt.jpg",
+    cap: "乘 3 号线 12-15 分钟即达五四广场商圈",
+    addr: "青岛地铁3号线人民会堂站",
+    desc: "路线 B 的关键接驳站！逛完大学路/鲁迅公园直接在此上 3 号线（往青岛北站方向），坐到五四广场站约 12–15 分钟。",
+    bullets: ["可换乘 4 号线", "比步行折返青岛站省下约 30 分钟！"],
+    jump: "#evac"
+  },
+  may_fourth: {
+    title: "五四广场 & 青岛万象城",
+    time: "路线 B 16:25–18:15",
+    img: "assets/images/may_fourth.jpg",
+    cap: "五四广场标志性“五月的风”雕塑（Wikimedia 实景）",
+    addr: "山东省青岛市市南区东海西路五四广场",
+    desc: "路线 B 的收官地标！看 16:54 浮山湾日落 + 钻进万象城吹暖气吃早晚饭。2026-09-22 起 8 号线南段已贯通，五四广场可免换乘直达红岛站！",
+    bullets: ["18:15（最晚 18:20）必进 8 号线站台，别等 19:00 灯光秀", "认准各站停常规列车，大站快车不停红岛火车站"],
+    jump: "#spot-may_fourth"
+  },
+  qd_north: {
+    title: "青岛北站（1/3/8 换乘枢纽）",
+    time: "路线 A 约 18:36 换乘",
+    img: "assets/images/qingdao_north.jpg",
+    cap: "青岛北站西立面（Wikimedia 实景）",
+    addr: "山东省青岛市李沧区静乐路1号青岛北站",
+    desc: "路线 A 由地铁 1 号线换乘 8 号线的核心节点。按洋红色标识牌走通道换乘 8 号线（往胶州北站方向），至红岛火车站仅需 15–20 分钟。",
+    bullets: ["8 号线平峰/周末约 12–16 分钟一班", "可提前在青岛地铁 APP 查实时到站倒计时"],
+    jump: "#evac"
+  },
+  hongdao: {
+    title: "红岛火车站（终点撤离）",
+    time: "目标 19:00–19:10 到 · 19:51 发车",
+    img: "assets/images/hongdao_station.jpg",
+    cap: "红岛站航拍实景——周边非常空旷，务必提前吃饱带水",
+    addr: "山东省青岛市城阳区河套街道红岛站",
+    desc: "距市南老城区 35–45 公里的偏远大站，站内与周边几乎无正餐配套。19:51 发车前往威海（21:30 抵达），一般提前 15–20 分钟检票、前 5 分钟停检。",
+    bullets: ["务必自带水与干粮进站候车", "预留至少 40–50 分钟安检找检票口"],
+    jump: "#spot-hongdao"
+  }
+};
+
+const TIMELINE_BASE = [
+  { id: "t1", time: "11:10–11:25", dur: "15 分钟", kind: "transit", title: "抵达青岛站 · 出站与存包", routes: ["A","B"],
+    img: "assets/images/qingdao_station_alt.jpg", imgCap: "青岛站实景",
+    desc: "从东广场出站（A/B/C/G/K/L 口均在此，G 口带无障碍电梯）。路线 A 的旅客在东广场/地铁 G 口周边合作点先存好行李；轻装路线 B 直接开走！",
+    tags: ["出站即老城", "大箱存东广场 ≈¥10/天"], addr: "山东省青岛市市南区泰安路2号青岛站东广场" },
+  { id: "t2", time: "11:25–12:45", dur: "80 分钟", kind: "food", title: "午餐：抢早第一波，避开元旦排队", routes: ["A","B"],
+    img: "assets/images/food_jiulong.jpg", imgCap: "菜品示意参考图",
+    desc: "步行 10–14 分钟到餐厅，争取 11:35 前入座！首选九龙餐厅（大沽路，老牌家常菜）；不想排队改吃万和春排骨砂锅米饭（热乎出餐快）或老方子锅贴甜沫。",
+    tags: ["首选九龙餐厅", "快手万和春", "避开车站拉客海鲜"], addr: "山东省青岛市市南区大沽路6号九龙餐厅" },
+  { id: "t3", time: "12:45–13:30", dur: "45 分钟", kind: "spot", title: "栈桥 & 回澜阁（1 月喂海鸥黄金窗口）", routes: ["A","B"],
+    img: "assets/images/xhs/xhs_huang_1210.jpg", imgCap: "栈桥12/10海鸥实况·@黄小球",
+    desc: "免费全天开放。下午 13:00 左右有阳光最暖和，万鸥齐飞超治愈。带无盐无糖白面包/吐司抛喂，别喂油条零食，别在桥上买高价鸥粮。海风极大，帽子围巾手套戴严！",
+    tags: ["免费", "红嘴鸥高峰", "长堤防风防滑"], addr: "山东省青岛市市南区太平路12号栈桥" },
+  { id: "t4", time: "13:30–14:20", dur: "50 分钟", kind: "spot", title: "银鱼巷（室内咖啡缓口气）→ 圣弥厄尔教堂", routes: ["A","B"],
+    img: "assets/images/cathedral.png", imgCap: "圣弥厄尔教堂",
+    desc: "从栈桥步行 10–15 分钟进避风老城。银鱼巷太冷就进 M Stand / Berry Beans 喝热咖啡；再到圣弥厄尔教堂拍哥特双塔（广场免费；内部约 ¥10，遇活动停入内）。",
+    tags: ["避风街区", "广场免费/内部¥10", "拒拍免费照"], addr: "山东省青岛市市南区浙江路15号圣弥厄尔天主教堂" },
+  { id: "t5", time: "14:20–15:20", dur: "60 分钟", kind: "spot", title: "信号山公园 + 红蘑菇旋转观景楼（北门进！）", routes: ["A","B"],
+    img: "", imgCap: "",
+    desc: "从教堂步行上坡约 15 分钟。强烈推荐从北门（齐东路）进，爬升少约 10 分钟登顶！360° 俯瞰红瓦绿树碧海蓝天，旋转楼排队太多直接去露天/踏浪观景台同样惊艳。",
+    tags: ["公园免费/登楼¥10", "北门最省力", "17:00 停止售票"], addr: "山东省青岛市市南区齐东路信号山公园北门" },
+  { id: "t6", time: "15:20–16:05", dur: "45 分钟", kind: "spot", title: "大学路网红墙 → 鲁迅公园 / 琴屿路（看风力取舍）", routes: ["A","B"],
+    img: "assets/images/qinyu_2.jpg", imgCap: "琴屿路/汇泉海岸红礁石",
+    desc: "下山 10–15 分钟到大学路红墙拍照（注意机动车道安全！冷了进李想咖等老牌咖啡馆）。风不刺骨再步行 10–15 分钟逛鲁迅公园红礁石与琴屿路远眺小青岛白灯塔。",
+    tags: ["免费", "车多注意安全", "风大可直接跳过海边"], addr: "山东省青岛市市南区大学路7号青岛市美术馆" },
+  { id: "t7A", time: "16:05–17:00", dur: "55 分钟", kind: "spot", title: "老城海岸日落（约 16:54 日落）", routes: ["A"],
+    img: "assets/images/zhanqiao_alt.jpg", imgCap: "青岛湾海岸",
+    desc: "留在琴屿路或折返中山路/栈桥看绝美冬日海面夕阳。天一擦黑气温骤降，立刻往室内老街（中山路/大鲍岛）移动。",
+    tags: ["日落 16:54", "老城闭环"], addr: "山东省青岛市市南区琴屿路" },
+  { id: "t8A", time: "17:00–17:45", dur: "45 分钟", kind: "food", title: "提前吃早晚饭 + 买干粮 + 回青岛站取箱", routes: ["A"],
+    img: "assets/images/food_paigu_rice.jpg", imgCap: "菜品示意参考图",
+    desc: "重要！红岛站没正餐，在中山路/青岛站周边吃顿热乎简餐（万和春/老方子锅贴甜沫/便利店热食+水）。17:45 前取好寄存行李（为 1/1 晚 19:00 健身中心演唱会 8 号线客流多留 10 分钟）。",
+    tags: ["必吃早晚饭", "17:45 前取箱"], addr: "山东省青岛市市南区中山路67号万和春" },
+  { id: "t9A", time: "17:50–19:00", dur: "70 分钟", kind: "transit", title: "撤离：青岛站 → 1 号线 → 青岛北站 → 8 号线 → 红岛站", routes: ["A"],
+    img: "assets/images/qingdao_north.jpg", imgCap: "青岛北站换乘",
+    desc: "准点首选 1 号线（12 站约 36 分钟，别坐更慢的 3 号线！）→ 青岛北站看洋红标志换 8 号线（15–20 分钟，当晚有 ONER 演唱会去健身中心站，早 10 分钟走最稳！）。或 18:05 直接打车走胶州湾大桥（¥120–160）。",
+    tags: ["1号线更快", "演唱会防拥挤", "打车备选¥120-160"], addr: "山东省青岛市城阳区河套街道红岛站" },
+  { id: "t7B", time: "16:05–17:00", dur: "55 分钟", kind: "spot", title: "地铁 3 号线 → 五四广场看浮山湾日落（约 16:54）", routes: ["B"],
+    img: "assets/images/may_fourth.jpg", imgCap: "五四广场",
+    desc: "从人民会堂站（或汇泉广场站）上 3 号线，约 12–15 分钟到五四广场。刚好赶上浮山湾落日余晖与蓝调时刻，不走回头路！",
+    tags: ["3号线约15分钟", "日落 16:54", "免折返"], addr: "山东省青岛市市南区东海西路五四广场" },
+  { id: "t8B", time: "17:00–18:05", dur: "65 分钟", kind: "food", title: "五四广场 / 青岛万象城吹暖气吃晚饭 + 备干粮", routes: ["B"],
+    img: "assets/images/xhs/xhs_yangcun_54food.jpg", imgCap: "小红书 7 家推荐封面",
+    desc: "五四广场旁即是万象城，暖和方便；周边小红书实测还有老谢烧烤野馄饨（大棒骨胡椒汤巨暖）、肥三土菜馆、宴小馆！记得买好水和零食带去红岛站。别等灯光秀！",
+    tags: ["室内暖和", "老谢野馄饨/万象城", "18:05 撤离"], addr: "山东省青岛市市南区山东路6号青岛万象城" },
+  { id: "t9B", time: "18:05–19:00", dur: "55 分钟", kind: "transit", title: "撤离：五四广场站 8 号线直达红岛火车站（免换乘！）", routes: ["B"],
+    img: "assets/images/jiaozhou_bridge.jpg", imgCap: "胶州湾跨湾走廊",
+    desc: "8 号线南段已于 2026-09-22 贯通！当晚 19:00 健身中心有演唱会，建议 18:05（最晚 18:10）进站乘往胶州北站方向的各站停常规列车（跨海约 30–40 分钟）。切勿误上大站快车！",
+    tags: ["免换乘直达", "演唱会早10分", "认准常规列车"], addr: "青岛地铁8号线五四广场站" },
+  { id: "t10", time: "19:10–19:51", dur: "41 分钟", kind: "alert", title: "红岛站安检候车 → 发车前往威海", routes: ["A","B"],
+    img: "assets/images/hongdao_station.jpg", imgCap: "红岛站航拍",
+    desc: "高铁一般开车前 15–20 分钟检票、前 5 分钟（19:46）停检。元旦早到更稳！19:51 发车，21:30 抵威海站（提醒：威海无地铁，快到站前提前预约网约车！）。",
+    tags: ["19:46 停止检票", "21:30 抵威海（无地铁）"], addr: "山东省青岛市城阳区河套街道红岛站" }
+];
+
+const FOOD_DATA = [
+  {
+    name: "九龙餐厅（大沽路店）",
+    badge: "首选 · 小红书实测",
+    badgeCls: "pick",
+    price: "人均 ¥60–90",
+    sub: "距青岛站步行约 1 km / 14 分钟 · 午市 11:00–14:00",
+    img: "assets/images/xhs/xhs_panghu_food.jpg",
+    imgNote: "九龙辣大肠实拍 · @胖虎逛吃哐哧🚙",
+    pros: ["极具市井烟火气的青岛老牌苍蝇馆子，本地人也常去", "小红书 12/5 实测：辣大肠 duáng duáng 入味、炸大排“香迷糊了”", "五花肉炒比管、蛤蜊小白菜菜量扎实、明码标价"],
+    cons: ["店面小、座位逼仄，饭点拼桌与大排队是常态", "实测吐槽：装修后香辣鱿鱼条味道比以前略差一点点；多点肉菜人均会到 ¥90"],
+    tip: "11:35 前到店少排很多队！地址：市南区大沽路 6 号（近山东外贸大厦对面）。",
+    addr: "山东省青岛市市南区大沽路6号九龙餐厅",
+    xhs: "https://www.xiaohongshu.com/explore/6b1421b800000000060252b0?xsec_token=MBREVgqx1yZw9bzKJQzrr6wYO-4G6iH2DnT5q-gQKerbg=&xsec_source=pc_pgy"
+  },
+  {
+    name: "万和春排骨砂锅米饭",
+    badge: "快手 · 冬季巨暖",
+    badgeCls: "",
+    price: "人均 ¥30–45",
+    sub: "湖北路店 / 中山路67号悦喜客来店 · 步行 10–12 分钟",
+    img: "assets/images/food_paigu_rice.jpg",
+    imgNote: "菜品示意（非实拍）",
+    pros: ["青岛非遗老字号国民快餐，翻台极快不用久等", "脊骨炖得软烂脱骨，配热汤豆腐白菜泡饭，零度天吃超治愈", "连锁卫生稳定，也很适合 17:00 撤离前垫一顿"],
+    cons: ["汤汁油脂偏重，吃多了容易腻", "本质是高配快餐，别抱“海鲜大餐”预期"],
+    tip: "适合刚下车赶时间或天气太冷想秒喝热汤的人。",
+    addr: "山东省青岛市市南区中山路67号万和春排骨砂锅米饭",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%87%E5%92%8C%E6%98%A5%E6%8E%92%E9%AA%A8%E7%B1%B3%E9%A5%AD%20%E9%9D%92%E5%B2%9B"
+  },
+  {
+    name: "船歌鱼水饺 / 双合园",
+    badge: "环境好 · 海鲜水饺",
+    badgeCls: "",
+    price: "人均 ¥70–110",
+    sub: "船歌创始店：瞿塘峡路39号（步行15-18分）｜双合园：中山路商圈",
+    img: "assets/images/food_seafood_jiaozi.jpg",
+    imgNote: "菜品示意（非实拍）",
+    pros: ["船歌墨鱼/黄花鱼/鲅鱼三色水饺标准化高、环境整洁", "双合园在本地口碑更扎根，大馅海三鲜与鲁菜性价比更高", "带长辈或同行多人想要宽敞舒适座位时最稳"],
+    cons: ["船歌定价偏游客向，部分菜品味道中规中矩", "双合园热门分店饭点也要排队"],
+    tip: "想坐得舒服选船歌（路线 B 也可在万象城吃）；想更接地气且实惠优先双合园。",
+    addr: "山东省青岛市市南区瞿塘峡路39号船歌鱼水饺",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E5%8F%8C%E5%90%88%E5%9B%AD%20%E8%88%B9%E6%AD%8C%E9%B1%BC%E6%B0%B4%E9%A5%BA%20%E9%9D%92%E5%B2%9B"
+  },
+  {
+    name: "众品·老方子锅贴甜沫",
+    badge: "平价 · 小红书实测",
+    badgeCls: "",
+    price: "人均 ¥20–30",
+    sub: "市南区中山路31号 · 步行约 1 km / 12–15 分钟",
+    img: "assets/images/food_guotie_tianmo.jpg",
+    imgNote: "菜品示意（非实拍）",
+    pros: ["小红书 12/5 实测：牛肉、肉三鲜、素（西葫芦）锅贴全部不踩雷", "底煎金黄酥脆、人均仅 ¥20 左右，出餐快"],
+    cons: ["店面不大、偏社区小吃铺", "真实槽点：甜沫口感偏像咸胡辣汤，很多外地人喝不惯——建议几人先合点 1 碗尝鲜！"],
+    tip: "强烈推荐加点一份西葫芦素锅贴，别一口气每人一碗甜沫。",
+    addr: "山东省青岛市市南区中山路31号老方子锅贴",
+    xhs: "https://www.xiaohongshu.com/explore/6b1421b800000000060252b0?xsec_token=MBREVgqx1yZw9bzKJQzrr6wYO-4G6iH2DnT5q-gQKerbg=&xsec_source=pc_pgy"
+  },
+  {
+    name: "五四广场晚饭（路线 B 宝藏清单）",
+    badge: "路线 B · 小红书 7 家推荐",
+    badgeCls: "",
+    price: "人均 ¥50–100",
+    sub: "老谢烧烤野馄饨 / 肥三土菜馆 / 宴小馆 / 青岛万象城",
+    img: "assets/images/xhs/xhs_yangcun_54food.jpg",
+    imgNote: "小红书博主 @羊村懒羊羊 合集封面",
+    pros: ["老谢烧烤野馄饨：大棒骨胡椒汤现包馄饨，冬日喝完巨暖！", "肥三土菜馆现炒爆炒小公鸡配手工大饼；宴小馆明虾烧白菜环境安静", "不想出室外受冻直接进青岛万象城吃，买水和干粮最顺手"],
+    cons: ["老谢与肥三在晚饭饭点易等位，赶 18:05 的 8 号线请提前 17:00 开吃"],
+    tip: "来自小红书 @羊村懒羊羊（2026-10-28）五四广场周边就餐指南实测。",
+    addr: "山东省青岛市市南区山东路6号青岛万象城",
+    xhs: "https://www.xiaohongshu.com/explore/6ae1b15d00000000350239d0?xsec_token=MBBv8JFKLpZE9hfTFgn6tdWmS7Zqa0K-8qctJOpF_o78E=&xsec_source=pc_pgy"
+  },
+  {
+    name: "沿途咖啡歇脚（防冻神器）",
+    badge: "冬日保命 · 室内避寒",
+    badgeCls: "",
+    price: "人均 ¥25–45",
+    sub: "银鱼巷 M Stand / Berry Beans · 大学路 李想咖",
+    img: "assets/images/zhongshan_club.jpg",
+    imgNote: "上街里冬日街景实拍",
+    pros: ["M Stand 银鱼巷工业风红砖两层空间大，适合坐下来暖手", "Berry Beans 黑糖玉桂拿铁冬天超驱寒", "大学路老店李想咖复古治愈，逛累了能充会儿电"],
+    cons: ["元旦下午热门窗边座位紧俏，可能要等位", "咖啡甜点单价与一线城市持平"],
+    tip: "冬游秘诀：走 25 分钟户外 → 进咖啡馆回血 15 分钟，完全不会冻崩溃。",
+    addr: "山东省青岛市市南区宁阳路银鱼巷M Stand",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E9%9D%92%E5%B2%9B%E9%93%B6%E9%B1%BC%E5%B7%B7%20%E5%A4%A7%E5%AD%A6%E8%B7%AF%20%E5%92%96%E5%95%A1"
+  }
+];
+
+const SPOTS_DATA = [
+  {
+    id: "spot-qd_station",
+    name: "青岛站",
+    badge: "终点也是起点",
+    badgeCls: "",
+    price: "免费 · 交通枢纽",
+    sub: "地铁 1 / 3 号线 · 东广场近栈桥与海边",
+    img: "assets/images/qingdao_station_alt.jpg",
+    imgNote: "Wikimedia 实景",
+    pros: ["红瓦钟楼德式风貌本身就是风景，出站步行即到海边", "周边步行圈覆盖栈桥、中山路、银鱼巷和大量老字号"],
+    cons: ["老城区周边多单行道且节假日易拥堵，打车绕行费时", "车站正对面拉客海鲜摊多，需留心避开"],
+    tip: "进出站尽量认准东广场与地铁 G 口（带电梯）。",
+    addr: "山东省青岛市市南区泰安路2号青岛站东广场",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E9%9D%92%E5%B2%9B%E7%AB%99%20%E6%8B%8D%E7%85%A7%20%E5%AF%84%E5%AD%98"
+  },
+  {
+    id: "spot-zhanqiao",
+    name: "栈桥 & 回澜阁",
+    badge: "冬季必去 NO.1",
+    badgeCls: "pick",
+    price: "免费 · 全天",
+    sub: "1 月红嘴鸥最高峰 · 建议 12:45–13:30",
+    img: "assets/images/zhanqiao_alt.jpg",
+    imgNote: "Wikimedia 实景",
+    pros: ["青岛头号地标，1 月成千上万西伯利亚红嘴鸥盘旋极震撼", "下午 1 点有太阳比清晨暖和很多，拍照光线柔和"],
+    cons: ["元旦桥面人多拥挤，很难拍出“空镜感”", "海风像刀子一样硬，还有兜售高价鸥粮的小贩；留神头顶海鸥粪便！"],
+    tip: "退潮时岸边礁石适合低角度拍海鸥，但冬天注意结冰湿滑。",
+    addr: "山东省青岛市市南区太平路12号栈桥",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5%E6%B5%B7%E9%B8%A5%201%E6%9C%88"
+  },
+  {
+    id: "spot-yinyu",
+    name: "银鱼巷 & 中山路（上街里）",
+    badge: "避风好逛",
+    badgeCls: "",
+    price: "免费街区",
+    sub: "百年里院街区 · 栈桥步行 10 分钟",
+    img: "assets/images/zhongshan_rd.jpg",
+    imgNote: "中山路夜色实景",
+    pros: ["百年里院改造成的潮流小巷，复古又好拍，建筑物能挡住不少海风", "独立咖啡馆、烘焙与文创店密集，随时室内取暖"],
+    cons: ["部分商铺同质化、价格略高，街区本身不大 20 分钟就能走完"],
+    tip: "路过可顺眼看一眼大鲍岛文化休闲街区，同样很有烟火气。",
+    addr: "山东省青岛市市南区宁阳路银鱼巷",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E9%9D%92%E5%B2%9B%E9%93%B6%E9%B1%BC%E5%B7%B7%20%E5%A4%A7%E9%B2%8D%E5%B2%9B"
+  },
+  {
+    id: "spot-cathedral",
+    name: "圣弥厄尔教堂（天主教堂）",
+    badge: "经典出片",
+    badgeCls: "",
+    price: "外部免费 / 内部约 ¥10",
+    sub: "常态 08:30–17:00（遇活动暂停入内）",
+    img: "assets/images/cathedral.png",
+    imgNote: "Wikimedia 实景",
+    pros: ["宏伟的双塔哥特式建筑配青岛冬日蓝天，异国感极强", "紧邻老城街巷，步行可达信号山"],
+    cons: ["广场面积其实很小，正下方很难拍全双塔", "内部空间不大略显商业化，附近偶有“免费拍照”推销套路"],
+    tip: "不必强求进内部！退到浙江路/安徽路拐角仰拍更好看。",
+    addr: "山东省青岛市市南区浙江路15号圣弥厄尔天主教堂",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E9%9D%92%E5%B2%9B%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A0%82%E6%9C%BA%E4%BD%8D"
+  },
+  {
+    id: "spot-signal_hill",
+    name: "信号山公园 & 旋转观景楼",
+    badge: "全景冠军 · 12/22实拍",
+    badgeCls: "pick",
+    price: "公园免费 / 登楼约 ¥10",
+    sub: "冬季 09:00–17:30（17:00 停止售票入园）",
+    img: "assets/images/xhs/xhs_chujiu_1222.jpg",
+    imgNote: "信号山红蘑菇楼实拍 · @初九没烦恼",
+    pros: ["360° 俯瞰青岛老城“红瓦绿树、碧海蓝天”最绝的机位", "小红书多篇实测：导航「北门」（齐东路）平缓坡道 10 分钟轻松登顶！"],
+    cons: ["直接搜“信号山”会被导去西门陡台阶爬到腿软", "红蘑菇旋转楼空间小节假日排队慢；大风预警或结冰可能临停"],
+    tip: "千万别坐推销缆车！排队多直接去露天踏浪观景台，视野同样绝佳。",
+    addr: "山东省青岛市市南区齐东路信号山公园北门",
+    xhs: "https://www.xiaohongshu.com/explore/6b10cd18000000001600a673?xsec_token=MBXcxFcamFFtMJ2xXvYbfnKtt9GYOSc805PhmuWDdkZxU=&xsec_source=pc_pgy"
+  },
+  {
+    id: "spot-daxue",
+    name: "大学路网红墙 & 龙江/黄县路",
+    badge: "文艺转角 · 小红书实拍",
+    badgeCls: "",
+    price: "免费街区",
+    sub: "务必导航「大学路与鱼山路交叉口」",
+    img: "assets/images/xhs/xhs_yuki_oldtown.jpg",
+    imgNote: "老城街区实拍 · @Yuki🐳 (2026-12-02)",
+    pros: ["红墙配法桐与老洋房，串连龙江路宫崎骏漫画墙、黄县路老舍故居超好逛", "沿路独立咖啡馆超多，冷了随时进门暖手"],
+    cons: ["直接搜“大学路”易走冤枉路；红墙非步行街，车来车往常排队拍照", "时间紧完全可以跳过红墙拐角，旁边龙江路/鱼山路同样出片"],
+    tip: "拍墙务必注意机动车道安全，不要站马路中央！",
+    addr: "山东省青岛市市南区大学路与鱼山路交叉口",
+    xhs: "https://www.xiaohongshu.com/explore/6b10fa8a000000000b03ba8a?xsec_token=MB8FcWPzILtZ1iTSQu-zBu9uBqe1HJIBif7s7gdgHHb4s=&xsec_source=pc_pgy"
+  },
+  {
+    id: "spot-qinyu",
+    name: "鲁迅公园 · 琴屿路 · 小青岛",
+    badge: "浪漫海岸",
+    badgeCls: "",
+    price: "鲁迅/琴屿免费",
+    sub: "海岸漫步 30–40 分钟 · 看风力决定",
+    img: "assets/images/qinyu_1.jpg",
+    imgNote: "琴屿路2号实景",
+    pros: ["红礁石、冬日碧海浪花和白色小灯塔构成绝美画面", "紧挨着人民会堂地铁站，路线 B 衔接极顺"],
+    cons: ["琴屿路极窄且人车混行，散步需时刻避让电动车/私家车", "阴雾或大风天体验骤降、非常冷"],
+    tip: "半日时间偏紧，在琴屿路远眺小青岛白灯塔即可，不必硬进岛。",
+    addr: "山东省青岛市市南区琴屿路",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E7%90%B4%E5%B1%BF%E8%B7%AF%20%E9%B2%81%E8%BF%85%E5%85%AC%E5%9B%AD%20%E5%86%AC%E5%A4%A9"
+  },
+  {
+    id: "spot-may_fourth",
+    name: "五四广场 & 万象城",
+    badge: "路线 B 收官",
+    badgeCls: "pick",
+    price: "免费 · 8号线起点",
+    sub: "建议 16:25–18:15（日落+晚饭）",
+    img: "assets/images/may_fourth.jpg",
+    imgNote: "Wikimedia 实景",
+    pros: ["“五月的风”配浮山湾日落很有现代海滨都市感", "隔壁万象城温暖舒适、吃晚饭方便；8 号线直达红岛站免换乘！"],
+    cons: ["白天没亮点、风大较空旷，且常有兜售快艇票/拍照的", "冬季灯光秀 19:00 后才亮，赶车本次无法观看"],
+    tip: "路线 B 当成“日落 + 万象城吃饭吹暖气 + 8 号线直达站”来用体验最棒。",
+    addr: "山东省青岛市市南区东海西路五四广场",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%94%E5%9B%9B%E5%B9%BF%E5%9C%BA%20%E4%B8%87%E8%B1%A1%E5%9F%8E%20%E6%97%A5%E8%90%BD"
+  },
+  {
+    id: "spot-hongdao",
+    name: "红岛站（交通重灾区提醒）",
+    badge: "重点预警",
+    badgeCls: "warn",
+    price: "距市区 35–45 km",
+    sub: "19:51 发车 → 21:30 威海",
+    img: "assets/images/hongdao_station.jpg",
+    imgNote: "航拍实景（周边空旷）",
+    pros: ["站体新且气派，地铁 8 号线直达（南段开通后方便很多）", "人流通常比青岛北站分散"],
+    cons: ["位置极偏（城阳红岛街道），打车费用动辄 ¥120–160", "站内与周边商业极度荒凉，基本买不到正餐，空腹进站会很难受"],
+    tip: "提前备好水和干粮，预留 40–50 分钟安检候车。",
+    addr: "山东省青岛市城阳区河套街道红岛站",
+    xhs: "https://www.xiaohongshu.com/search_result?keyword=%E7%BA%A2%E5%B2%9B%E7%AB%99%20%E8%B8%A9%E5%9D%91%20%E5%90%83%E9%A5%AD"
+  }
+];
+
+const GALLERY = [
+  { src: "assets/images/hero_harbour.jpg", cap: "浮山湾与五四广场海岸线全景（封面实景）", srcUrl: "https://commons.wikimedia.org/wiki/File:Qingdao_Harbour_51341-Qingdao_(49055637186).jpg", lic: "CC BY 2.0" },
+  { src: "assets/images/qingdao_station_alt.jpg", cap: "青岛站东广场德式红瓦立面", srcUrl: "https://commons.wikimedia.org/wiki/File:Qingdao_Railway_Station_01.jpg", lic: "Wikimedia" },
+  { src: "assets/images/zhanqiao.jpg", cap: "栈桥、回澜阁与远景小青岛（2024 实拍）", srcUrl: "https://commons.wikimedia.org/wiki/File:20240729_Zhanqiao_01.jpg", lic: "CC BY-SA 4.0" },
+  { src: "assets/images/zhanqiao_alt.jpg", cap: "栈桥远景与回澜阁海面", srcUrl: "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5_Ehemalige_Landungsbr%C3%BCcke_Qingdao.jpg", lic: "Wikimedia" },
+  { src: "assets/images/winter_seagulls.jpg", cap: "飞翔中的红嘴鸥（1 月青岛栈桥同物种）", srcUrl: "https://commons.wikimedia.org/wiki/File:Black-Headed_Gull_in_flight_140810_1.jpg", lic: "Wikimedia" },
+  { src: "assets/images/zhongshan_club.jpg", cap: "中山路 1 号与上街里冬季街景（实拍）", srcUrl: "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%9B%BD%E9%99%85%E4%BF%B1%E4%B9%90%E9%83%A8%E6%97%A7%E5%9D%80%EF%BC%88%E4%B8%AD%E5%B1%B1%E8%B7%AF1%E5%8F%B7%EF%BC%89.jpg", lic: "Wikimedia" },
+  { src: "assets/images/zhongshan_rd.jpg", cap: "中山路百年开埠老建筑夜景", srcUrl: "https://commons.wikimedia.org/wiki/File:%E5%A4%9C%E8%89%B2%E4%B8%AD%E7%9A%84%E9%9D%92%E5%B2%9B%E7%99%BE%E5%B9%B4%E5%89%8D%E5%BC%80%E5%9F%A0%E6%97%B6%E7%9A%84%E5%BB%BA%E7%AD%911%EF%BC%88%E8%B7%AF%E4%BA%BA%EF%BC%89_-_panoramio.jpg", lic: "CC BY 3.0" },
+  { src: "assets/images/cathedral.png", cap: "圣弥厄尔教堂哥特双塔立面", srcUrl: "https://commons.wikimedia.org/wiki/File:St_Michaels_Cathedral_West_Front.png", lic: "Wikimedia" },
+  { src: "assets/images/luxun_park.jpg", cap: "鲁迅公园红礁石与汇泉湾", srcUrl: "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E9%B2%81%E8%BF%85%E5%85%AC%E5%9B%AD%E5%8F%8A%E6%B0%B4%E6%97%8F%E9%A6%86.jpg", lic: "Wikimedia" },
+  { src: "assets/images/qinyu_1.jpg", cap: "琴屿路 2 号牌匾与梧桐", srcUrl: "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E8%BE%B9%E7%90%B4%E5%B1%BF%E8%B7%AF%E4%BA%8C%E5%8F%B7_-_panoramio.jpg", lic: "CC BY 3.0" },
+  { src: "assets/images/qinyu_2.jpg", cap: "琴屿路海岸红礁石与建筑", srcUrl: "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E7%90%B4%E5%B1%BF%E8%B7%AF%E6%B5%B7%E5%B2%B8_2005-11-10.jpg", lic: "Wikimedia" },
+  { src: "assets/images/xiaoqingdao.jpg", cap: "小青岛与白色灯塔", srcUrl: "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E9%9D%92%E5%B2%9B_-_panoramio_-_Tiger@%E8%A5%BF%E5%8C%97.jpg", lic: "Wikimedia" },
+  { src: "assets/images/badaguan.jpg", cap: "八大关花石楼（本次半日游可选延展）", srcUrl: "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg", lic: "Wikimedia" },
+  { src: "assets/images/may_fourth.jpg", cap: "五四广场“五月的风”", srcUrl: "https://commons.wikimedia.org/wiki/File:51367-Qingdao_(xiquinhosilva)_-_Flickr.jpg", lic: "CC BY 2.0" },
+  { src: "assets/images/may_fourth_alt.jpg", cap: "五四广场都市天际线", srcUrl: "https://commons.wikimedia.org/wiki/File:51361-Qingdao_May_Fourth_Square.jpg", lic: "CC BY 2.0" },
+  { src: "assets/images/qingdao_north.jpg", cap: "青岛北站（1/3/8 号线换乘枢纽）", srcUrl: "https://commons.wikimedia.org/wiki/File:West_fa%C3%A7ade_of_Qingdaobei_Railway_Station_(20191003160751).jpg", lic: "Wikimedia" },
+  { src: "assets/images/hongdao_station.jpg", cap: "红岛站航拍（周边仍很空旷）", srcUrl: "https://commons.wikimedia.org/wiki/File:%E8%88%AA%E6%8B%8D%E5%8D%B3%E5%B0%86%E5%AE%8C%E5%B7%A5%E7%9A%84%E7%BA%A2%E5%B2%9B%E7%AB%99.jpg", lic: "Wikimedia" },
+  { src: "assets/images/jiaozhou_bridge.jpg", cap: "胶州湾大桥青岛侧航拍（打车路线走廊）", srcUrl: "https://commons.wikimedia.org/wiki/File:Jiaozhou_Bay_Bridge_(Qingdao_side).jpg", lic: "Wikimedia" }
+];
+
+const CHECKLIST_GROUPS = [
+  { group: "出发前（12/30–31 必做）", items: [
+    ["c1", "查中国天气网确认 1 月 1 日最新温度、大风或冷流雪预警"],
+    ["c2", "提前订好威海站 / 韩乐坊附近酒店，并留言 22:00 左右晚到"],
+    ["c3", "支付宝/微信或青岛地铁 APP 开通乘车码（顺手查 8 号线时刻）"],
+    ["c4", "若带大箱子，提前在“途简单/存知己”看青岛站东广场/G口寄存点"]
+  ]},
+  { group: "穿衣与防寒装备", items: [
+    ["c5", "防风壳面长羽绒服 / 冲锋衣 + 抓绒内胆"],
+    ["c6", "帽子、围巾、触屏手套（海边吹风保命三件套）"],
+    ["c7", "防滑保暖平底鞋（栈桥礁石与信号山石阶防滑）"],
+    ["c8", "保温杯 + 润唇膏/护手霜（冬日青岛极干冷）"]
+  ]},
+  { group: "喂海鸥 & 手机续航", items: [
+    ["c9", "自备无盐无糖白面包/吐司（不买桥上高价鸥粮，不喂油条）"],
+    ["c10", "充电宝 + 暖宝宝（贴手机背面防低温掉电关机！）"],
+    ["c11", "湿纸巾/纸巾（喂完海鸥擦手 & 预防“海鸥空投”）"]
+  ]},
+  { group: "交通与红岛站进站", items: [
+    ["c12", "身份证随身放外袋，方便高铁安检与实名核验"],
+    ["c13", "离开市区前务必买好水、面包/干粮带去红岛站"],
+    ["c14", "18:00/18:15 闹钟提醒撤离！核对 8 号线非大站快车"]
+  ]}
+];
+
+let state = {
+  route: localStorage.getItem("qd_route") || "A",
+  mapView: "old",
+  stop: "qd_station",
+  doneSteps: JSON.parse(localStorage.getItem("qd_done_steps") || "{}"),
+  doneChecks: JSON.parse(localStorage.getItem("qd_done_checks") || "{}"),
+  budget: { people: 1, mode: "mA", food: "mid" }
+};
+let lbList = [];
+let lbIdx = 0;
+
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => el.classList.remove("show"), 1900);
+}
+
+function copyText(txt, label) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(() => toast(`已复制${label || "地址"}：${txt}`)).catch(() => fallbackCopy(txt));
+  } else {
+    fallbackCopy(txt);
+  }
+}
+function fallbackCopy(txt) {
+  const ta = document.createElement("textarea");
+  ta.value = txt; document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); toast(`已复制：${txt}`); } catch (e) { toast("请手动复制：" + txt); }
+  ta.remove();
+}
+
+function setRoute(r) {
+  state.route = r;
+  localStorage.setItem("qd_route", r);
+  document.querySelectorAll("[data-route]").forEach(btn => {
+    const active = btn.getAttribute("data-route") === r;
+    btn.classList.toggle("active", active);
+    if (btn.closest("#timeline")) {
+      btn.style.background = active ? "var(--sea)" : "transparent";
+      btn.style.color = active ? "#fff" : "var(--ink-2)";
+    }
+  });
+  // Update deadline alert
+  document.getElementById("deadline-alert-text").innerHTML = r === "A"
+    ? `路线 A：<strong>17:45</strong> 回青岛站取箱，<strong>17:50</strong> 上地铁 <strong>1 号线</strong>（已含 1/1 晚间 ONER 演唱会 8 号线客流缓冲！）→ 青岛北站换 8 号线；目标 <strong>18:55–19:05</strong> 抵红岛站。`
+    : `路线 B：<strong>18:05（最晚 18:10）</strong> 必进 <strong>五四广场站</strong> 乘地铁 <strong>8 号线</strong>直达红岛站（已含 1/1 晚间健身中心演唱会客流缓冲，认准常规列车！）；目标 <strong>18:55–19:05</strong> 到站。`;
+  document.getElementById("map-route-badge").textContent = r === "A"
+    ? "当前高亮：路线 A｜老城闭环（青岛站取箱 → 1号线 → 8号线）"
+    : "当前高亮：路线 B｜不走回头路（3号线 → 五四广场 → 8号线直达）";
+  document.getElementById("tl-heading").textContent = r === "A"
+    ? "完整时间表｜路线 A（老城闭环 · 适合有大箱子）"
+    : "完整时间表｜路线 B（五四广场 8 号线直达 · 适合轻装）";
+  document.getElementById("tl-route-desc").innerHTML = r === "A"
+    ? `<strong>核心逻辑：</strong>行李存青岛站 → 吃完一路向东逛老城 → 17:50 回站取箱 → 1 号线转 8 号线 / 打车去红岛。`
+    : `<strong>核心逻辑：</strong>背着轻装向东漫步 → 16:05 人民会堂坐 3 号线到五四广场看日落 → 万象城吃晚饭 → 18:15 8 号线直达红岛！`;
+
+  // Highlight evacuation cards
+  document.querySelectorAll("[data-evac]").forEach(c => c.classList.toggle("highlight", c.getAttribute("data-evac") === r));
+  // Sync map dimming
+  updateMapHighlight();
+  // Sync budget mode if metro
+  if (state.budget.mode !== "taxi") setBudget("mode", r === "A" ? "mA" : "mB", true);
+  renderTimeline();
+}
+
+function setMapView(v) {
+  state.mapView = v;
+  document.querySelectorAll(".map-tab").forEach(t => t.classList.toggle("active", t.getAttribute("data-map") === v));
+  document.getElementById("svg-old").classList.toggle("hidden", v !== "old");
+  document.getElementById("svg-bay").classList.toggle("hidden", v !== "bay");
+  if (v === "bay" && ["jiulong","yinyu","cathedral","signal_hill","daxue","luxun","qinyu","xiaoqingdao","rmht"].includes(state.stop)) {
+    selectStop("hongdao");
+  }
+}
+
+function updateMapHighlight() {
+  const isA = state.route === "A";
+  // Old town map
+  const toggleDim = (id, dim) => { const el = document.getElementById(id); if (el) el.classList.toggle("dimmed", dim); };
+  toggleDim("old-m1", !isA);
+  toggleDim("old-return-a", !isA);
+  toggleDim("old-m3-east", isA);
+  toggleDim("old-m8", isA);
+  toggleDim("old-connect-b", isA);
+  // Bay map
+  toggleDim("bay-m1", !isA);
+  toggleDim("bay-m8-south", isA);
+}
+
+function selectStop(id) {
+  state.stop = id;
+  document.querySelectorAll(".map-pin").forEach(p => p.classList.toggle("selected", p.getAttribute("data-stop") === id));
+  const s = STOPS[id];
+  if (!s) return;
+  const imgWrap = document.getElementById("insp-img-wrap");
+  if (s.img) {
+    imgWrap.innerHTML = `<img src="${s.img}" alt="${s.title}" onclick="openLightbox('${s.img}','${s.cap.replace(/'/g,"\\'")}')" />`;
+  } else {
+    imgWrap.innerHTML = `<div class="insp-noimg"><strong>${s.title}</strong><span>暂无免费图库实景图，点击下方按钮前往小红书看最新实拍</span></div>`;
+  }
+  const xhsBtn = s.xhs ? `<a class="btn xhs" href="${s.xhs}" target="_blank" rel="noopener">小红书看实拍 ↗</a>` : "";
+  document.getElementById("insp-body").innerHTML = `
+    <div class="insp-time">${s.time}</div>
+    <h3 class="insp-title">${s.title}</h3>
+    <p class="insp-desc">${s.desc}</p>
+    <ul class="insp-mini-list">${s.bullets.map(b => `<li>${b}</li>`).join("")}</ul>
+    <div class="insp-actions">
+      <button class="btn primary" onclick="copyText('${s.addr.replace(/'/g,"\\'")}','导航地址')">复制地址</button>
+      <a class="btn" href="${s.jump}">看评价 ↓</a>
+      ${xhsBtn}
+    </div>
+  `;
+}
+
+function renderTimeline() {
+  const items = TIMELINE_BASE.filter(i => i.routes.includes(state.route));
+  const container = document.getElementById("timeline-container");
+  container.innerHTML = items.map(it => {
+    const checked = !!state.doneSteps[it.id];
+    const hasImg = !!it.img;
+    return `
+      <div class="tl-item">
+        <div class="tl-time-col">
+          <div class="tl-time num">${it.time}</div>
+          <div class="tl-dur">${it.dur}</div>
+        </div>
+        <div class="tl-rail"><span class="tl-dot ${it.kind}"></span></div>
+        <div class="card tl-card ${hasImg ? "" : "no-photo"} ${checked ? "done" : ""}" id="tl-card-${it.id}">
+          ${hasImg ? `<div class="tl-thumb"><img src="${it.img}" alt="${it.title}" onclick="openLightbox('${it.img}','${it.imgCap.replace(/'/g,"\\'")}')" /><span class="tl-thumb-cap">${it.imgCap}</span></div>` : ""}
+          <div class="tl-body">
+            <div class="tl-header">
+              <h3 class="tl-title">${it.title}</h3>
+              <label class="tl-check"><input type="checkbox" ${checked ? "checked" : ""} onchange="toggleStep('${it.id}', this.checked)" /><span>${checked ? "已完成" : "打卡"}</span></label>
+            </div>
+            <p class="tl-desc">${it.desc}</p>
+            <div class="tl-meta">${it.tags.map(t => `<span class="tag ${it.kind==='alert'?'bad':it.kind==='food'?'tile':'sea'}">${t}</span>`).join("")}</div>
+            <div class="tl-foot">
+              <button class="btn" onclick="copyText('${it.addr.replace(/'/g,"\\'")}','导航地址')">📋 复制地址</button>
+              <span style="font-size:12px;color:var(--ink-3);">${it.addr}</span>
+            </div>
+          </div>
+        </div>
+      </div>`;
+  }).join("");
+  updateTimelineProgress(items);
+}
+
+function toggleStep(id, val) {
+  state.doneSteps[id] = val;
+  localStorage.setItem("qd_done_steps", JSON.stringify(state.doneSteps));
+  const card = document.getElementById("tl-card-" + id);
+  if (card) {
+    card.classList.toggle("done", val);
+    card.querySelector(".tl-check span").textContent = val ? "已完成" : "打卡";
+  }
+  updateTimelineProgress(TIMELINE_BASE.filter(i => i.routes.includes(state.route)));
+}
+
+function updateTimelineProgress(items) {
+  const done = items.filter(i => state.doneSteps[i.id]).length;
+  const pct = items.length ? Math.round((done / items.length) * 100) : 0;
+  document.getElementById("tl-progress-fill").style.width = pct + "%";
+  document.getElementById("tl-progress-text").textContent = `${done}/${items.length}`;
+}
+
+function renderReviewCard(item) {
+  const imgHtml = item.img
+    ? `<img src="${item.img}" alt="${item.name}" onclick="openLightbox('${item.img}','${(item.name + " · " + item.imgNote).replace(/'/g,"\\'")}')" />
+       ${item.imgNote ? `<span class="rc-img-note">${item.imgNote}</span>` : ""}`
+    : `<div class="rc-img-placeholder"><strong>${item.placeholderTitle || item.name}</strong><span>${item.placeholderSub || ""}</span></div>`;
+  return `
+    <article class="card review-card" ${item.id ? `id="${item.id}"` : ""}>
+      <div class="rc-img">
+        ${imgHtml}
+        <span class="rc-badge ${item.badgeCls || ""}">${item.badge}</span>
+      </div>
+      <div class="rc-body">
+        <div class="rc-title-row"><h3>${item.name}</h3><span class="rc-price num">${item.price}</span></div>
+        <div class="rc-sub">${item.sub}</div>
+        <div class="pros-cons">
+          <div class="pc-block pro"><span class="pc-label">👍 好评亮点</span><ul>${item.pros.map(p => `<li>${p}</li>`).join("")}</ul></div>
+          <div class="pc-block con"><span class="pc-label">⚠ 真实槽点 / 差评</span><ul>${item.cons.map(c => `<li>${c}</li>`).join("")}</ul></div>
+        </div>
+        <div class="rc-tip">${item.tip}</div>
+        <div class="rc-actions">
+          <button class="btn" onclick="copyText('${item.addr.replace(/'/g,"\\'")}','导航地址')">📋 复制地址</button>
+          <a class="btn xhs" href="${item.xhs}" target="_blank" rel="noopener">小红书搜实拍 ↗</a>
+        </div>
+      </div>
+    </article>`;
+}
+
+const XHS_NOTES = [
+  { cat: "route", date: "2026-12-22", author: "@初九没烦恼", title: "淡季的青岛 真的好适合city walk！！！", stats: "♥556 · ★295 · 👁1.9万",
+    img: "assets/images/xhs/xhs_chujiu_1222.jpg",
+    excerpt: "三年多本地经验路线：青岛站 B 口下地铁 → 银鱼巷 → 圣弥厄尔教堂 → 大学路黄县路 → 福山支路，0.5 倍速逛老城。封面就是黄县路直拍信号山红蘑菇楼。",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b2a4b7c000000000902f899?xsec_token=MBuQZbigXWyL28XoQfJqHALl7OcNcyONo3tLDrJgUkhsc=&xsec_source=pc_pgy" },
+  { cat: "route", date: "2026-12-09", author: "@Yuki🐳", title: "青岛12.9实况！青岛老城一日seawalk路线", stats: "♥1189 · ★768 · 👁3.3万",
+    img: "assets/images/xhs/xhs_yuki_1209.jpg",
+    excerpt: "实况：西陵峡三路 → 西陵峡一路 → 栈桥 → 琴屿路（S 弯+红色蝴蝶结圣诞装饰）→ 小青岛公园（实测免费无需门票！）。海边风极大。",
+    cmt: "评论区最高赞：“冷的嗷嗷的”（♥6） / “这条路线半天够吗”",
+    link: "https://www.xiaohongshu.com/explore/6b18b732000000002a00e571?xsec_token=MB_k03Fs1_i-r-g_BzGWBdr4y3JXQyOY0xomlgM2nqqqg=&xsec_source=pc_pgy" },
+  { cat: "route", date: "2026-12-06", author: "@JUNQD", title: "青岛冬天的氛围感📽像是一部电影-附路线", stats: "♥1795 · ★1304 · 👁3.9万",
+    img: "assets/images/xhs/xhs_junqd_winter.jpg",
+    excerpt: "“冬天的好天气全靠冷空气，天和海才够蓝。”简单看海路线：西陵峡三路 → 栈桥海鸥 → 琴屿路 → 鲁迅公园 → 一浴/二浴，汇泉路与一浴冬天适合看日落。",
+    cmt: "评论区：“海风、枯树、暖黄色的老洋房，青岛的冬天自带一种清冷又浪漫的底色”",
+    link: "https://www.xiaohongshu.com/explore/6b15493e0000000009019f42?xsec_token=MBiB0caH9u8hcT7QFZPO6PUsYfJtSv48f-uYlfl07ebcY=&xsec_source=pc_pgy" },
+  { cat: "route", date: "2026-12-03", author: "@小韩走万里", title: "实拍Live‼️青岛老城一日citywalk路线机位💙", stats: "♥1039 · ★821 · 👁4.4万",
+    img: "assets/images/xhs/xhs_han_citywalk.jpg",
+    excerpt: "10 个拍照点串成线：西陵峡三路/一路、栈桥海鸥、龙江路漫画墙、黄县路斑马线、大学路红墙、福山路/支路、金口一路、琴屿路 S 弯与小青岛日落。",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b10fa8a000000000b03ba8a?xsec_token=MB8FcWPzILtZ1iTSQu-zBu9uBqe1HJIBif7s7gdgHHb4s=&xsec_source=pc_pgy" },
+  { cat: "route", date: "2026-12-10", author: "@洋柿子重度依赖", title: "青岛三日游行程（12~1月看海鸥版）", stats: "♥1254 · ★1285 · 👁6.5万",
+    img: "assets/images/xhs/xhs_gulls_3d.jpg",
+    excerpt: "封面 6 宫格实测步行耗时：栈桥 →13min 银鱼巷 →18min 天主教堂 →20min 信号山 →10min 大学路红墙 →3min 龙江路，和本攻略路线完全吻合！",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b1a48ea000000000b007559?xsec_token=MBu7910NNsakgzMjoQCumT1XOLFsYKnQQ-REQCv7eeP64=&xsec_source=pc_pgy" },
+  { cat: "route", date: "2026-12-06", author: "@山海有迹", title: "原来青岛站的尽头通往大海！", stats: "♥963 · ★236 · 👁3.0万",
+    img: "assets/images/xhs/xhs_qdstation_sea.jpg",
+    excerpt: "航拍视角直观展现青岛站与海港、山城无缝相连的独特位置——也是我们推荐下高铁后直接步行开启老城半日游的原因。",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b152396000000000e002f80?xsec_token=MB0dJlF40xHftxCeXkIkQfSyOZAW6iiVPmO3Hq3PI0Ce8=&xsec_source=pc_pgy" },
+  { cat: "ny", date: "2026-12-18", author: "@一只小龙虾999", title: "跨年倒计时❗️2027青岛跨年活动大汇总", stats: "♥200 · ★150 · 👁1.5万",
+    img: "assets/images/xhs/xhs_ny_2027.jpg",
+    excerpt: "关键情报：2027.1.1 19:00 有 ONER 演唱会 @ 青岛市民健身中心体育馆（8 号线红岛站前 2 站！），且 12.31–1.3 浮山湾有「万市鸥 K」市集与栈桥跨年。",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b24d4da000000000901dab4?xsec_token=MBEMKGRh5JBFrbkx5-3O5ksw0qWvgF6_emha8OxlyD-Tk=&xsec_source=pc_pgy" },
+  { cat: "tips", date: "2026-12-10", author: "@🎀黄小球🎀", title: "12.10刚从青岛回来，给要去的朋友们提个醒", stats: "♥495 · ★429 · 👁3.9万",
+    img: "assets/images/xhs/xhs_huang_1210.jpg",
+    excerpt: "实拍栈桥阴天海量红嘴鸥！提醒热门点商拍严重（不想拍直接拒绝）；免费无商拍且好逛的街区有银鱼巷、大鲍岛、波螺油子艺术谷。",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b1a7144000000000d039d95?xsec_token=MBjwseSkjcqHIclCYb_giw8x6rEDpJ0auEIbLmoCnYq6o=&xsec_source=pc_pgy" },
+  { cat: "tips", date: "2026-12-03", author: "@丽呈睿轩种草日记", title: "12.1青岛受难已回，导航别再搜错了！", stats: "♥1284 · ★1713 · 👁2.1万",
+    img: "assets/images/xhs/xhs_nav_tips.jpg",
+    excerpt: "超实用精准导航：栈桥→青岛站 G 口；信号山→北门（齐东路，避开西门陡台阶）；大学路→大学路与鱼山路交叉口；灯光秀 18:30 亮灯。（已剔除原帖酒店推广）",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b10cd18000000001600a673?xsec_token=MBXcxFcamFFtMJ2xXvYbfnKtt9GYOSc805PhmuWDdkZxU=&xsec_source=pc_pgy" },
+  { cat: "tips", date: "2026-12-12", author: "@小俊Ljj99", title: "青岛不注意就会踩大雷的事项！（自留版）", stats: "♥753 · ★881 · 👁2.4万",
+    img: "assets/images/xhs/xhs_xiaojun_pitfall.jpg",
+    excerpt: "强调老城停车难步行最舒服；海边留意潮汐与礁石湿滑；谨慎听信出租车司机主动推荐的海鲜店；收费拍照提前问价。",
+    cmt: "评论区：“下周去，手套厚帽子和厚秋衣秋裤要准备吗？”",
+    link: "https://www.xiaohongshu.com/explore/6b1c149c000000002a007ea7?xsec_token=MBL7VBdPqZDpAqC5WyLJ5iogieyHuT094VQqWoElrQxlE=&xsec_source=pc_pgy" },
+  { cat: "tips", date: "2026-11-21", author: "@崂砚池®青岛茶", title: "如果你冬天想来青岛旅游，这篇参考很有用", stats: "♥94 · ★118 · 👁8119",
+    img: "assets/images/xhs/xhs_winter_guide.jpg",
+    excerpt: "本地体感提示：海边风大“体感比预报低 5 度”，但室内暖气足方便脱穿；1–3 月海鸥最多；避开海边疯狗浪与司机推荐海鲜店。",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b0128ec0000000023011cf7?xsec_token=MBPaYDYhiBt2clhv53vljHejB-C1usZUCpa-FyYCbSt38=&xsec_source=pc_pgy" },
+  { cat: "food", date: "2026-12-05", author: "@胖虎逛吃哐哧🚙", title: "青岛（市南市北）吃到的好吃的饭", stats: "♥6 · ★3 · 👁1025",
+    img: "assets/images/xhs/xhs_panghu_food.jpg",
+    excerpt: "大沽路九龙餐厅实测：辣大肠 duáng duáng、炸大排香迷糊，但香辣鱿鱼条比装修前略差一点（人均约 ¥90）；老方子锅贴推荐西葫芦素锅贴，甜沫建议合点一碗尝尝。",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b1421b800000000060252b0?xsec_token=MBREVgqx1yZw9bzKJQzrr6wYO-4G6iH2DnT5q-gQKerbg=&xsec_source=pc_pgy" },
+  { cat: "food", date: "2026-10-28", author: "@羊村懒羊羊", title: "青岛五四广场周边就餐指南，这7家真的夯！", stats: "♥72 · ★82 · 👁2304",
+    img: "assets/images/xhs/xhs_yangcun_54food.jpg",
+    excerpt: "路线 B 晚餐宝藏备选：老谢烧烤野馄饨（大棒骨胡椒汤超暖）、肥三土菜馆、宴小馆、笨蛤蜊、老青岛大排档，以及同样提及老字号九龙餐厅。",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6ae1b15d00000000350239d0?xsec_token=MBBv8JFKLpZE9hfTFgn6tdWmS7Zqa0K-8qctJOpF_o78E=&xsec_source=pc_pgy" },
+  { cat: "food", date: "2026-12-20", author: "@付泡泡", title: "青岛旅行：漂亮的咖啡推荐~☕", stats: "♥3905 · ★3637 · 👁7.2万",
+    img: "assets/images/xhs/xhs_cafe.jpg",
+    excerpt: "12 月新鲜出炉的高赞咖啡合集，适合圣诞/元旦来青岛逛累了躲进暖和海边咖啡屋避寒发呆（原帖多图可点开自选）。",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b27a3e2000000001203e433?xsec_token=MBmBlurJT2C3QnIdsjx1anEoZm8FoIspANRYqVzxkl7Dk=&xsec_source=pc_pgy" },
+  { cat: "route", date: "2026-12-02", author: "@Yuki🐳", title: "最值得逛的老城 citywalk 路线（无遮挡看海）", stats: "♥1828 · ★1171 · 👁3.5万",
+    img: "assets/images/xhs/xhs_yuki_oldtown.jpg",
+    excerpt: "从地铁 3 号线人民会堂 B 口出发：大学路 → 龙江路 → 黄县路 → 福山路 → 西陵峡三路 → 李慰农公园（小众机位拍栈桥）→ 栈桥。（反向走同样顺路！）",
+    cmt: "",
+    link: "https://www.xiaohongshu.com/explore/6b0fe5ed000000002c016e85?xsec_token=MBfu5CmIOUA-YxdX_Iw1XEkgbYbl27f7cabicuGD6LwH4=&xsec_source=pc_pgy" }
+];
+
+function filterXhs(cat) {
+  document.querySelectorAll(".xhs-filter-btn").forEach(b => b.classList.toggle("active", b.getAttribute("data-cat") === cat));
+  const list = cat === "all" ? XHS_NOTES : XHS_NOTES.filter(n => n.cat === cat);
+  const catLabel = { route: "冬日实况", food: "美食咖啡", tips: "避坑导航", ny: "2027跨年" };
+  document.getElementById("xhs-live-grid").innerHTML = list.map(n => `
+    <article class="xhs-note-card">
+      <div class="xhs-note-cover">
+        <img src="${n.img}" alt="${n.title}" onclick="openLightbox('${n.img}','${(n.title + ' · ' + n.author + ' (' + n.date + ')').replace(/'/g,"\\'")}')" />
+        <span class="xhs-cat-badge">${catLabel[n.cat] || "笔记"}</span>
+        <span class="xhs-date-badge num">${n.date}</span>
+      </div>
+      <div class="xhs-note-body">
+        <h3 class="xhs-note-title">${n.title}</h3>
+        <div class="xhs-note-meta"><span><strong>${n.author}</strong></span><span class="num">${n.stats}</span></div>
+        <p class="xhs-note-excerpt">${n.excerpt}</p>
+        ${n.cmt ? `<div class="xhs-cmt-quote">💬 ${n.cmt}</div>` : ""}
+        <div class="xhs-note-foot">
+          <a class="btn xhs" style="padding:6px 12px;" href="${n.link}" target="_blank" rel="noopener">打开小红书原帖 ↗</a>
+          <button class="btn" style="padding:6px 10px;" onclick="copyText('${n.link}','原帖链接')">复制链接</button>
+        </div>
+      </div>
+    </article>`).join("");
+}
+
+function renderAllStatic() {
+  filterXhs("all");
+  document.getElementById("food-grid").innerHTML = FOOD_DATA.map(renderReviewCard).join("");
+  document.getElementById("spots-grid").innerHTML = SPOTS_DATA.map(renderReviewCard).join("");
+  document.getElementById("gallery-grid").innerHTML = GALLERY.map(g => `
+    <div class="gal-item" onclick="openLightbox('${g.src}','${g.cap.replace(/'/g,"\\'")}')">
+      <img src="${g.src}" alt="${g.cap}" />
+      <div class="gal-cap">${g.cap}</div>
+    </div>`).join("");
+
+  // Credits table
+  const rows = GALLERY.map(g => `
+    <tr>
+      <td><code>${g.src.split("/").pop()}</code></td>
+      <td>${g.cap}</td>
+      <td><a href="${g.srcUrl}" target="_blank" rel="noopener">Wikimedia Commons ↗</a></td>
+      <td>${g.lic}</td>
+    </tr>`).join("");
+  const aiRows = [
+    ["food_jiulong.jpg", "辣炒蛤蜊、炸大排、葱拌八带（菜品示意）"],
+    ["food_paigu_rice.jpg", "砂锅排骨米饭（菜品示意）"],
+    ["food_seafood_jiaozi.jpg", "三色海鲜水饺（菜品示意）"],
+    ["food_guotie_tianmo.jpg", "脆底大虾锅贴与甜沫（菜品示意）"]
+  ].map(([f, d]) => `<tr><td><code>${f}</code></td><td>${d}</td><td>AI 生成示意参考图（非门店实拍）</td><td>本地生成</td></tr>`).join("");
+  const xhsRows = XHS_NOTES.map(n => `<tr><td><code>${n.img.split("/").pop()}</code></td><td>${n.title}（${n.author} · ${n.date}）</td><td><a href="${n.link}" target="_blank" rel="noopener">小红书原帖 ↗</a></td><td>原帖版权归作者所有</td></tr>`).join("");
+  document.getElementById("credits-table").innerHTML = `<thead><tr><th>文件</th><th>画面说明</th><th>来源</th><th>许可/说明</th></tr></thead><tbody>${rows}${xhsRows}${aiRows}</tbody>`;
+}
+
+function renderChecklist() {
+  const el = document.getElementById("checklist-container");
+  el.innerHTML = CHECKLIST_GROUPS.map(g => `
+    <div class="cl-group-title">${g.group}</div>
+    ${g.items.map(([id, text]) => {
+      const ck = !!state.doneChecks[id];
+      return `<label class="cl-item ${ck ? "checked" : ""}"><input type="checkbox" ${ck ? "checked" : ""} onchange="toggleCheck('${id}', this)" /><span>${text}</span></label>`;
+    }).join("")}
+  `).join("");
+  updateChecklistCount();
+}
+
+function toggleCheck(id, input) {
+  state.doneChecks[id] = input.checked;
+  localStorage.setItem("qd_done_checks", JSON.stringify(state.doneChecks));
+  input.closest(".cl-item").classList.toggle("checked", input.checked);
+  updateChecklistCount();
+}
+function resetChecklist() {
+  state.doneChecks = {};
+  localStorage.removeItem("qd_done_checks");
+  renderChecklist();
+  toast("清单已重置");
+}
+function updateChecklistCount() {
+  const total = CHECKLIST_GROUPS.reduce((s, g) => s + g.items.length, 0);
+  const done = CHECKLIST_GROUPS.reduce((s, g) => s + g.items.filter(([id]) => state.doneChecks[id]).length, 0);
+  document.getElementById("cl-count").textContent = `${done}/${total}`;
+  document.getElementById("cl-progress").style.width = (total ? Math.round(done / total * 100) : 0) + "%";
+}
+
+function setBudget(key, val, skipSync) {
+  state.budget[key] = val;
+  document.querySelectorAll(`[data-b-${key}]`).forEach(b => b.classList.toggle("active", String(b.getAttribute(`data-b-${key}`)) === String(val)));
+  renderBudget();
+}
+
+function renderBudget() {
+  const { people, mode, food } = state.budget;
+  const lunchPer = { low: 35, mid: 65, high: 105 }[food];
+  const dinnerPer = { low: 25, mid: 40, high: 65 }[food];
+  const coffeeSnackPer = 30;
+  const ticketsPer = 10; // Signal hill rotating tower (Cathedral interior optional)
+  const luggageTotal = (mode === "mA" || mode === "taxi") ? people * 10 : 0;
+  const transitTotal = mode === "taxi" ? Math.ceil(people / 4) * 140 : people * (mode === "mA" ? 7 : 9);
+  const mealsTotal = people * (lunchPer + dinnerPer + coffeeSnackPer);
+  const ticketsTotal = people * ticketsPer;
+  const total = mealsTotal + transitTotal + luggageTotal + ticketsTotal;
+  const per = Math.round(total / people);
+
+  document.getElementById("b-per").textContent = `¥${per}`;
+  document.getElementById("b-total").textContent = `¥${total}`;
+  document.getElementById("b-total-label").textContent = `${people} 人总计（元）`;
+
+  const segs = [
+    ["餐饮与热饮/干粮", mealsTotal, "#c84b31"],
+    [mode === "taxi" ? "跨湾打车（胶州湾大桥）" : "市内+跨湾地铁", transitTotal, mode === "taxi" ? "#475569" : "#DF1995"],
+    ["寄存行李（参考大件）", luggageTotal, "#EAAA00"],
+    ["信号山登楼门票（可选）", ticketsTotal, "#0d4f6c"]
+  ];
+  document.getElementById("budget-bar").innerHTML = segs.map(([, v, c]) =>
+    v > 0 ? `<div class="b-seg" style="width:${(v/total*100).toFixed(1)}%;background:${c};"></div>` : ""
+  ).join("");
+  document.getElementById("budget-items").innerHTML = segs.map(([k, v, c]) =>
+    `<tr><td><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:${c};margin-right:7px;"></span>${k}</td><td class="num">¥${v}</td></tr>`
+  ).join("");
+}
+
+/* Lightbox */
+function rebuildLbList() {
+  lbList = GALLERY.map(g => ({ src: g.src, cap: g.cap }));
+  XHS_NOTES.forEach(n => lbList.push({ src: n.img, cap: `${n.title} · ${n.author} (${n.date})` }));
+  [
+    { src: "assets/images/food_jiulong.jpg", cap: "菜品示意参考图：辣炒蛤蜊、炸大排、葱拌八带（非门店实拍）" },
+    { src: "assets/images/food_paigu_rice.jpg", cap: "菜品示意参考图：砂锅排骨米饭（非门店实拍）" },
+    { src: "assets/images/food_seafood_jiaozi.jpg", cap: "菜品示意参考图：三色海鲜水饺（非门店实拍）" },
+    { src: "assets/images/food_guotie_tianmo.jpg", cap: "菜品示意参考图：脆底大虾锅贴与甜沫（非门店实拍）" }
+  ].forEach(x => lbList.push(x));
+}
+function openLightbox(src, cap) {
+  let idx = lbList.findIndex(x => x.src === src);
+  if (idx === -1) { lbList.push({ src, cap }); idx = lbList.length - 1; }
+  lbIdx = idx;
+  showLb();
+  document.getElementById("lightbox").classList.add("open");
+}
+function showLb() {
+  const item = lbList[lbIdx];
+  document.getElementById("lb-img").src = item.src;
+  document.getElementById("lb-cap").textContent = `${item.cap}（${lbIdx + 1} / ${lbList.length}）`;
+}
+function stepLightbox(d) {
+  lbIdx = (lbIdx + d + lbList.length) % lbList.length;
+  showLb();
+}
+function closeLightbox() {
+  document.getElementById("lightbox").classList.remove("open");
+}
+document.addEventListener("keydown", e => {
+  if (!document.getElementById("lightbox").classList.contains("open")) return;
+  if (e.key === "Escape") closeLightbox();
+  if (e.key === "ArrowLeft") stepLightbox(-1);
+  if (e.key === "ArrowRight") stepLightbox(1);
+});
+
+/* Initialize */
+rebuildLbList();
+renderAllStatic();
+renderChecklist();
+setRoute(state.route);
+selectStop("qd_station");
+renderBudget();
+</script>
+</body>
+</html>

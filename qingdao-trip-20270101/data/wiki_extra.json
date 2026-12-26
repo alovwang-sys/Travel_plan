@@ -1,0 +1,267 @@
+{
+  "extra_en": {
+    "-1": {
+      "ns": 0,
+      "title": "Signal Hill Park, Qingdao",
+      "missing": "",
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "fullurl": "https://en.wikipedia.org/wiki/Signal_Hill_Park,_Qingdao",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Signal_Hill_Park,_Qingdao&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Signal_Hill_Park,_Qingdao"
+    },
+    "-2": {
+      "ns": 0,
+      "title": "Xiaoqingdao",
+      "missing": "",
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "fullurl": "https://en.wikipedia.org/wiki/Xiaoqingdao",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Xiaoqingdao&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Xiaoqingdao"
+    },
+    "-3": {
+      "ns": 0,
+      "title": "Zhanqiao",
+      "missing": "",
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "fullurl": "https://en.wikipedia.org/wiki/Zhanqiao",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Zhanqiao&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Zhanqiao"
+    },
+    "-4": {
+      "ns": 0,
+      "title": "Steamed dumplings",
+      "missing": "",
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "fullurl": "https://en.wikipedia.org/wiki/Steamed_dumplings",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Steamed_dumplings&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Steamed_dumplings"
+    },
+    "-5": {
+      "ns": 0,
+      "title": "Qingdao Art Museum",
+      "missing": "",
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "fullurl": "https://en.wikipedia.org/wiki/Qingdao_Art_Museum",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Qingdao_Art_Museum&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Qingdao_Art_Museum"
+    },
+    "55528": {
+      "pageid": 55528,
+      "ns": 0,
+      "title": "Clam",
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-12-26T05:33:14Z",
+      "lastrevid": 1390642247,
+      "length": 23426,
+      "fullurl": "https://en.wikipedia.org/wiki/Clam",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Clam&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Clam"
+    },
+    "2389259": {
+      "pageid": 2389259,
+      "ns": 0,
+      "title": "Pork ribs",
+      "thumbnail": {
+        "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Balinese_Roasted_Pork_Ribs_-_Iga_Babi_Panggang_Bali.JPG/1280px-Balinese_Roasted_Pork_Ribs_-_Iga_Babi_Panggang_Bali.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1086
+      },
+      "pageimage": "Balinese_Roasted_Pork_Ribs_-_Iga_Babi_Panggang_Bali.JPG",
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-12-23T21:05:07Z",
+      "lastrevid": 1378676391,
+      "length": 9250,
+      "fullurl": "https://en.wikipedia.org/wiki/Pork_ribs",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Pork_ribs&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Pork_ribs"
+    },
+    "26909808": {
+      "pageid": 26909808,
+      "ns": 0,
+      "title": "Qingdao Brewery",
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-12-22T23:03:09Z",
+      "lastrevid": 355230026,
+      "length": 30,
+      "redirect": "",
+      "new": "",
+      "fullurl": "https://en.wikipedia.org/wiki/Qingdao_Brewery",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Qingdao_Brewery&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Qingdao_Brewery"
+    },
+    "30372477": {
+      "pageid": 30372477,
+      "ns": 0,
+      "title": "Qingdao Jiaozhou Bay Bridge",
+      "coordinates": [
+        {
+          "lat": 36.169913,
+          "lon": 120.298305,
+          "primary": "",
+          "globe": "earth"
+        }
+      ],
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-12-23T21:12:31Z",
+      "lastrevid": 1374920185,
+      "length": 11874,
+      "fullurl": "https://en.wikipedia.org/wiki/Qingdao_Jiaozhou_Bay_Bridge",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Qingdao_Jiaozhou_Bay_Bridge&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Qingdao_Jiaozhou_Bay_Bridge"
+    },
+    "1498699": {
+      "pageid": 1498699,
+      "ns": 0,
+      "title": "Qingdao University",
+      "coordinates": [
+        {
+          "lat": 36.072,
+          "lon": 120.428,
+          "primary": "",
+          "globe": "earth"
+        }
+      ],
+      "contentmodel": "wikitext",
+      "pagelanguage": "en",
+      "pagelanguagehtmlcode": "en",
+      "pagelanguagedir": "ltr",
+      "touched": "2026-12-18T19:31:20Z",
+      "lastrevid": 1388354352,
+      "length": 10021,
+      "fullurl": "https://en.wikipedia.org/wiki/Qingdao_University",
+      "editurl": "https://en.wikipedia.org/w/index.php?title=Qingdao_University&action=edit",
+      "canonicalurl": "https://en.wikipedia.org/wiki/Qingdao_University"
+    }
+  },
+  "cats": {
+    "signal_hill": [],
+    "art_museum": [],
+    "jiaozhou_bridge": [
+      {
+        "title": "File:Jiaozhou Bay Bridge (Qingdao side).jpg",
+        "w": 6048,
+        "h": 4024,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Jiaozhou_Bay_Bridge_%28Qingdao_side%29.jpg/1280px-Jiaozhou_Bay_Bridge_%28Qingdao_side%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:Jiaozhou_Bay_Bridge_(Qingdao_side).jpg"
+      },
+      {
+        "title": "File:Jiaozhou Bay Bridge (T-interchange).jpg",
+        "w": 6048,
+        "h": 4024,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Jiaozhou_Bay_Bridge_%28T-interchange%29.jpg/1280px-Jiaozhou_Bay_Bridge_%28T-interchange%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:Jiaozhou_Bay_Bridge_(T-interchange).jpg"
+      },
+      {
+        "title": "File:Jiaozhou Bay Bridge.png",
+        "w": 2932,
+        "h": 2719,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jiaozhou_Bay_Bridge.png/1280px-Jiaozhou_Bay_Bridge.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:Jiaozhou_Bay_Bridge.png"
+      },
+      {
+        "title": "File:Jiaozhou-Bay-Bridge-Name.jpg",
+        "w": 2755,
+        "h": 612,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jiaozhou-Bay-Bridge-Name.jpg/1280px-Jiaozhou-Bay-Bridge-Name.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:Jiaozhou-Bay-Bridge-Name.jpg"
+      }
+    ],
+    "silverfish": [
+      {
+        "title": "File:青岛国际俱乐部旧址（中山路1号）.jpg",
+        "w": 4032,
+        "h": 3024,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%E9%9D%92%E5%B2%9B%E5%9B%BD%E9%99%85%E4%BF%B1%E4%B9%90%E9%83%A8%E6%97%A7%E5%9D%80%EF%BC%88%E4%B8%AD%E5%B1%B1%E8%B7%AF1%E5%8F%B7%EF%BC%89.jpg/1280px-%E9%9D%92%E5%B2%9B%E5%9B%BD%E9%99%85%E4%BF%B1%E4%B9%90%E9%83%A8%E6%97%A7%E5%9D%80%EF%BC%88%E4%B8%AD%E5%B1%B1%E8%B7%AF1%E5%8F%B7%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%9B%BD%E9%99%85%E4%BF%B1%E4%B9%90%E9%83%A8%E6%97%A7%E5%9D%80%EF%BC%88%E4%B8%AD%E5%B1%B1%E8%B7%AF1%E5%8F%B7%EF%BC%89.jpg"
+      }
+    ],
+    "qingdao_foods": [
+      {
+        "title": "File:20200717 194509 Abalone Dish, TaiBei ChuanQi Reastaurant Qingdao anagoria.jpg",
+        "w": 4000,
+        "h": 2598,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20200717_194509_Abalone_Dish%2C_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg/1280px-20200717_194509_Abalone_Dish%2C_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:20200717_194509_Abalone_Dish,_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg"
+      },
+      {
+        "title": "File:20200717 202418a Fish dish, TaiBei ChuanQi Reastaurant Qingdao anagoria.jpg",
+        "w": 2896,
+        "h": 2552,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/20200717_202418a_Fish_dish%2C_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg/1280px-20200717_202418a_Fish_dish%2C_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:20200717_202418a_Fish_dish,_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg"
+      },
+      {
+        "title": "File:20200718 162846 Beef dish, TaiBei ChuanQi Reastaurant Qingdao anagoria.jpg",
+        "w": 4000,
+        "h": 3147,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/20200718_162846_Beef_dish%2C_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg/1280px-20200718_162846_Beef_dish%2C_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:20200718_162846_Beef_dish,_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg"
+      },
+      {
+        "title": "File:20200718 162939 Fish dish, TaiBei ChuanQi Reastaurant Qingdao anagoria.jpg",
+        "w": 4000,
+        "h": 3616,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/20200718_162939_Fish_dish%2C_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg/1280px-20200718_162939_Fish_dish%2C_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:20200718_162939_Fish_dish,_TaiBei_ChuanQi_Reastaurant_Qingdao_anagoria.jpg"
+      }
+    ],
+    "qingdao_gulls": [],
+    "qingdao_station_ext": [
+      {
+        "title": "File:20240730 Platforms of Qingdao Railway Station 01.jpg",
+        "w": 1800,
+        "h": 1200,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/20240730_Platforms_of_Qingdao_Railway_Station_01.jpg/1280px-20240730_Platforms_of_Qingdao_Railway_Station_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:20240730_Platforms_of_Qingdao_Railway_Station_01.jpg"
+      },
+      {
+        "title": "File:20240730 Platforms of Qingdao Railway Station 02.jpg",
+        "w": 1800,
+        "h": 1200,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/20240730_Platforms_of_Qingdao_Railway_Station_02.jpg/1280px-20240730_Platforms_of_Qingdao_Railway_Station_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:20240730_Platforms_of_Qingdao_Railway_Station_02.jpg"
+      },
+      {
+        "title": "File:20240730 Qingdao Railway Station 01.jpg",
+        "w": 1800,
+        "h": 1200,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/20240730_Qingdao_Railway_Station_01.jpg/1280px-20240730_Qingdao_Railway_Station_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:20240730_Qingdao_Railway_Station_01.jpg"
+      },
+      {
+        "title": "File:20240730 Qingdao Railway Station 02.jpg",
+        "w": 1800,
+        "h": 1200,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/20240730_Qingdao_Railway_Station_02.jpg/1280px-20240730_Qingdao_Railway_Station_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "desc_url": "https://commons.wikimedia.org/wiki/File:20240730_Qingdao_Railway_Station_02.jpg"
+      }
+    ]
+  }
+}

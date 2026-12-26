@@ -1,0 +1,258 @@
+{
+  "en": {
+    "Signal Hill Park": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Signal_Hill_Park"
+    },
+    "Little Qingdao Island": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Little_Qingdao_Island"
+    },
+    "Qingdao Art Museum": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Qingdao_Art_Museum"
+    },
+    "Zhongshan Road, Qingdao": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Zhongshan_Road,_Qingdao"
+    },
+    "Weihai railway station": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Weihai_railway_station"
+    },
+    "Badaguan": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg/1280px-%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "青岛八大关花石楼.jpg",
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Badaguan"
+    },
+    "Black-headed gull": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Chroicocephalus_ridibundus_%28summer%29.jpg/1280px-Chroicocephalus_ridibundus_%28summer%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "Chroicocephalus_ridibundus_(summer).jpg",
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Black-headed_gull"
+    },
+    "Hongdao railway station": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%E8%88%AA%E6%8B%8D%E5%8D%B3%E5%B0%86%E5%AE%8C%E5%B7%A5%E7%9A%84%E7%BA%A2%E5%B2%9B%E7%AB%99.jpg/1280px-%E8%88%AA%E6%8B%8D%E5%8D%B3%E5%B0%86%E5%AE%8C%E5%B7%A5%E7%9A%84%E7%BA%A2%E5%B2%9B%E7%AB%99.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "航拍即将完工的红岛站.jpg",
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Hongdao_railway_station"
+    },
+    "Jiaozhou Bay Bridge": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Jiaozhou_Bay_Bridge"
+    },
+    "Jiaozi": {
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/88/%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou%2C_Taiwan_Caotun_dumplings.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pageimage": "台灣南投草屯水餃Nantou,_Taiwan_Caotun_dumplings.jpg",
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Jiaozi"
+    },
+    "Lu Xun Park (Qingdao)": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lu_Xun_Park%2C_Qingdao.jpg/1280px-Lu_Xun_Park%2C_Qingdao.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "Lu_Xun_Park,_Qingdao.jpg",
+      "lat": 36.05,
+      "lon": 120.33,
+      "url": "https://en.wikipedia.org/wiki/Lu_Xun_Park_(Qingdao)"
+    },
+    "May Fourth Square": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/51367-Qingdao_%28xiquinhosilva%29_-_Flickr.jpg/1280px-51367-Qingdao_%28xiquinhosilva%29_-_Flickr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "51367-Qingdao_(xiquinhosilva)_-_Flickr.jpg",
+      "lat": 36.06121389,
+      "lon": 120.38018889,
+      "url": "https://en.wikipedia.org/wiki/May_Fourth_Square"
+    },
+    "Qingdao": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg/1280px-Qingdao_Harbour_51341-Qingdao_%2849055637186%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "Qingdao_Harbour_51341-Qingdao_(49055637186).jpg",
+      "lat": 36.0669,
+      "lon": 120.3827,
+      "url": "https://en.wikipedia.org/wiki/Qingdao"
+    },
+    "Qingdao Metro": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Qingdao_Metro_Line_13_SFM49_1314_at_Dongjiakou_Railway_Station_%2820220211%29.jpg/1280px-Qingdao_Metro_Line_13_SFM49_1314_at_Dongjiakou_Railway_Station_%2820220211%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "Qingdao_Metro_Line_13_SFM49_1314_at_Dongjiakou_Railway_Station_(20220211).jpg",
+      "lat": null,
+      "lon": null,
+      "url": "https://en.wikipedia.org/wiki/Qingdao_Metro"
+    },
+    "Qingdao North railway station": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/West_fa%C3%A7ade_of_Qingdaobei_Railway_Station_%2820191003160751%29.jpg/1280px-West_fa%C3%A7ade_of_Qingdaobei_Railway_Station_%2820191003160751%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "West_façade_of_Qingdaobei_Railway_Station_(20191003160751).jpg",
+      "lat": 36.16916667,
+      "lon": 120.37166667,
+      "url": "https://en.wikipedia.org/wiki/Qingdao_North_railway_station"
+    },
+    "Qingdao railway station": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Qingdao_Railway_Station_01.jpg/1280px-Qingdao_Railway_Station_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "Qingdao_Railway_Station_01.jpg",
+      "lat": 36.06416667,
+      "lon": 120.3075,
+      "url": "https://en.wikipedia.org/wiki/Qingdao_railway_station"
+    },
+    "St. Michael's Cathedral, Qingdao": {
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d1/St_Michaels_Cathedral_West_Front.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pageimage": "St_Michaels_Cathedral_West_Front.png",
+      "lat": 36.067972,
+      "lon": 120.315611,
+      "url": "https://en.wikipedia.org/wiki/St._Michael%27s_Cathedral,_Qingdao"
+    },
+    "Zhanqiao Pier": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5_Ehemalige_Landungsbr%C3%BCcke_Qingdao.jpg/1280px-%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5_Ehemalige_Landungsbr%C3%BCcke_Qingdao.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "青岛栈桥_Ehemalige_Landungsbrücke_Qingdao.jpg",
+      "lat": 36.06,
+      "lon": 120.3148,
+      "url": "https://en.wikipedia.org/wiki/Zhanqiao_Pier"
+    }
+  },
+  "zh": {
+    "栈桥 (青岛)": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E6%A0%88%E6%A1%A5_(%E9%9D%92%E5%B2%9B)"
+    },
+    "青岛圣弥厄尔教堂": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%9C%A3%E5%BC%A5%E5%8E%84%E5%B0%94%E6%95%99%E5%A0%82"
+    },
+    "信号山 (青岛)": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7%E5%B1%B1_(%E9%9D%92%E5%B2%9B)"
+    },
+    "大学路 (青岛)": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%AD%A6%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+    },
+    "琴屿路": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E7%90%B4%E5%B1%BF%E8%B7%AF"
+    },
+    "青岛万象城": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E4%B8%87%E8%B1%A1%E5%9F%8E"
+    },
+    "大鲍岛": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%B2%8D%E5%B2%9B"
+    },
+    "辣炒蛤蜊": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E8%BE%A3%E7%82%92%E8%9B%A4%E8%9C%8A"
+    },
+    "鲅鱼水饺": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E9%B2%85%E9%B1%BC%E6%B0%B4%E9%A5%BA"
+    },
+    "中山路 (青岛)": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/%E5%A4%9C%E8%89%B2%E4%B8%AD%E7%9A%84%E9%9D%92%E5%B2%9B%E7%99%BE%E5%B9%B4%E5%89%8D%E5%BC%80%E5%9F%A0%E6%97%B6%E7%9A%84%E5%BB%BA%E7%AD%911%EF%BC%88%E8%B7%AF%E4%BA%BA%EF%BC%89_-_panoramio.jpg/1280px-%E5%A4%9C%E8%89%B2%E4%B8%AD%E7%9A%84%E9%9D%92%E5%B2%9B%E7%99%BE%E5%B9%B4%E5%89%8D%E5%BC%80%E5%9F%A0%E6%97%B6%E7%9A%84%E5%BB%BA%E7%AD%911%EF%BC%88%E8%B7%AF%E4%BA%BA%EF%BC%89_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "夜色中的青岛百年前开埠时的建筑1（路人）_-_panoramio.jpg",
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+    },
+    "五四广场": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/51367-Qingdao_%28xiquinhosilva%29_-_Flickr.jpg/1280px-51367-Qingdao_%28xiquinhosilva%29_-_Flickr.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "51367-Qingdao_(xiquinhosilva)_-_Flickr.jpg",
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E5%9B%9B%E5%B9%BF%E5%9C%BA"
+    },
+    "小青岛 (青岛)": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%E5%B0%8F%E9%9D%92%E5%B2%9B_-_panoramio_-_Tiger%40%E8%A5%BF%E5%8C%97.jpg/1280px-%E5%B0%8F%E9%9D%92%E5%B2%9B_-_panoramio_-_Tiger%40%E8%A5%BF%E5%8C%97.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "小青岛_-_panoramio_-_Tiger@西北.jpg",
+      "lat": 36.05333333,
+      "lon": 120.31861111,
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%9D%92%E5%B2%9B_(%E9%9D%92%E5%B2%9B)"
+    },
+    "排骨米饭": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E6%8E%92%E9%AA%A8%E7%B1%B3%E9%A5%AD"
+    },
+    "红岛站": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%E8%88%AA%E6%8B%8D%E5%8D%B3%E5%B0%86%E5%AE%8C%E5%B7%A5%E7%9A%84%E7%BA%A2%E5%B2%9B%E7%AB%99.jpg/1280px-%E8%88%AA%E6%8B%8D%E5%8D%B3%E5%B0%86%E5%AE%8C%E5%B7%A5%E7%9A%84%E7%BA%A2%E5%B2%9B%E7%AB%99.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "航拍即将完工的红岛站.jpg",
+      "lat": 36.24573056,
+      "lon": 120.18655833,
+      "url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E5%B2%9B%E7%AB%99"
+    },
+    "胶州湾大桥": {
+      "thumb": null,
+      "pageimage": null,
+      "lat": null,
+      "lon": null,
+      "url": "https://zh.wikipedia.org/wiki/%E8%83%B6%E5%B7%9E%E6%B9%BE%E5%A4%A7%E6%A1%A5"
+    },
+    "青岛北站": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/West_fa%C3%A7ade_of_Qingdaobei_Railway_Station_%2820191003160640%29.jpg/1280px-West_fa%C3%A7ade_of_Qingdaobei_Railway_Station_%2820191003160640%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "West_façade_of_Qingdaobei_Railway_Station_(20191003160640).jpg",
+      "lat": 36.16931389,
+      "lon": 120.36934444,
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%8C%97%E7%AB%99"
+    },
+    "青岛站": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%E9%9D%92%E5%B2%9B%E7%AB%99%E4%B8%9C%E4%BE%A7%E5%85%A8%E6%99%AF.jpg/1280px-%E9%9D%92%E5%B2%9B%E7%AB%99%E4%B8%9C%E4%BE%A7%E5%85%A8%E6%99%AF.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "青岛站东侧全景.jpg",
+      "lat": 36.065375,
+      "lon": 120.30769444,
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E7%AB%99"
+    },
+    "鲁迅公园 (青岛)": {
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%E9%9D%92%E5%B2%9B%E9%B2%81%E8%BF%85%E5%85%AC%E5%9B%AD%E5%8F%8A%E6%B0%B4%E6%97%8F%E9%A6%86.jpg/1280px-%E9%9D%92%E5%B2%9B%E9%B2%81%E8%BF%85%E5%85%AC%E5%9B%AD%E5%8F%8A%E6%B0%B4%E6%97%8F%E9%A6%86.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pageimage": "青岛鲁迅公园及水族馆.jpg",
+      "lat": 36.05472222,
+      "lon": 120.32727778,
+      "url": "https://zh.wikipedia.org/wiki/%E9%B2%81%E8%BF%85%E5%85%AC%E5%9B%AD_(%E9%9D%92%E5%B2%9B)"
+    }
+  }
+}
