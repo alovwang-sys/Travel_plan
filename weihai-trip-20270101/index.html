@@ -287,13 +287,55 @@
   .toast { position: fixed; bottom: 26px; right: 24px; z-index: 120; background: #102a38; color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 13px; font-weight: 600; opacity: 0; transform: translateY(10px); pointer-events: none; transition: all 0.2s; }
   .toast.show { opacity: 1; transform: translateY(0); }
 
+  /* 4-HOTEL PK FOR 5 PEOPLE */
+  .hotel-pk-box { margin-top: 22px; padding: 20px; border: 1.5px solid #bfd9e5; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+  .pk-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+  .pk-head h3 { margin: 0 0 4px; font-size: 19.5px; color: var(--sea-deep); }
+  .pk-verdict { padding: 11px 14px; border-radius: 12px; background: var(--good-soft); border: 1px solid #b7dec9; font-size: 13.2px; color: #164932; line-height: 1.6; margin-bottom: 14px; }
+  .pk-verdict strong { color: #0e3825; }
+  .pk-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+  .pk-table { width: 100%; border-collapse: collapse; min-width: 780px; font-size: 12.6px; }
+  .pk-table th { background: var(--sea-deep); color: #fff; text-align: left; padding: 10px 11px; font-weight: 700; white-space: nowrap; }
+  .pk-table td { padding: 11px; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--ink-2); line-height: 1.52; }
+  .pk-table tr:last-child td { border-bottom: 0; }
+  .pk-row-best { background: #f2fbf6; }
+  .pk-row-warn { background: #fff8f8; }
+  .pk-hotel-name { font-weight: 800; font-size: 13.5px; color: var(--ink); margin-bottom: 3px; }
+  .pk-addr { font-size: 11.4px; color: var(--ink-3); }
+  .pk-badge { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 10.5px; font-weight: 800; margin-top: 4px; }
+  .pk-badge.best { background: var(--good); color: #fff; }
+  .pk-badge.second { background: var(--sea); color: #fff; }
+  .pk-badge.lux { background: #6b4e9e; color: #fff; }
+  .pk-badge.avoid { background: var(--bad); color: #fff; }
+  .pk-pro { color: #185137; margin-bottom: 4px; }
+  .pk-con { color: #7b1f2b; }
+  .pk-actions { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .pk-actions .btn { padding: 4px 8px; font-size: 11px; }
+  .room-plan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+  .rp-card { padding: 13px 14px; border-radius: 12px; background: var(--surface-soft); border: 1px solid var(--line); font-size: 12.6px; line-height: 1.58; }
+  .rp-card.alert { background: #fff7ed; border-color: #fed7aa; }
+  .rp-card h4 { margin: 0 0 6px; font-size: 13.6px; color: var(--sea-deep); }
+  .rp-card.alert h4 { color: #9a3412; }
+  .rp-card ul { margin: 0; padding-left: 16px; }
+  .pk-note { margin-top: 10px; font-size: 11.8px; color: var(--ink-3); line-height: 1.55; }
+
+  /* BOOKED ANCHOR CARD */
+  .booked-banner { margin-bottom: 18px; padding: 16px 18px; border-radius: var(--radius); background: linear-gradient(135deg, #eef8f2 0%, #f1f7fb 100%); border: 1.5px solid #9fd0b6; box-shadow: var(--shadow-sm); }
+  .booked-banner-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .booked-banner-head h3 { margin: 0; font-size: 16.5px; color: #124830; }
+  .booked-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .booked-item { padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,0.88); border: 1px solid #d5e6dc; font-size: 12.6px; line-height: 1.55; color: var(--ink-2); }
+  .booked-item strong { color: var(--sea-deep); }
+  .d3-warn-box { margin: 12px 0; padding: 12px 14px; border-radius: 12px; background: var(--bad-soft); border: 1px solid #f4cfd5; color: #7b1f2b; font-size: 13px; line-height: 1.55; }
+  .tl-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
   @media (max-width: 1024px) {
     .map-grid { grid-template-columns: 1fr; }
     .map-inspector { border-left: 0; border-top: 1px solid var(--line); }
     .alert-grid, .card-grid-3, .xhs-live-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 820px) {
-    .hero-kpis, .alert-grid, .two-col, .hotel-grid, .card-grid-3, .xhs-live-grid, .nav-rules-grid { grid-template-columns: 1fr; }
+    .hero-kpis, .alert-grid, .two-col, .hotel-grid, .card-grid-3, .xhs-live-grid, .nav-rules-grid, .room-plan-grid, .booked-grid { grid-template-columns: 1fr; }
     .tl-item { grid-template-columns: 1fr; gap: 5px; }
     .tl-time-col { text-align: left; display: flex; gap: 8px; padding-top: 0; }
     .tl-rail { display: none; }
@@ -391,18 +433,43 @@
       </div>
     </div>
 
+    <div class="booked-banner" id="booked-plan">
+      <div class="booked-banner-head">
+        <h3>🎯 最新实操锚点：凯里亚德（公园路 8 号）+ Day 2 东线自驾 + Day 3 二选一</h3>
+        <span class="tag good">已按你的订单与高德截图同步</span>
+      </div>
+      <div class="booked-grid">
+        <div class="booked-item">
+          <strong>🏨 已订酒店</strong><br/>
+          凯里亚德酒店（威海市中心威高广场店 · <strong>环翠楼街道公园路 8 号</strong>），1/1 14:00 后入住 → 1/3 12:00 前退房（可免费存箱；车位较紧提前问前台；金卡家庭房仅含 <strong>1 份早/天</strong>，另 2 人自备或去古陌早市）。<br/>
+          <span style="color:var(--ink-3);font-size:11.6px;">12/31 18:00 前可免费取消 · 距威海站约 9 km（20–30 min）</span>
+        </div>
+        <div class="booked-item">
+          <strong>🚗 Day 2 荣成东线自驾</strong><br/>
+          <strong>幸福门银座家居自助点</strong>取 <strong>7 座商务车</strong>（5 人别租 5 座！查冬季胎 / -20℃ 玻璃水 / 全险）。推荐倒走：<strong>烟墩角 → 成山头[备选] → 布鲁威斯号 → 那香海日落 → 韩乐坊晚餐 → 回公园路</strong>。<br/>
+          <span style="color:var(--good);font-size:11.6px;">韩乐坊晚上才热闹，且 G228 回程顺路！</span>
+        </div>
+        <div class="booked-item">
+          <strong>🧭 Day 3 半天市内二选一</strong><br/>
+          <strong>A. 海源公园 → 半月湾 → 猫头山自驾</strong>（0 门票、0 停航风险，冬季解除限行）；<br/>
+          <strong>B. 刘公岛 5A 坐船</strong>（套票 ¥122/人，<strong>仅推荐 14:40 返京</strong>；停航电话 <code>0631-5287807</code>，停航秒切 A）。<br/>
+          <span style="color:var(--ink-3);font-size:11.6px;">取车点可问能否「威海站网点同城还车」！</span>
+        </div>
+      </div>
+    </div>
+
     <div class="alert-grid">
       <div class="alert-card red">
         <div class="alert-title">🚄 双高铁站别跑错！</div>
-        <p>威海有<strong>威海站</strong>（近韩乐坊/威海公园）与威海北站（近火炬八街）。你<strong>来回都是「威海站」</strong>，住韩乐坊/威海站周边最省事！</p>
+        <p>威海有<strong>威海站</strong>（近韩乐坊/威海公园）与威海北站（近火炬八街）。你<strong>来回都是「威海站」</strong>，凯里亚德公园路 8 号距威海站约 9 km（20–30 min），1/3 留足赶车时间！</p>
       </div>
       <div class="alert-card red">
-        <div class="alert-title">🚕 威海没有地铁！</div>
-        <p><strong>1/1 晚 21:30 抵达</strong>时常规公交大多已收车。快到站前提前叫网约车或排队打出租车，<strong>5 分钟即可到韩乐坊酒店</strong>。</p>
+        <div class="alert-title">🚕 无地铁 &amp; 5人拆车</div>
+        <p><strong>1/1 晚 21:30 抵达</strong>时常规公交大多收车；5 人普通打车坐不下，提前约 <strong>6 座车或拆 2 辆车</strong> 直奔公园路酒店（约 ¥40–60/趟）。</p>
       </div>
       <div class="alert-card amber">
-        <div class="alert-title">❄️ “雪窝子”别硬自驾！</div>
-        <p>威海冷流雪来得急，环海路弯多坡陡易结薄冰。<strong>1/2 去荣成东线（布鲁威斯/烟墩角）建议包车或拼车小团</strong>，公交班次极少！</p>
+        <div class="alert-title">❄️ “雪窝子”冬季自驾避坑！</div>
+        <p>Day 2 自驾荣成必租 <strong>7 座商务车</strong>并核查冬季胎与防冻玻璃水。海边弯道背阴处警惕<strong>“暗冰”</strong>勿急刹；布鲁威斯砂石场停车<strong>别开上沙滩</strong>！</p>
       </div>
       <div class="alert-card teal">
         <div class="alert-title">🧭 8 个景点导航别搜错</div>
@@ -581,13 +648,170 @@
       </div>
     </div>
 
+    <div class="hotel-pk-box" id="hotel-pk-5p">
+      <div class="pk-head">
+        <div>
+          <h3>🎯 5 人（2 女 + 3 男）指定 4 家华住系酒店横评 &amp; 分房方案</h3>
+          <div style="font-size:12.6px;color:var(--ink-3);">针对「1/1 晚 21:30 威海站到 + 1/3 威海站返京 + 3 男需住 1 间家庭房」硬指标实测对比（综合华住官网 / 携程 / Trip.com / 美团公开口碑）</div>
+        </div>
+        <span class="tag good">4 家同属华住会 · 可叠权益比价</span>
+      </div>
+
+      <div class="pk-verdict">
+        <strong>一句话结论：直接选 ① 全季酒店（威海火车站韩乐坊店）！</strong><br/>
+        一是<strong>家庭房面积最大（约 39–48㎡）</strong>，3 个成年男生放冬装+行李箱明显比其他三家（27–33㎡）宽松；二是<strong>距威海站步行约 5 分钟</strong>，1/1 晚 21:30 下车立刻进屋暖和，省掉 5 人往返威高广场 2 趟“拆双车”的折腾和车费。<br/>
+        如果你们更看重下楼逛威高广场/幸福门、且 3 个男生不怕略挤，选 <strong>② 桔子酒店（威海威高广场幸福门店，4.9 分口碑最高）</strong>；<strong>④ 全季市政府威高广场店（27㎡ 最小）相对最不推荐。</strong>
+      </div>
+
+      <div class="pk-table-wrap">
+        <table class="pk-table">
+          <thead>
+            <tr>
+              <th style="width:20%;">候选酒店 / 地址</th>
+              <th style="width:10%;">开业 / 评分</th>
+              <th style="width:16%;">家庭房（3 男住）</th>
+              <th style="width:13%;">距威海站 &amp; 5人交通</th>
+              <th style="width:29%;">真实好评亮点 &amp; 避坑槽点</th>
+              <th style="width:12%;">冬季参考 / 查价</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="pk-row-best">
+              <td>
+                <div class="pk-hotel-name">① 全季酒店<br/>（威海火车站韩乐坊店）</div>
+                <div class="pk-addr">环翠区青岛中路 128 号 A-1-2 层</div>
+                <span class="pk-badge best">🏆 综合首选</span>
+                <div class="pk-actions">
+                  <button class="btn" onclick="copyText('全季酒店(威海火车站韩乐坊店) 青岛中路128号','酒店地址')">复制地址</button>
+                </div>
+              </td>
+              <td><strong>2026 新开</strong><br/>全季 5.0<br/><span class="num">约 4.7/5</span></td>
+              <td><strong>约 39–48㎡</strong><br/>4 家中最宽敞！<br/><span style="font-size:11.4px;color:var(--ink-3);">典型 1.8m 大+1.2m 单（部分渠道标随机安排，<strong>不可加床</strong>，务必提前致电锁定）</span></td>
+              <td><strong>步行约 5 min</strong><br/>极近！<br/><span style="font-size:11.4px;color:var(--good);">21:30 晚到 &amp; 1/3 赶车最省心，免拆 2 辆车</span></td>
+              <td>
+                <div class="pk-pro">✓ <strong>优</strong>：5.0 全屋智能+金可儿床垫+65寸投屏+地暖；过马路即韩乐坊夜市，晚上吃烤肉/海鲜超近。</div>
+                <div class="pk-con">✗ <strong>坑</strong>：新店高峰期偶有装修余味/保洁细节及洗烘非一体吐槽；临青岛中路低层有车流声（<strong>备注高楼层背街</strong>）。</div>
+              </td>
+              <td>
+                <div class="num" style="font-weight:800;color:var(--tile);">淡季约 ¥300–550/晚</div>
+                <div style="font-size:11px;color:var(--ink-3);">基础房 ¥250–450</div>
+                <div class="pk-actions">
+                  <a class="btn xhs" href="https://www.xiaohongshu.com/search_result?keyword=%E5%85%A8%E5%AD%A3%E5%A8%81%E6%B5%B7%E7%81%AB%E8%BD%A6%E7%AB%99%E9%9F%A9%E4%B9%90%E5%9D%8A%E5%BA%97" target="_blank" rel="noopener">小红书查实拍 ↗</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="pk-hotel-name">② 桔子酒店<br/>（威海威高广场幸福门店）</div>
+                <div class="pk-addr">环翠区宝泉路 3 号（近威高/幸福门）</div>
+                <span class="pk-badge second">🥈 市中心黑马</span>
+                <div class="pk-actions">
+                  <button class="btn" onclick="copyText('桔子酒店(威海威高广场幸福门店) 宝泉路3号','酒店地址')">复制地址</button>
+                </div>
+              </td>
+              <td><strong>2025 新开</strong><br/>阳光智能<br/><span class="num" style="color:var(--good);font-weight:800;">约 4.9/5</span></td>
+              <td><strong>约 30㎡</strong><br/>豪华家庭房<br/><span style="font-size:11.4px;color:var(--ink-3);">1.8m 大+1.2m 单（平层非 loft；3 位大男生+箱子略紧凑，另可询套房）</span></td>
+              <td>约 8–10 km<br/>打车 <strong>15–25 min</strong><br/><span style="font-size:11.4px;color:var(--warn);">5 人需叫 2 辆车或 6 座（¥40–60/趟）</span></td>
+              <td>
+                <div class="pk-pro">✓ <strong>优</strong>：4 家中评分最高！2025 设施极新、全屋地暖、桔子香氛、服务热情，步行即威高广场/幸福门。</div>
+                <div class="pk-con">✗ <strong>坑</strong>：30㎡ 住 3 男偏挤；个别反馈花洒水流或临街轻噪；晚到及返程需多花 20–25 分钟打双车。</div>
+              </td>
+              <td>
+                <div class="num" style="font-weight:800;color:var(--tile);">淡季约 ¥260–460/晚</div>
+                <div style="font-size:11px;color:var(--ink-3);">性价比高</div>
+                <div class="pk-actions">
+                  <a class="btn xhs" href="https://www.xiaohongshu.com/search_result?keyword=%E6%A1%94%E5%AD%90%E9%85%92%E5%BA%97%E5%A8%81%E6%B5%B7%E5%A8%81%E9%AB%98%E5%B9%BF%E5%9C%BA%E5%B9%B8%E7%A6%8F%E9%97%A8%E5%BA%97" target="_blank" rel="noopener">小红书查实拍 ↗</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="pk-hotel-name">③ 桔子水晶酒店<br/>（威海幸福门威高广场店）</div>
+                <div class="pk-addr">环翠区人防路 4 号（近威高/幸福门）</div>
+                <span class="pk-badge lux">🥉 品质轻奢</span>
+                <div class="pk-actions">
+                  <button class="btn" onclick="copyText('威海幸福门威高广场桔子水晶酒店 人防路4号','酒店地址')">复制地址</button>
+                </div>
+              </td>
+              <td><strong>2025 新开</strong><br/>中高端线<br/><span class="num">约 4.8/5</span></td>
+              <td><strong>约 32–33㎡</strong><br/>家庭房/亲子房<br/><span style="font-size:11.4px;color:var(--ink-3);">1 大+1 单/双床组合，<strong>不可加床</strong>，空间略优于②但仍一般</span></td>
+              <td>约 10 km<br/>打车 <strong>20–30 min</strong><br/><span style="font-size:11.4px;color:var(--warn);">5 人需叫 2 辆车</span></td>
+              <td>
+                <div class="pk-pro">✓ <strong>优</strong>：档次最高！丝涟床垫、罗勒香薰、手冲咖啡、全屋地暖、高层早餐视野好。</div>
+                <div class="pk-con">✗ <strong>坑</strong>：<strong>门前有斜坡拖行李不便</strong>；地暖偏干闷热且开窗受限；价格 4 家最贵，性价比一般。</div>
+              </td>
+              <td>
+                <div class="num" style="font-weight:800;color:var(--tile);">淡季约 ¥380–650/晚</div>
+                <div style="font-size:11px;color:var(--ink-3);">元旦易上浮</div>
+                <div class="pk-actions">
+                  <a class="btn xhs" href="https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%B5%B7%E5%B9%B8%E7%A6%8F%E9%97%A8%E5%A8%81%E9%AB%98%E5%B9%BF%E5%9C%BA%E6%A1%94%E5%AD%90%E6%B0%B4%E6%99%B6" target="_blank" rel="noopener">小红书查实拍 ↗</a>
+                </div>
+              </td>
+            </tr>
+            <tr class="pk-row-warn">
+              <td>
+                <div class="pk-hotel-name">④ 全季酒店<br/>（威海市政府威高广场店）</div>
+                <div class="pk-addr">环翠区统一路 26 号<br/><span style="color:var(--bad);">*勿混和平路113-1号老店</span></div>
+                <span class="pk-badge avoid">⚠ 相对不推荐</span>
+                <div class="pk-actions">
+                  <button class="btn" onclick="copyText('全季酒店(威海市政府威高广场店) 统一路26号','酒店地址')">复制地址</button>
+                </div>
+              </td>
+              <td><strong>2020 开业</strong><br/>4 家中最老<br/><span class="num">约 4.6–4.8/5</span></td>
+              <td><strong style="color:var(--bad);">仅约 27㎡！</strong><br/>2–5 层带窗<br/><span style="font-size:11.4px;color:var(--bad);">3 个成年男生住明显拥挤，放行李箱转身难</span></td>
+              <td>约 10 km<br/>打车 <strong>20–25 min</strong><br/><span style="font-size:11.4px;color:var(--warn);">5 人需叫 2 辆车</span></td>
+              <td>
+                <div class="pk-pro">✓ <strong>优</strong>：市政府/威高商圈位置熟，配免费停车场、智能马桶、洗衣房。</div>
+                <div class="pk-con">✗ <strong>坑</strong>：<strong>面积最小且开业最久</strong>；多条差评吐槽“假窗房”正对空调外机/采光被挡、个别前台沟通与吹风机老化。</div>
+              </td>
+              <td>
+                <div class="num" style="font-weight:800;color:var(--tile);">淡季约 ¥260–460/晚</div>
+                <div style="font-size:11px;color:var(--ink-3);">同价不如①②</div>
+                <div class="pk-actions">
+                  <a class="btn xhs" href="https://www.xiaohongshu.com/search_result?keyword=%E5%85%A8%E5%AD%A3%E5%A8%81%E6%B5%B7%E5%B8%82%E6%94%BF%E5%BA%9C%E5%A8%81%E9%AB%98%E5%B9%BF%E5%9C%BA%E5%BA%97" target="_blank" rel="noopener">小红书查实拍 ↗</a>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="room-plan-grid">
+        <div class="rp-card">
+          <h4>🛏️ 2 女 + 3 男分房实操建议</h4>
+          <ul>
+            <li><strong>省钱主流（2 间房）</strong>：2 女住 1 间双床/大床 + 3 男住 <strong>1 间家庭房（1.8m+1.2m）</strong>。下单前<strong>必打电话确认 3 件事</strong>：① 是否确保两张独立床；② 允许 <strong>3 位成人登记</strong>；③ 早餐含 2 份还是 3 份。</li>
+            <li><strong>舒适升级（3 间房）</strong>：如家庭房溢价高或男生嫌挤，直接查同店「1 间双床/大床 + 2 间标准房」——冬季淡季两晚总价常只多 ¥300–500（<strong>人均仅多 ¥60–100</strong>），3 个男生睡得更爽。</li>
+          </ul>
+        </div>
+        <div class="rp-card alert">
+          <h4>🚐 5 人用车关键避坑（务必看！）</h4>
+          <ul>
+            <li><strong>市区打车</strong>：普通出租/网约车最多坐 <strong>4 名乘客</strong>，5 人出行每次需<strong>叫 2 辆车</strong>或预约 <strong>6 座车</strong>（选住威海站①可直接省掉进出站双车费）。</li>
+            <li><strong>1/2 荣成东线包车</strong>：<strong>千万别订 5 座小轿车</strong>（5 乘客+1 司机 = 6 座超载）！直接订 <strong>7 座商务车（别克 GL8 等，参考 ¥550–750/天，人均仅 ¥110–150）</strong>，酒店门口全天接送、放厚羽绒服超舒服。</li>
+          </ul>
+        </div>
+        <div class="rp-card">
+          <h4>💰 比价 &amp; 延迟退房神技</h4>
+          <ul>
+            <li><strong>三方比价</strong>：这 4 家<strong>全部属于华住集团</strong>，订房前务必同时打开 <strong>华住会 App + 美团 + 携程</strong> 交叉对比实时价和房态。</li>
+            <li><strong>叠会员权益</strong>：同行 5 人里只要有 <strong>华住会金卡/铂金卡</strong>，优先用本人账号下单——享免费早餐及 <strong>14:00 延迟退房</strong>，搭配 <strong>1/3 下午 14:40 返京</strong> 时间简直绝配！</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pk-note">
+        * 透明说明：上表地址、开业年份、家庭房面积与口碑来自华住官网、携程、Trip.com 公开数据及 2026 冬季规律；跨年夜/元旦房态紧张时价格可能上浮 20%–50%，且本文未直接抓取美团/携程当日实时锁价，下单前请以实时房型与报价为准。顺带避坑：小红书蒲公英接口搜“威海酒店”近期多为布鲁威斯/火炬八街海边民宿推广软文（已过滤未采信）。
+      </div>
+    </div>
+
     <div class="hotel-tips-box">
-      <strong>📋 冬季订威海酒店必查 5 条清单（下单前逐条核对）：</strong>
+      <strong>📋 冬季订威海酒店必查 6 条清单（下单前逐条核对）：</strong>
       <ul>
         <li><strong>提前备注晚到</strong>：1/1 约 21:30 到威海站，预计 22:00 前后到店，下单后<strong>致电前台确认保留房间</strong>。</li>
         <li><strong>确认供暖方式</strong>：问清是<strong>集中供暖 / 地暖</strong>还是只靠老旧空调（海边公寓靠空调冬季容易冷且噪）。</li>
+        <li><strong>家庭房人数与床型核验</strong>：3 位成人入住前电话确认<strong>可登记 3 名成人</strong>、具体床尺寸及早餐份数，防“2大1小”口径加钱。</li>
         <li><strong>确认有无电梯 & 免费寄存行李</strong>：1/3 退房后大箱子需要免费寄存到中午取完再去威海站；老小区民宿多无电梯。</li>
-        <li><strong>翻近 1 个月实拍差评</strong>：防“假海景”（隔马路）、防窗缝漏风噪音、防热水不稳。</li>
+        <li><strong>翻近 1 个月实拍差评</strong>：防“假海景/假窗房”（空调外机遮挡）、防窗缝漏风噪音、防热水不稳。</li>
         <li><strong>元旦房态早锁定</strong>：2027 元旦假期跨年房紧俏，威海站/韩乐坊正规连锁建议尽早锁可免费取消的房型。</li>
       </ul>
     </div>
@@ -724,8 +948,8 @@
             <!-- East loop path (Weihai Station -> Yandunjiao -> Swan Lake -> Bruviss -> Naxianghai -> Weihai Station) -->
             <path d="M 291.8 227.2 C 420 355, 620 405, 804.0 401.9" fill="none" stroke="#1f7a52" stroke-width="4.5" stroke-dasharray="9 6" stroke-linecap="round"/>
             <path d="M 804.0 401.9 L 783.7 321.8 L 717.3 280.0 C 660 248, 615 226, 568.1 209.7 L 291.8 227.2" fill="none" stroke="#0f4c6e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-            <rect x="448" y="388" width="222" height="22" rx="11" fill="rgba(255,255,255,0.92)" stroke="#b7dec9"/>
-            <text x="559" y="403" text-anchor="middle" font-size="10.5" font-weight="800" fill="#1f7a52">08:30 早出发 → 烟墩角 ≈1h15m（70km）</text>
+            <rect x="448" y="388" width="228" height="22" rx="11" fill="rgba(255,255,255,0.92)" stroke="#b7dec9"/>
+            <text x="562" y="403" text-anchor="middle" font-size="10.5" font-weight="800" fill="#1f7a52">07:45 自驾出发 → 烟墩角 ≈1h15m（70km）</text>
             <rect x="358" y="190" width="166" height="22" rx="11" fill="rgba(255,255,255,0.9)" stroke="#c2dce7"/>
             <text x="441" y="205" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0f4c6e">那香海 → 威海站 ≈50m</text>
 
@@ -737,8 +961,8 @@
             <g class="map-pin" data-stop="wh_station" onclick="selectStop('wh_station')">
               <circle class="pin-bg" cx="291.8" cy="227.2" r="13" fill="#b42334" stroke="#fff" stroke-width="2.8"/>
               <text x="291.8" y="231.2" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">起</text>
-              <text x="272" y="226" text-anchor="end" font-size="12" font-weight="800" fill="#b42334">威海站/韩乐坊</text>
-              <text x="272" y="241" text-anchor="end" font-size="10" fill="#415261">08:30 出发 · 17:15 回</text>
+              <text x="272" y="226" text-anchor="end" font-size="12" font-weight="800" fill="#b42334">幸福门取车 / 韩乐坊晚饭</text>
+              <text x="272" y="241" text-anchor="end" font-size="10" fill="#415261">07:45 出发 · 17:15 回吃晚饭</text>
             </g>
             <g class="map-pin" data-stop="yandunjiao" onclick="selectStop('yandunjiao')">
               <circle class="pin-bg" cx="804.0" cy="401.9" r="13" fill="#1f7a52" stroke="#fff" stroke-width="2.8"/>
@@ -782,13 +1006,19 @@
   <section id="timeline">
     <div class="sec-head">
       <div>
-        <div class="sec-kicker">DAY-BY-DAY ITINERARY</div>
+        <div class="sec-kicker">DAY-BY-DAY ITINERARY · 自驾东线 + 半天市内</div>
         <h2 id="tl-heading">三日逐分钟时间表｜14:40 返京推荐版（G1340）</h2>
-        <p class="sec-desc">1/2 荣成东线包车/拼车拿满冬日限定（大天鹅+沉船+那香海），1/3 上午根据你选的 <strong>14:40 / 12:56</strong> 车次自动调整节奏！勾选可保存在本地。</p>
+        <p class="sec-desc">已按 <strong>凯里亚德（公园路 8 号）+ 幸福门银座家居取 7 座车 + 韩乐坊放 Day 2 晚</strong> 排好！Day 3 支持一键切换 <strong>海源公园沿线自驾 vs 刘公岛 5A 坐船</strong>。</p>
       </div>
-      <div class="route-pill-group" style="background:var(--bg-alt);border-color:var(--line);">
-        <button class="route-pill active" style="color:var(--ink-2);" data-train="1440" onclick="setTrain('1440')">14:40 返京（推荐）</button>
-        <button class="route-pill" style="color:var(--ink-2);" data-train="1256" onclick="setTrain('1256')">12:56 返京（紧凑）</button>
+      <div class="tl-controls">
+        <div class="route-pill-group" style="background:var(--bg-alt);border-color:var(--line);">
+          <button class="route-pill active" style="color:var(--ink-2);" data-train="1440" onclick="setTrain('1440')">14:40 返京（推荐）</button>
+          <button class="route-pill" style="color:var(--ink-2);" data-train="1256" onclick="setTrain('1256')">12:56 返京（紧凑）</button>
+        </div>
+        <div class="route-pill-group" style="background:var(--bg-alt);border-color:var(--line);">
+          <button class="route-pill active" style="color:var(--ink-2);" data-day3="haiyuan" onclick="setDay3('haiyuan')">Day 3：海源公园沿线（自驾）</button>
+          <button class="route-pill" style="color:var(--ink-2);" data-day3="liugong" onclick="setDay3('liugong')">Day 3：刘公岛 5A（坐船）</button>
+        </div>
       </div>
     </div>
     <div id="timeline-container"></div>
@@ -835,14 +1065,16 @@
         <div class="ctrl-row">
           <span class="ctrl-label">同行人数</span>
           <button class="seg-btn" data-b-people="1" onclick="setBudget('people',1)">1 人</button>
-          <button class="seg-btn active" data-b-people="2" onclick="setBudget('people',2)">2 人</button>
+          <button class="seg-btn" data-b-people="2" onclick="setBudget('people',2)">2 人</button>
           <button class="seg-btn" data-b-people="3" onclick="setBudget('people',3)">3 人</button>
           <button class="seg-btn" data-b-people="4" onclick="setBudget('people',4)">4 人</button>
+          <button class="seg-btn active" data-b-people="5" onclick="setBudget('people',5)">5 人</button>
         </div>
         <div class="ctrl-row">
           <span class="ctrl-label">荣成出行</span>
-          <button class="seg-btn active" data-b-car="group" onclick="setBudget('car','group')">拼车小团(¥160/人)</button>
+          <button class="seg-btn" data-b-car="group" onclick="setBudget('car','group')">拼车小团(¥160/人)</button>
           <button class="seg-btn" data-b-car="car5" onclick="setBudget('car','car5')">5座包车(¥500/天)</button>
+          <button class="seg-btn active" data-b-car="mpv7" onclick="setBudget('car','mpv7')">7座商务车(¥650/天)</button>
           <button class="seg-btn" data-b-car="city" onclick="setBudget('car','city')">不去荣成(仅市区)</button>
         </div>
         <div class="ctrl-row">
@@ -1098,98 +1330,124 @@ const XHS_NOTES = [
 
 const TIMELINE_DAYS = [
   {
-    day: "Day 1 晚｜2027 年 1 月 1 日（周五·元旦）· 威海站落地入住",
-    sub: "青岛红岛站 19:51 → 威海站 21:30 · 重点：快进屋暖和睡觉",
+    day: "Day 1 晚｜2027 年 1 月 1 日（周五·元旦）· 威海站抵达 → 公园路酒店入住",
+    sub: "青岛红岛站 19:51 → 威海站 21:30 · 已订凯里亚德（威海市中心威高广场店·公园路 8 号）",
     items: [
-      { id: "w1", time: "21:30–21:55", dur: "25 分钟", kind: "hotel", trains: ["1440","1256"], title: "抵达威海站 → 打车 5 分钟直达韩乐坊酒店",
+      { id: "w1", time: "21:30–22:05", dur: "35 分钟", kind: "hotel", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "抵达威海站 → 5 人拆 2 车/6 座车直达凯里亚德酒店（公园路 8 号）",
         img: "assets/images/wh_station.jpg", cap: "威海站实景",
-        desc: "威海无地铁，快到站前提前用网约车叫车或出站排官方出租车点。到韩乐坊正规连锁酒店办入住，22:00 前进暖气房！",
-        tags: ["无地铁别等公交", "提前备注晚到", "起步价车程"], addr: "山东省威海市环翠区疏站路6号威海站" },
-      { id: "w2", time: "22:00–22:45", dur: "可选", kind: "food", trains: ["1440","1256"], title: "宵夜补热（韩乐坊热汤/烤肉，或直接休息）",
-        img: "assets/images/wh_food_korean.jpg", cap: "菜品示意参考图",
-        desc: "若饿了在酒店楼下韩乐坊点一份热乎脊骨土豆汤/鱼饼汤或外卖回房吃；明天 08:30 要去荣成看大天鹅，别熬太晚！",
-        tags: ["按体力可选", "韩乐坊近"], addr: "山东省威海市经区青岛路韩乐坊" }
+        desc: "威海无地铁，晚间公交大多收车；5 人普通车坐不下，出站前提前叫 6 座车或拆 2 辆车（约 20–30 min、¥40–60/趟）。到公园路 8 号凯里亚德办入住（地暖已开），提前致电确认晚到保留房及明天停 7 座大车的车位。",
+        tags: ["已订公园路8号", "5人拆2车/6座", "问清停车位"], addr: "山东省威海市环翠区环翠楼街道公园路8号凯里亚德酒店" },
+      { id: "w2", time: "22:05–22:45", dur: "可选", kind: "food", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "威高广场周边简餐/外卖补热，早睡备战明天自驾",
+        img: "assets/images/wh_hero_wiki.jpg", cap: "威海市中心幸福门实景",
+        desc: "若饿了在酒店周边点热汤外卖或去便利店补水（顺手备明早 2 份早饭！金卡家庭房仅含 1 份早/天）。明天 07:45 要取车跑荣成东线，别熬夜！",
+        tags: ["金卡仅1早", "备好明早干粮"], addr: "山东省威海市环翠区威高广场" }
     ]
   },
   {
-    day: "Day 2 全天｜2027 年 1 月 2 日（周六）· 荣成东线（大天鹅 + 沉船 + 那香海）",
-    sub: "拼车小团（¥120–200/人）或 5 座包车（¥400–600/天）· 日落 16:45，早走早回！",
+    day: "Day 2 全天｜2027 年 1 月 2 日（周六）· 荣成东线一天自驾 → 韩乐坊晚餐",
+    sub: "幸福门银座家居取 7 座 GL8（总里程约 160–190 km）· 日出 07:06 / 日落 16:45 · 倒走顺光不走回头路！",
     items: [
-      { id: "w3", time: "08:30–09:45", dur: "75 分钟", kind: "spot", trains: ["1440","1256"], title: "威海站/韩乐坊出发 → 直奔烟墩角（约 70 km）",
+      { id: "w3", time: "07:45–09:15", dur: "90 分钟", kind: "spot", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "幸福门银座家居自助点取 7 座车 → 直奔烟墩角（约 70 km）",
         img: "assets/images/wh_swan.jpg", cap: "大天鹅实景",
-        desc: "冬天不建议公交或自驾（雪窝子易暗冰），提前约好本地包车/精致小团上门接！清晨第一站先看大天鹅最活跃。",
-        tags: ["包车/拼车首选", "防海边冷风"], addr: "烟墩角村" },
-      { id: "w4", time: "09:45–11:15", dur: "90 分钟", kind: "spot", trains: ["1440","1256"], title: "烟墩角海草房 & 免费近距离看大天鹅",
+        desc: "距凯里亚德步行 10–15 min（打车 5 min）到「幸福门银座家居自助点」取 7 座商务车！必查：① 冬季胎/防滑链、② -20℃ 防冻玻璃水、③ 全险；并确认明天能否「威海站网点同城还车」。趁早走 G228/威石线直奔最远端烟墩角，背阴弯道警惕暗冰！",
+        tags: ["7座别租5座", "查冬季胎/玻璃水", "警惕暗冰"], addr: "烟墩角村" },
+      { id: "w4", time: "09:15–10:40", dur: "85 分钟", kind: "spot", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "烟墩角海草房 & 免费近距离看大天鹅（最活跃时段！）",
         img: "assets/images/xhs/xhs_wh_swans.jpg", cap: "小红书实拍 · @好旅途",
-        desc: "免费！不用去收费天鹅湖观景台，就在烟墩角村边海湾看成群大天鹅与百年海草房。保持距离安静拍摄，别追逐乱喂。",
-        tags: ["免费", "8-10 点最活跃", "安静远拍"], addr: "烟墩角村" },
-      { id: "w5", time: "11:15–12:45", dur: "90 分钟", kind: "food", trains: ["1440","1256"], title: "荣成渔家午餐（热乎回血）",
+        desc: "停车约 ¥5–10/次，村边海湾免费看大天鹅配百年海草房！早晨 8–10 点天鹅最活跃靠岸，中午会游远休息，倒走先来这里超值。安静远拍，别追逐乱喂。",
+        tags: ["免费", "8-10点最活跃", "停车约¥5–10"], addr: "烟墩角村" },
+      { id: "w5", time: "10:55–12:15", dur: "80 分钟", kind: "spot", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "【晴天备选】成山头风景区“天尽头” / 或直接去渔家午饭",
+        img: "assets/images/xhs/xhs_wh_2day_sunny.jpg", cap: "冬日荣成海岸 · @今天天气晴",
+        desc: "你 Day 2 地图标了成山头！大门票约 ¥140–150/人（5 人 ¥700+，停车约 ¥10/次），冬季悬崖风极猛、惊涛拍岸非常壮观。若觉得太贵或太冷，建议直接跳过省 1.5 小时，轻松多留给午饭和那香海日落！",
+        tags: ["门票约¥140–150", "风大备选", "也可直接午饭"], addr: "成山头风景区停车场" },
+      { id: "w6", time: "12:15–13:15", dur: "60 分钟", kind: "food", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "荣成成山镇渔家热饭（回血充电）",
         img: "assets/images/wh_food_seafood.jpg", cap: "菜品示意参考图",
-        desc: "吃顿热气腾腾的鲅鱼水饺、温热海鲜锅或当地家常渔家菜，顺便给手机充电回温（贴暖宝宝！），再迎战下午最冷海风。",
+        desc: "吃顿热乎鲅鱼水饺、温热海鲜锅或家常渔家菜，顺便车内/店里给手机补电回温（背面贴暖宝宝！）。",
         tags: ["回血保暖", "手机充电"], addr: "荣成市成山镇" },
-      { id: "w6", time: "13:00–13:50", dur: "50 分钟", kind: "spot", trains: ["1440","1256"], title: "布鲁威斯号搁浅巨轮（小五队）",
+      { id: "w7", time: "13:20–14:05", dur: "45 分钟", kind: "spot", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "布鲁威斯号搁浅巨轮（砂石停车场停车）",
         img: "assets/images/xhs/xhs_wh_bruviss_snow.jpg", cap: "小红书初雪实拍 · @云栖梧📷",
-        desc: "免费，只能远观上不去船。阴天/雪天极具电影宿命感，退潮能看全貌；但 12 月网友实测风极猛，拍 20–30 分钟立刻回车暖和！",
-        tags: ["免费", "风极猛快拍快撤", "口罩挡沙风"], addr: "布鲁威斯号搁浅巨轮" },
-      { id: "w7", time: "14:20–15:25", dur: "65 分钟", kind: "spot", trains: ["1440","1256"], title: "那香海钻石沙滩浴场 + 三角咖啡屋避风",
-        img: "assets/images/wh_city.jpg", cap: "威海海岸草亭实景",
-        desc: "定位「钻石沙滩浴场」（别导到售楼处！）。沙滩干净安静，吹完风立刻钻进海边咖啡屋喝热饮看冬日橘子海。",
-        tags: ["免费", "风夹沙戴口罩", "咖啡回血"], addr: "那香海钻石沙滩浴场" },
-      { id: "w8", time: "15:30–16:30", dur: "60 分钟", kind: "spot", trains: ["1440","1256"], title: "返程回威海市区（赶在 16:45 日落前到城）",
-        img: "assets/images/xhs/xhs_wh_2day_sunny.jpg", cap: "冬日黄昏海面 · @今天天气晴",
-        desc: "日落约 16:45，天黑前返回韩乐坊/威海站商圈；若不想跑荣成远线，今天也可替换为纯市区「刘公岛（查停航）+ 猫头山 + 悦海公园」。",
-        tags: ["日落 16:45"], addr: "山东省威海市经区青岛路韩乐坊" },
-      { id: "w9", time: "17:30–19:30", dur: "120 分钟", kind: "food", trains: ["1440","1256"], title: "韩乐坊夜市晚餐（终于等到最热闹的时候！）",
+        desc: "免费远观，巨轮配海鸥宿命感极强。重要自驾提示：停正规砂石停车场，千万别把车开上沙滩防陷车！海风如刀割，拍 20–30 分钟立刻上车暖和。",
+        tags: ["免费", "严禁开上沙滩", "口罩挡沙风"], addr: "布鲁威斯号搁浅巨轮" },
+      { id: "w8", time: "14:25–16:05", dur: "100 分钟", kind: "spot", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "那香海钻石沙滩浴场 + 三角咖啡屋避寒等橘子海",
+        img: "assets/images/wh_city.jpg", cap: "那香海海岸草亭与风车实景",
+        desc: "倒走最爽的收尾！下午顺光照那香海，钻进海边咖啡屋喝热饮看冬日橘子海（日落约 16:45）。16:05 天黑前准时返程西开，沿途经区约 50 min 直达韩乐坊！",
+        tags: ["免费", "日落 16:45", "咖啡屋避寒"], addr: "那香海钻石沙滩浴场" },
+      { id: "w9", time: "17:00–19:30", dur: "150 分钟", kind: "food", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "韩乐坊晚餐（放 Day 2 回程最顺路、晚上才热闹！）",
         img: "assets/images/xhs/xhs_wh_food_18.jpg", cap: "小红书实测美食合集 · @阳阳的日常",
-        desc: "海鲜派去巧克力渔家（海肠捞饭/蒸汽锅）或非鱼莫蜀（幸福门）；韩餐派冲韩湘福烤肉、弘大鸡爪、猪公子烤肉、贵宾庄炸酱面！别室外傻排长队网红炒鸡排。",
-        tags: ["晚上才热闹", "分量大少点", "防室外冻排队"], addr: "山东省威海市经区青岛路韩乐坊" }
+        desc: "荣成返市区正好顺路经过韩乐坊！海鲜选巧克力渔家（海肠捞饭/蒸汽锅）；韩餐冲韩湘福烤肉、弘大鸡爪、猪公子烤肉、贵宾庄炸酱面。5 人点菜好摊性价比高！饭后别酒驾，指定没喝酒的司机开车 20–25 min 回公园路酒店。",
+        tags: ["回程顺路", "晚上烟火气", "切忌酒驾"], addr: "山东省威海市经区青岛路韩乐坊" },
+      { id: "w9b", time: "19:55", dur: "返店休息", kind: "hotel", trains: ["1440","1256"], d3: ["haiyuan","liugong"], title: "驾车回凯里亚德（公园路 8 号）停好车休息",
+        img: "assets/images/wh_hero_wiki.jpg", cap: "威海市区夜景/幸福门参考",
+        desc: "酒店自带停车位偏紧，若满位按前台指引停周边公共停车场。把明天 12:00 前退房需要的东西收拾好，早睡！",
+        tags: ["停车提前问前台"], addr: "山东省威海市环翠区环翠楼街道公园路8号凯里亚德酒店" }
     ]
   },
   {
-    day: "Day 3 上午｜2027 年 1 月 3 日（周日）· 市区海岸线收官 & 威海站返京",
-    sub: "已按你当前切换的返程车次实时排好节奏",
+    day: "Day 3 上午｜2027 年 1 月 3 日（周日）· 半天市内收官 & 威海站返京",
+    sub: "12:00 前退房（可免费存箱）· 可一键切换「海源公园沿线自驾」vs「刘公岛 5A 坐船」",
     items: [
-      { id: "w10", time: "08:00–08:45", dur: "45 分钟", kind: "food", trains: ["1440","1256"], title: "退房寄存大箱子 + 早餐（古陌早市/海菜大包）",
+      { id: "a0_14", time: "08:00–08:40", dur: "40 分钟", kind: "food", trains: ["1440"], d3: ["haiyuan"], title: "古陌早市/酒店早餐 + 退房行李直接装后备箱",
         img: "assets/images/wh_food_breakfast.jpg", cap: "菜品示意参考图",
-        desc: "退房把箱子免费寄存在威海站/韩乐坊酒店前台！早饭可冲古陌早市（烤海蛎子 ¥10/6 个、海菜大包）或酒店周边喝热汤面。",
-        tags: ["退房存箱", "古陌早市/热汤"], addr: "山东省威海市环翠区古陌早市" },
-      { id: "w11_14", time: "09:00–09:45", dur: "45 分钟", kind: "spot", trains: ["1440"], title: "火炬八街（环海路交叉口）→ 国际海水浴场",
-        img: "assets/images/xhs/xhs_wh_cold_1210.jpg", cap: "小红书 12/10 实况 · @咕噜咕噜",
-        desc: "14:40 返程独享！直接定位「火炬八街与环海路交叉口」从坡顶拍海，快拍 20 分钟往下走到沙滩踩会儿沙看浪（别站车道中间！）。",
-        tags: ["14:40 独享", "快拍快走", "别站马路中间"], addr: "火炬八街与环海路交叉口" },
-      { id: "w12_14", time: "10:00–10:55", dur: "55 分钟", kind: "spot", trains: ["1440"], title: "猫头山 2 号 & 3 号观景台（打车直达）",
+        desc: "金卡仅含 1 份早，另几人顺路冲古陌早市（烤海蛎子 ¥10/6 个、海菜大包）！先退房把 5 人大箱子塞进 7 座车后备箱，轻装出发北上环海路。",
+        tags: ["方案A·自驾推荐", "行李放车上"], addr: "山东省威海市环翠区古陌早市" },
+      { id: "a1_14", time: "08:50–09:30", dur: "40 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan"], title: "威海港公园/幸福门 → 东山宾馆路段 → 海源公园（彩色渔船）",
+        img: "assets/images/xhs/xhs_wh_snow_yuehai.jpg", cap: "威海海岸晨光 · @南屿学长",
+        desc: "对照你 Day 3 高德截图！从公园路开车仅约 10 min 到海源公园。安静港湾停满彩色渔船，冬季游客很少，拍出来极有北欧渔村感，0 门票、0 停航风险！",
+        tags: ["免费", "零停航风险", "顺路好开"], addr: "山东省威海市环翠区环海路海源公园" },
+      { id: "a2_14", time: "09:40–10:15", dur: "35 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan"], title: "半月湾海水浴场（冬日沙滩与海湾）",
+        img: "assets/images/wh_city.jpg", cap: "威海冬日海湾实景",
+        desc: "海源公园往北几分钟即达。半月形海湾视野极开阔，拍完照别吹太久，立刻上车继续北上猫头山！",
+        tags: ["免费", "注意海风"], addr: "威海半月湾海水浴场" },
+      { id: "a3_14", time: "10:25–11:30", dur: "65 分钟", kind: "spot", trains: ["1440"], d3: ["haiyuan"], title: "猫头山三连观景台（1/2/3 号 · 冬季解除限行可自驾！）",
         img: "assets/images/xhs/xhs_wh_8spots.jpg", cap: "环海路雪山大海 · @海边的王小可",
-        desc: "定位「猫头山二号观景台」（别搜山脚！），2–3 号之间悬崖栈道步行 15–20 分钟，威海自然海景天花板。风大别硬撑超过半小时。",
-        tags: ["14:40 独享", "环海路天花板", "防风防滑"], addr: "猫头山二号观景台" },
-      { id: "w13_14", time: "11:05–12:30", dur: "85 分钟", kind: "spot", trains: ["1440"], title: "海源公园渔船 → 威海公园大相框 → 悦海公园白灯塔",
-        img: "assets/images/xhs/xhs_wh_snow_yuehai.jpg", cap: "悦海公园雪景 · @南屿学长",
-        desc: "由北向南一路顺向不折返！海源公园拍彩色渔船 → 威海公园「画中画雕塑」大相框 → 步行连逛悦海公园白灯塔和海草房。",
-        tags: ["自北向南顺路", "全部免费"], addr: "悦海公园灯塔" },
-      { id: "w14_14", time: "12:40–13:45", dur: "65 分钟", kind: "food", trains: ["1440"], title: "回韩乐坊吃热乎午饭 + 取行李 + 正规商超买伴手礼",
-        img: "assets/images/wh_food_seafood.jpg", cap: "菜品示意参考图",
-        desc: "避开韩乐坊景区高价网红特产店，去正规超市（如家家悦/威玛特）买海鲜干货或韩国零食！13:45 拿箱出发去威海站。",
-        tags: ["正规商超买特产", "13:45 撤离"], addr: "山东省威海市经区青岛路韩乐坊" },
-      { id: "w15_14", time: "13:55–14:40", dur: "45 分钟", kind: "alert", trains: ["1440"], title: "威海站安检候车 → 14:40 发车回北京南",
+        desc: "重磅利好：旺季私家车限行冬季已解除，可直接开车进猫头山辅线！重点停 2 号（全景猫耳朵）和 3 号（经典悬崖栈道）。注意部分路段是单行道，严禁逆行和弯道乱停！",
+        tags: ["冬季不限行", "单行道勿逆行", "2/3号精华"], addr: "猫头山二号观景台" },
+      { id: "a4_14", time: "12:00–13:35", dur: "95 分钟", kind: "food", trains: ["1440"], d3: ["haiyuan"], title: "开车回威海站/韩乐坊午饭 + 买伴手礼 + 威海站还车",
+        img: "assets/images/wh_food_korean.jpg", cap: "菜品示意参考图",
+        desc: "如果昨晚没吃够韩餐或想喝热汤，正好来威海站旁吃久一美牛骨汤饭/贵宾庄炸酱面，去家家悦正规超市买伴手礼！在威海站网点还车（若非异地还车则在幸福门还完后 5 人拆 2 车/6 座提前 45 min 去威海站）。",
+        tags: ["同城威海站还车最爽", "正规超市买特产"], addr: "山东省威海市环翠区疏站路6号威海站" },
+      { id: "a5_14", time: "13:55–14:40", dur: "45 分钟", kind: "alert", trains: ["1440"], d3: ["haiyuan"], title: "威海站安检候车 → 14:40 发车回北京南",
         img: "assets/images/wh_station.jpg", cap: "威海站实景",
-        desc: "距韩乐坊仅 5 分钟车程！留足安检与找检票口时间，14:40 发车（参考 G1340），约 19:24 轻松抵达北京南！",
+        desc: "参考 G1340 次，14:35 停检，约 19:24 轻松抵达北京南（历时 4h44m，比 12:56 少坐 1h22m！）。",
         tags: ["14:35 停检", "参考 G1340"], addr: "山东省威海市环翠区疏站路6号威海站" },
 
-      { id: "w11_12", time: "09:00–10:15", dur: "75 分钟", kind: "spot", trains: ["1256"], title: "悦海公园白灯塔 → 步行 15 分 → 威海公园大相框",
-        img: "assets/images/xhs/xhs_wh_snow_yuehai.jpg", cap: "悦海公园 · @南屿学长",
-        desc: "12:56 紧凑版！放弃较远的猫头山，专攻离威海站最近的精华海岸线，白灯塔+海草房+画中画雕塑一次集齐，轻松不冻崩溃。",
-        tags: ["12:56 紧凑推荐", "距站近"], addr: "悦海公园灯塔" },
-      { id: "w12_12", time: "10:30–11:15", dur: "45 分钟", kind: "spot", trains: ["1256"], title: "幸福门打卡 / 威高广场室内吹暖气 & 买伴手礼",
-        img: "assets/images/wh_hero_wiki.jpg", cap: "幸福门实景",
-        desc: "或改为打车快闪火炬八街 25 分钟（会偏紧）。推荐逛幸福门后进威高广场或正规超市买海鲜干货、喝杯热饮。",
-        tags: ["暖和稳妥", "备选快闪火炬八街"], addr: "山东省威海市环翠区世昌大道东端幸福门" },
-      { id: "w13_12", time: "11:25–12:10", dur: "45 分钟", kind: "food", trains: ["1256"], title: "韩乐坊/威海站旁吃简餐 + 酒店取箱",
+      { id: "a0_12", time: "07:50–08:20", dur: "30 分钟", kind: "food", trains: ["1256"], d3: ["haiyuan"], title: "快手退房 + 行李放车上出发",
+        img: "assets/images/wh_food_breakfast.jpg", cap: "菜品示意参考图",
+        desc: "12:56 紧凑版！早起退房（金卡仅 1 早，其余人车上备好面包/热豆浆），轻装早出发。",
+        tags: ["12:56 紧凑版", "行李装车"], addr: "山东省威海市环翠区环翠楼街道公园路8号凯里亚德酒店" },
+      { id: "a1_12", time: "08:30–10:30", dur: "120 分钟", kind: "spot", trains: ["1256"], d3: ["haiyuan"], title: "海源公园 → 略过长停半月湾 → 直达猫头山 2 号观景台",
+        img: "assets/images/xhs/xhs_wh_8spots.jpg", cap: "环海路雪山大海 · @海边的王小可",
+        desc: "冬季辅线不限行可直接开进！控制每站 20–30 min，拍完海源渔船与猫头山 2 号全景 10:30 准时掉头回城（单行道勿逆行）。",
+        tags: ["冬季不限行", "快拍控时"], addr: "猫头山二号观景台" },
+      { id: "a2_12", time: "11:00–12:00", dur: "60 分钟", kind: "food", trains: ["1256"], d3: ["haiyuan"], title: "威海站/韩乐坊简餐 + 还车",
         img: "assets/images/wh_food_korean.jpg", cap: "菜品示意参考图",
-        desc: "快速吃碗热乎炸酱面/牛肉汤饭或锅贴（如明凤锅贴/久一美牛骨汤饭），取完行李 5 分钟车程直奔威海站。",
-        tags: ["快手热乎", "12:10 撤离"], addr: "山东省威海市经区青岛路韩乐坊" },
-      { id: "w14_12", time: "12:15–12:56", dur: "41 分钟", kind: "alert", trains: ["1256"], title: "威海站安检候车 → 12:56 发车回北京南",
+        desc: "直奔威海站附近吃快手热饭并办理还车（若需回幸福门还车请再提前 30 min 撤离猫头山！）。",
+        tags: ["12:00 前还完车"], addr: "山东省威海市环翠区疏站路6号威海站" },
+      { id: "a3_12", time: "12:15–12:56", dur: "41 分钟", kind: "alert", trains: ["1256"], d3: ["haiyuan"], title: "威海站安检候车 → 12:56 发车回北京南",
         img: "assets/images/wh_station.jpg", cap: "威海站实景",
-        desc: "参考 G1336 次，12:56 发车，约 19:02 抵北京南（历时约 6h06m，比 14:40 多坐 1h22m）。",
-        tags: ["12:51 停检", "参考 G1336"], addr: "山东省威海市环翠区疏站路6号威海站" }
+        desc: "参考 G1336 次，12:51 停检，约 19:02 抵北京南（历时约 6h06m）。",
+        tags: ["12:51 停检", "参考 G1336"], addr: "山东省威海市环翠区疏站路6号威海站" },
+
+      { id: "b0_14", time: "07:35–08:15", dur: "40 分钟", kind: "alert", trains: ["1440"], d3: ["liugong"], title: "先打 0631-5287807 查开航！退房存箱 → 去刘公岛旅游码头",
+        img: "assets/images/wh_hero_wiki.jpg", cap: "幸福门/码头片区",
+        desc: "距凯里亚德公园路 8 号车程仅约 10 min（步行约 25 min）。大风/降雪会停航，务必前一天和当天早确认！若停航，直接切回「方案 A：海源公园沿线自驾」，毫不耽误。",
+        tags: ["方案B·必查停航", "停航秒切A"], addr: "刘公岛客运中心" },
+      { id: "b1_14", time: "08:20–11:45", dur: "205 分钟", kind: "spot", trains: ["1440"], d3: ["liugong"], title: "坐船进岛（15–20 min）→ 甲午战争博物馆陈列馆 + 海军公所 + 东泓炮台",
+        img: "assets/images/wh_liugong.jpg", cap: "刘公岛甲午战争博物馆实景（Wikimedia）",
+        desc: "冬季常规套票约 ¥122/人（含往返船票+门票+核心馆，带学生/老人证件享优惠！）。甲板可喂海鸥但风极猛；岛上历史底蕴深、冬天人少清净，留足 3 小时慢慢看。切记最晚 11:30–11:45 去码头排返程船！",
+        tags: ["5A景区 ¥122/人", "带身份证/学生证", "甲板喂海鸥风大"], addr: "刘公岛客运中心" },
+      { id: "b2_14", time: "12:00–13:35", dur: "95 分钟", kind: "food", trains: ["1440"], d3: ["liugong"], title: "下船取行李 → 直奔韩乐坊/威海站午饭（+ 还车）",
+        img: "assets/images/wh_food_seafood.jpg", cap: "菜品示意参考图",
+        desc: "返抵码头后取回酒店寄存行李/开车（或 5 人拆 2 车/6 座，约 20–30 min 到威海站）。在站旁吃顿热汤饭/炸酱面暖身，时间刚好。",
+        tags: ["12:00前下岛", "预留25min到站"], addr: "山东省威海市环翠区疏站路6号威海站" },
+      { id: "b3_14", time: "13:55–14:40", dur: "45 分钟", kind: "alert", trains: ["1440"], d3: ["liugong"], title: "威海站安检候车 → 14:40 发车回北京南",
+        img: "assets/images/wh_station.jpg", cap: "威海站实景",
+        desc: "参考 G1340 次，14:35 停检，约 19:24 轻松抵达北京南！",
+        tags: ["14:35 停检", "参考 G1340"], addr: "山东省威海市环翠区疏站路6号威海站" },
+
+      { id: "b0_12", time: "08:00–11:00", dur: "极紧不推荐", kind: "alert", trains: ["1256"], d3: ["liugong"], title: "⚠ 12:56 返京不建议去刘公岛（有效游览不到 2 小时）",
+        img: "assets/images/wh_liugong.jpg", cap: "刘公岛甲午战争博物馆实景",
+        desc: "12:56 发车需 12:15 前进威海站，从码头取行李到威海站要 25–30 min，加上排队下船必须 11:00 前就离岛！一旦遇到风浪延误或排队极易误车。强烈建议切回「海源公园沿线」或改买 14:40 车次！",
+        tags: ["误车风险高", "强烈建议改14:40或选A"], addr: "刘公岛客运中心" }
     ]
   }
 ];
@@ -1294,12 +1552,12 @@ const GALLERY = [
 ];
 
 const CHECKLIST = [
-  { group: "住宿与交通（出发前必锁）", items: [
-    ["wh1", "提前订威海站 / 韩乐坊正规连锁酒店（两晚），备注 1/1 晚 22:00 到店"],
-    ["wh2", "核对酒店有集中供暖/地暖、有电梯、1/3 退房可免费存箱"],
-    ["wh3", "确认 12306 返程车次（优先推荐 14:40 发车，少坐 1h22m）"],
-    ["wh4", "提前约好 1/2 荣成东线包车或拼车小团（别指望冬季公交）"],
-    ["wh5", "12/30–31 查中国天气网：冷流雪 / 大风 / 道路结冰预警"]
+  { group: "住宿、租车与开航（出发前必锁）", items: [
+    ["wh1", "致电公园路凯里亚德确认：1/1 晚 22:00 保留房 + 7 座车停车位 + 金卡仅含 1 份早"],
+    ["wh2", "幸福门银座家居锁 7 座商务车（查冬季胎/-20℃玻璃水/全险），问能否威海站还车"],
+    ["wh3", "确认 12306 返程车次（若选刘公岛必选 14:40 发车，12:56 极易误车！）"],
+    ["wh4", "若 Day 3 去刘公岛：1/2 晚及 1/3 早打 0631-5287807 查是否停航，备好海源沿线 B 计划"],
+    ["wh5", "12/30–31 查中国天气网：冷流雪 / 大风 / 荣成环海路暗冰预警"]
   ]},
   { group: "“雪窝子”硬核保暖", items: [
     ["wh6", "防风长羽绒服 / 冲锋衣加绒内胆（荣成体感比市区更冷）"],
@@ -1316,11 +1574,12 @@ const CHECKLIST = [
 
 let state = {
   train: localStorage.getItem("wh_train") || "1440",
+  day3: localStorage.getItem("wh_day3") || "haiyuan",
   mapView: "city",
   stop: "hanlefang",
   doneSteps: JSON.parse(localStorage.getItem("wh_done_steps") || "{}"),
   doneChecks: JSON.parse(localStorage.getItem("wh_done_checks") || "{}"),
-  budget: { people: 2, car: "group", hotel: 340 }
+  budget: { people: 5, car: "mpv7", hotel: 340 }
 };
 let lbList = [], lbIdx = 0;
 
@@ -1339,6 +1598,22 @@ function fallbackCopy(txt) {
   t.remove();
 }
 
+function setDay3(d) {
+  state.day3 = d;
+  localStorage.setItem("wh_day3", d);
+  document.querySelectorAll("[data-day3]").forEach(b => {
+    const a = b.getAttribute("data-day3") === d;
+    b.classList.toggle("active", a);
+    if (b.closest("#timeline")) { b.style.background = a ? "var(--sea)" : "transparent"; b.style.color = a ? "#fff" : "var(--ink-2)"; }
+  });
+  updateTlHeading();
+  renderTimeline();
+}
+function updateTlHeading() {
+  const tr = state.train === "1440" ? "14:40 返京（推荐 G1340）" : "12:56 返京（紧凑 G1336）";
+  const d3 = state.day3 === "haiyuan" ? "海源沿线自驾" : "刘公岛 5A 坐船";
+  document.getElementById("tl-heading").textContent = `三日逐分钟时间表｜${tr} · ${d3}`;
+}
 function setTrain(t) {
   state.train = t;
   localStorage.setItem("wh_train", t);
@@ -1347,12 +1622,10 @@ function setTrain(t) {
     b.classList.toggle("active", a);
     if (b.closest("#timeline")) { b.style.background = a ? "var(--sea)" : "transparent"; b.style.color = a ? "#fff" : "var(--ink-2)"; }
   });
-  document.getElementById("tl-heading").textContent = t === "1440"
-    ? "三日逐分钟时间表｜14:40 返京推荐版（参考 G1340 · 4h44m）"
-    : "三日逐分钟时间表｜12:56 返京紧凑版（参考 G1336 · 6h06m）";
+  updateTlHeading();
   document.getElementById("map-route-badge").textContent = state.mapView === "city"
     ? (t === "1440" ? "1/3 返程高亮：14:40 推荐版（火炬八街 + 猫头山 + 海源 + 大相框 + 悦海）" : "1/3 返程高亮：12:56 紧凑版（威海站 + 悦海 + 大相框 + 幸福门）")
-    : "1/2 荣成东线：08:30 烟墩角（免费大天鹅）→ 布鲁威斯号 → 那香海";
+    : "1/2 荣成东线自驾：07:45 烟墩角 → 成山头(选) → 布鲁威斯 → 那香海日落 → 韩乐坊晚餐";
   const ext = document.getElementById("city-ext");
   if (ext) ext.classList.toggle("dimmed", t !== "1440");
   document.querySelectorAll(".ext-pin").forEach(p => { p.style.opacity = t === "1440" ? "1" : "0.28"; });
@@ -1409,8 +1682,11 @@ function filterXhs(cat) {
 
 function renderTimeline() {
   document.getElementById("timeline-container").innerHTML = TIMELINE_DAYS.map(g => {
-    const items = g.items.filter(i => i.trains.includes(state.train));
-    return `<div class="day-banner"><h3>${g.day}</h3><span>${g.sub}</span></div><div class="timeline">` +
+    const items = g.items.filter(i => i.trains.includes(state.train) && (!i.d3 || i.d3.includes(state.day3)));
+    const warn = (g.day.startsWith("Day 3") && state.day3 === "liugong" && state.train === "1256")
+      ? `<div class="d3-warn-box"><strong>⚠ 时间预警：</strong>你当前选了 <strong>12:56 返京 + 刘公岛坐船</strong>，实际有效游览不到 2 小时且误车风险极高！建议立刻切换上方按钮至 <strong>「14:40 返京」</strong> 或 <strong>「海源公园沿线（自驾）」</strong>。</div>`
+      : "";
+    return `<div class="day-banner"><h3>${g.day}</h3><span>${g.sub}</span></div>${warn}<div class="timeline">` +
       items.map(it => {
         const ck = !!state.doneSteps[it.id];
         return `<div class="tl-item">
@@ -1459,21 +1735,24 @@ function renderBudget() {
   for (const [k, v] of Object.entries(state.budget)) {
     document.querySelectorAll(`[data-b-${k}]`).forEach(b => b.classList.toggle("active", String(b.getAttribute(`data-b-${k}`)) === String(v)));
   }
-  const rooms = Math.ceil(people / 2);
-  const hotelTotal = rooms * hotel * 2;
-  const carTotal = car === "group" ? people * 160 : car === "car5" ? Math.ceil(people / 4) * 500 : 0;
-  const taxiCity = people * 45 + (car === "city" ? 60 : 0);
+  const rooms = people === 5 ? 2 : Math.ceil(people / 2);
+  const famAddon = people === 5 ? 200 : 0; // 1间家庭房 2晚约较标间溢价 +¥100/晚
+  const hotelTotal = rooms * hotel * 2 + famAddon;
+  const carTotal = car === "group" ? people * 160 : car === "car5" ? Math.ceil(people / 4) * 500 : car === "mpv7" ? Math.ceil(people / 6) * 650 : 0;
+  const taxiCity = (people > 4 ? 2 : 1) * 90 + (car === "city" ? (people > 4 ? 120 : 60) : 0);
   const foodTotal = people * 280; // 1/1 snack + 1/2 lunch+dinner + 1/3 breakfast+lunch
   const total = hotelTotal + carTotal + taxiCity + foodTotal;
   const per = Math.round(total / people);
   document.getElementById("b-per").textContent = `¥${per}`;
   document.getElementById("b-total").textContent = `¥${total}`;
-  document.getElementById("b-total-label").textContent = `${people} 人总计（${rooms} 间房 × 2 晚）`;
+  document.getElementById("b-total-label").textContent = people === 5
+    ? "5 人总计（2 间房含家庭房 × 2 晚）"
+    : `${people} 人总计（${rooms} 间房 × 2 晚）`;
   const segs = [
-    [`酒店住宿（${rooms}间×2晚）`, hotelTotal, "#1f7a52"],
+    [people === 5 ? "酒店住宿（1标间+1家庭房×2晚）" : `酒店住宿（${rooms}间×2晚）`, hotelTotal, "#1f7a52"],
     ["2 天餐饮/咖啡/小吃", foodTotal, "#c84b31"],
-    [car === "city" ? "市区打车" : "荣成东线交通", carTotal, "#0f4c6e"],
-    ["威海站及市区短途打车", taxiCity, "#64748b"]
+    [car === "city" ? "市区打车" : car === "mpv7" ? "荣成 7 座商务车（推荐）" : "荣成东线交通", carTotal, "#0f4c6e"],
+    [people > 4 ? "威海站及市区打车（5人拆2车）" : "威海站及市区短途打车", taxiCity, "#64748b"]
   ];
   document.getElementById("budget-bar").innerHTML = segs.map(([,v,c]) => v > 0 ? `<div class="b-seg" style="width:${(v/total*100).toFixed(1)}%;background:${c};"></div>` : "").join("");
   document.getElementById("budget-items").innerHTML = segs.map(([k,v,c]) => `<tr><td><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:${c};margin-right:7px;"></span>${k}</td><td class="num">¥${v}</td></tr>`).join("");
@@ -1531,6 +1810,7 @@ const cRows = GALLERY.map(g => `<tr><td><code>${g.src.split("/").pop()}</code></
   ].map(([f,d,u,l])=>`<tr><td><code>${f}</code></td><td>${d}</td><td>${u?`<a href="${u}" target="_blank" rel="noopener">小红书原帖 ↗</a>`:"本地生成参考图"}</td><td>${l}</td></tr>`).join("");
 document.getElementById("credits-table").innerHTML = `<thead><tr><th>文件</th><th>画面说明</th><th>来源</th><th>许可/说明</th></tr></thead><tbody>${cRows}</tbody>`;
 renderChecklist();
+setDay3(state.day3);
 setTrain(state.train);
 selectStop("hanlefang");
 renderBudget();
