@@ -430,7 +430,7 @@
       <a href="#overview">已定方案与天气</a>
       <a href="#map-section" style="color:#0f4c6e;font-weight:800;">4张真实地图</a>
       <a href="#timeline">三日时间表</a>
-      <a href="#hotels" style="color:#1f7a52;">酒店与停车提示</a>
+      <a href="#hotels" style="color:#1f7a52;">已订酒店</a>
       <a href="#xhs-live" style="color:#d61f3a;">小红书原帖</a>
       <a href="#food">韩乐坊与美食</a>
       <a href="#spots">景点评价与图集</a>
@@ -549,282 +549,75 @@
     </div>
   </section>
 
-  <!-- SECTION 2: HOTEL GUIDE -->
+  <!-- SECTION 2: CONFIRMED HOTEL -->
   <section id="hotels">
     <div class="sec-head">
       <div>
-        <div class="sec-kicker">WHERE TO STAY · 威海站进出 + 冬季实测</div>
-        <h2>威海住哪儿？4 大住宿片区优缺点与冬日选房避坑</h2>
-        <p class="sec-desc">结合你<strong>「1/1 晚 21:30 威海站到 + 1/3 威海站回京 + 元旦隆冬」</strong>这三个条件，答案非常明确：<strong>两晚连住【威海站 / 韩乐坊商圈】最省心、最暖和、返程拿箱零折腾！</strong></p>
+        <div class="sec-kicker">CONFIRMED STAY · 已定住宿（2 晚）</div>
+        <h2>凯里亚德酒店（威海市中心威高广场店）</h2>
+        <p class="sec-desc">山东省威海市环翠区 <strong>环翠楼街道公园路 8 号</strong> · 已确定连住两晚：<strong>1 月 1 日 14:00 后入住 → 1 月 3 日 12:00 前退房</strong>（下楼即威高广场，距幸福门取还车点与刘公岛码头都很近）。</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn primary" onclick="copyText('山东省威海市环翠区环翠楼街道公园路8号凯里亚德酒店','酒店地址')">📋 复制酒店地址</button>
+        <button class="btn" onclick="setMapView('hubs'); selectStop('kaiyad'); location.hash='#map-section';">📍 在地图上看位置</button>
       </div>
     </div>
 
-    <div class="hotel-grid">
-      <div class="card hotel-card best">
-        <div class="hotel-head">
-          <div>
-            <h3>🏆 威海站 / 韩乐坊商圈（强烈首选）</h3>
-            <div style="font-size:12.5px;color:var(--good);font-weight:700;">多篇 2026 年 12 月小红书真实贴一致首推</div>
-          </div>
-          <span class="hotel-price num">淡季约 ¥180–420/晚</span>
-        </div>
-        <div class="hotel-meta">
-          <span class="tag good">距威海站 5 分钟车程</span>
-          <span class="tag sea">韩乐坊美食聚集</span>
-          <span class="tag">无海边呼呼风噪</span>
-          <span class="tag">外卖极全</span>
-        </div>
-        <div class="pc-block pro">
-          <strong>👍 好评亮点：</strong>
-          <ul>
-            <li>1/1 晚 21:30 下高铁起步价直达入住；1/3 返程<strong>退房寄存行李 → 吃完午饭 5 分钟进威海站</strong>，丝滑到极点。</li>
-            <li>韩乐坊晚上才有烟火气，烤肉、脊骨汤、辣鸡爪、巧克力渔家都在步行圈，冬天少吹冷风多吃热饭！</li>
-            <li>正规连锁密集（全季 / 亚朵 / 桔子 / 汉庭等），供暖稳定、价格性价比高，步行或打车去威海公园仅 10–15 分钟。</li>
-          </ul>
-        </div>
-        <div class="pc-block con">
-          <strong>⚠ 真实缺点：</strong>无一线海景；去火炬八街/猫头山需打车约 25–30 分钟（冬季打车便宜且暖和，完全划算）。
-        </div>
-      </div>
-
-      <div class="card hotel-card">
-        <div class="hotel-head">
-          <div>
-            <h3>🥈 威高广场 / 幸福门片区（次选）</h3>
-            <div style="font-size:12.5px;color:var(--ink-3);">市中心成熟商圈 · 适合想要品质商业酒店</div>
-          </div>
-          <span class="hotel-price num">淡季约 ¥260–550/晚</span>
-        </div>
-        <div class="hotel-meta">
-          <span class="tag sea">近幸福门 / 海源 / 威海公园</span>
-          <span class="tag">商场吹暖气方便</span>
-          <span class="tag">距威海站 15–20 分钟打车</span>
-        </div>
-        <div class="pc-block pro">
-          <strong>👍 好评亮点：</strong>
-          <ul>
-            <li>老城商业中心，威高广场吃喝购物齐全，室内暖气足、抗风保暖远好于海边民宿。</li>
-            <li>星级/品质酒店选择多（如威海卫大厦等），距幸福门、威海公园大相框和刘公岛客运中心都很近。</li>
-          </ul>
-        </div>
-        <div class="pc-block con">
-          <strong>⚠ 真实缺点：</strong>纯一线海景多被楼体遮挡；1/1 晚 21:30 拖箱子和 1/3 返程都需要多坐 15 分钟车。
-        </div>
-      </div>
-
-      <div class="card hotel-card warn">
-        <div class="hotel-head">
-          <div>
-            <h3>⚠ 火炬八街 / 国际海水浴场（冬季慎选）</h3>
-            <div style="font-size:12.5px;color:var(--warn);font-weight:700;">仅适合“执意推窗看海雪”且只住大品牌连锁</div>
-          </div>
-          <span class="hotel-price num">淡季约 ¥220–600/晚</span>
-        </div>
-        <div class="hotel-meta">
-          <span class="tag warn">距威海站 30–35 分钟</span>
-          <span class="tag bad">海风噪音大</span>
-          <span class="tag bad">冬季部分歇业</span>
-        </div>
-        <div class="pc-block pro">
-          <strong>👍 优点：</strong>下楼即沙滩和网红坡道；如遇下雪早起 6:30 可独享无人雪景火炬八街。
-        </div>
-        <div class="pc-block con">
-          <strong>⚠ 小红书 12/10 & 12/20 真实吐槽：</strong>
-          <ul>
-            <li><strong>关着窗都能听见呜呜风声</strong>，睡眠浅慎选；部分私人民宿冬季停业或供暖不如连锁稳。</li>
-            <li><strong>很多“海景房”隔着一条马路全是车流</strong>，订房前务必翻近 1 个月带实拍图的评论确认楼层朝向！</li>
-            <li>周边冬季餐厅和便利店选择少，晚上吃饭冷清；往返威海站车程长。如执意住海边，<strong>只选希尔顿欢朋、城际等大品牌酒店。</strong></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="card hotel-card">
-        <div class="hotel-head">
-          <div>
-            <h3>❌ 那香海 / 荣成片区（不建议连住）</h3>
-            <div style="font-size:12.5px;color:var(--ink-3);">只适合荣成当天路过游玩</div>
-          </div>
-          <span class="hotel-price num">离威海站 45–50 分钟</span>
-        </div>
-        <div class="hotel-meta">
-          <span class="tag bad">距威海站远</span>
-          <span class="tag">冬季极空旷冷清</span>
-          <span class="tag">适合泡温泉度假</span>
-        </div>
-        <div class="pc-block pro">
-          <strong>👍 适合人群：</strong>只停留 1 晚、专程为了泡那香海温泉看海雪、且自驾/包车的深度度假客。
-        </div>
-        <div class="pc-block con">
-          <strong>⚠ 不适合你本次行程的原因：</strong>1/1 晚 21:30 才到威海站、1/3 还要回威海站坐车——拉着箱子跑 50 分钟去再跑回来极不划算，且周边打车难叫。
-        </div>
-      </div>
-    </div>
-
-    <div class="hotel-pk-box" id="hotel-pk-5p">
-      <div class="pk-head">
+    <div class="card pad" style="border:1.5px solid #9fd0b6;background:linear-gradient(135deg,#f6fcf8 0%,#ffffff 100%);">
+      <div class="two-col" style="gap:18px;">
         <div>
-          <h3>🎯 5 人（2 女 + 3 男）指定 4 家华住系酒店横评 &amp; 分房方案</h3>
-          <div style="font-size:12.6px;color:var(--ink-3);">针对「1/1 晚 21:30 威海站到 + 1/3 威海站返京 + 3 男需住 1 间家庭房」硬指标实测对比（综合华住官网 / 携程 / Trip.com / 美团公开口碑）</div>
-        </div>
-        <span class="tag good">4 家同属华住会 · 可叠权益比价</span>
-      </div>
-
-      <div class="pk-verdict">
-        <strong>一句话结论：直接选 ① 全季酒店（威海火车站韩乐坊店）！</strong><br/>
-        一是<strong>家庭房面积最大（约 39–48㎡）</strong>，3 个成年男生放冬装+行李箱明显比其他三家（27–33㎡）宽松；二是<strong>距威海站步行约 5 分钟</strong>，1/1 晚 21:30 下车立刻进屋暖和，省掉 5 人往返威高广场 2 趟“拆双车”的折腾和车费。<br/>
-        如果你们更看重下楼逛威高广场/幸福门、且 3 个男生不怕略挤，选 <strong>② 桔子酒店（威海威高广场幸福门店，4.9 分口碑最高）</strong>；<strong>④ 全季市政府威高广场店（27㎡ 最小）相对最不推荐。</strong>
-      </div>
-
-      <div class="pk-table-wrap">
-        <table class="pk-table">
-          <thead>
-            <tr>
-              <th style="width:20%;">候选酒店 / 地址</th>
-              <th style="width:10%;">开业 / 评分</th>
-              <th style="width:16%;">家庭房（3 男住）</th>
-              <th style="width:13%;">距威海站 &amp; 5人交通</th>
-              <th style="width:29%;">真实好评亮点 &amp; 避坑槽点</th>
-              <th style="width:12%;">冬季参考 / 查价</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="pk-row-best">
-              <td>
-                <div class="pk-hotel-name">① 全季酒店<br/>（威海火车站韩乐坊店）</div>
-                <div class="pk-addr">环翠区青岛中路 128 号 A-1-2 层</div>
-                <span class="pk-badge best">🏆 综合首选</span>
-                <div class="pk-actions">
-                  <button class="btn" onclick="copyText('全季酒店(威海火车站韩乐坊店) 青岛中路128号','酒店地址')">复制地址</button>
-                </div>
-              </td>
-              <td><strong>2026 新开</strong><br/>全季 5.0<br/><span class="num">约 4.7/5</span></td>
-              <td><strong>约 39–48㎡</strong><br/>4 家中最宽敞！<br/><span style="font-size:11.4px;color:var(--ink-3);">典型 1.8m 大+1.2m 单（部分渠道标随机安排，<strong>不可加床</strong>，务必提前致电锁定）</span></td>
-              <td><strong>步行约 5 min</strong><br/>极近！<br/><span style="font-size:11.4px;color:var(--good);">21:30 晚到 &amp; 1/3 赶车最省心，免拆 2 辆车</span></td>
-              <td>
-                <div class="pk-pro">✓ <strong>优</strong>：5.0 全屋智能+金可儿床垫+65寸投屏+地暖；过马路即韩乐坊夜市，晚上吃烤肉/海鲜超近。</div>
-                <div class="pk-con">✗ <strong>坑</strong>：新店高峰期偶有装修余味/保洁细节及洗烘非一体吐槽；临青岛中路低层有车流声（<strong>备注高楼层背街</strong>）。</div>
-              </td>
-              <td>
-                <div class="num" style="font-weight:800;color:var(--tile);">淡季约 ¥300–550/晚</div>
-                <div style="font-size:11px;color:var(--ink-3);">基础房 ¥250–450</div>
-                <div class="pk-actions">
-                  <a class="btn xhs" href="https://www.xiaohongshu.com/search_result?keyword=%E5%85%A8%E5%AD%A3%E5%A8%81%E6%B5%B7%E7%81%AB%E8%BD%A6%E7%AB%99%E9%9F%A9%E4%B9%90%E5%9D%8A%E5%BA%97" target="_blank" rel="noopener">小红书查实拍 ↗</a>
-                </div>
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <div class="pk-hotel-name">② 桔子酒店<br/>（威海威高广场幸福门店）</div>
-                <div class="pk-addr">环翠区宝泉路 3 号（近威高/幸福门）</div>
-                <span class="pk-badge second">🥈 市中心黑马</span>
-                <div class="pk-actions">
-                  <button class="btn" onclick="copyText('桔子酒店(威海威高广场幸福门店) 宝泉路3号','酒店地址')">复制地址</button>
-                </div>
-              </td>
-              <td><strong>2025 新开</strong><br/>阳光智能<br/><span class="num" style="color:var(--good);font-weight:800;">约 4.9/5</span></td>
-              <td><strong>约 30㎡</strong><br/>豪华家庭房<br/><span style="font-size:11.4px;color:var(--ink-3);">1.8m 大+1.2m 单（平层非 loft；3 位大男生+箱子略紧凑，另可询套房）</span></td>
-              <td>约 8–10 km<br/>打车 <strong>15–25 min</strong><br/><span style="font-size:11.4px;color:var(--warn);">5 人需叫 2 辆车或 6 座（¥40–60/趟）</span></td>
-              <td>
-                <div class="pk-pro">✓ <strong>优</strong>：4 家中评分最高！2025 设施极新、全屋地暖、桔子香氛、服务热情，步行即威高广场/幸福门。</div>
-                <div class="pk-con">✗ <strong>坑</strong>：30㎡ 住 3 男偏挤；个别反馈花洒水流或临街轻噪；晚到及返程需多花 20–25 分钟打双车。</div>
-              </td>
-              <td>
-                <div class="num" style="font-weight:800;color:var(--tile);">淡季约 ¥260–460/晚</div>
-                <div style="font-size:11px;color:var(--ink-3);">性价比高</div>
-                <div class="pk-actions">
-                  <a class="btn xhs" href="https://www.xiaohongshu.com/search_result?keyword=%E6%A1%94%E5%AD%90%E9%85%92%E5%BA%97%E5%A8%81%E6%B5%B7%E5%A8%81%E9%AB%98%E5%B9%BF%E5%9C%BA%E5%B9%B8%E7%A6%8F%E9%97%A8%E5%BA%97" target="_blank" rel="noopener">小红书查实拍 ↗</a>
-                </div>
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <div class="pk-hotel-name">③ 桔子水晶酒店<br/>（威海幸福门威高广场店）</div>
-                <div class="pk-addr">环翠区人防路 4 号（近威高/幸福门）</div>
-                <span class="pk-badge lux">🥉 品质轻奢</span>
-                <div class="pk-actions">
-                  <button class="btn" onclick="copyText('威海幸福门威高广场桔子水晶酒店 人防路4号','酒店地址')">复制地址</button>
-                </div>
-              </td>
-              <td><strong>2025 新开</strong><br/>中高端线<br/><span class="num">约 4.8/5</span></td>
-              <td><strong>约 32–33㎡</strong><br/>家庭房/亲子房<br/><span style="font-size:11.4px;color:var(--ink-3);">1 大+1 单/双床组合，<strong>不可加床</strong>，空间略优于②但仍一般</span></td>
-              <td>约 10 km<br/>打车 <strong>20–30 min</strong><br/><span style="font-size:11.4px;color:var(--warn);">5 人需叫 2 辆车</span></td>
-              <td>
-                <div class="pk-pro">✓ <strong>优</strong>：档次最高！丝涟床垫、罗勒香薰、手冲咖啡、全屋地暖、高层早餐视野好。</div>
-                <div class="pk-con">✗ <strong>坑</strong>：<strong>门前有斜坡拖行李不便</strong>；地暖偏干闷热且开窗受限；价格 4 家最贵，性价比一般。</div>
-              </td>
-              <td>
-                <div class="num" style="font-weight:800;color:var(--tile);">淡季约 ¥380–650/晚</div>
-                <div style="font-size:11px;color:var(--ink-3);">元旦易上浮</div>
-                <div class="pk-actions">
-                  <a class="btn xhs" href="https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%B5%B7%E5%B9%B8%E7%A6%8F%E9%97%A8%E5%A8%81%E9%AB%98%E5%B9%BF%E5%9C%BA%E6%A1%94%E5%AD%90%E6%B0%B4%E6%99%B6" target="_blank" rel="noopener">小红书查实拍 ↗</a>
-                </div>
-              </td>
-            </tr>
-            <tr class="pk-row-warn">
-              <td>
-                <div class="pk-hotel-name">④ 全季酒店<br/>（威海市政府威高广场店）</div>
-                <div class="pk-addr">环翠区统一路 26 号<br/><span style="color:var(--bad);">*勿混和平路113-1号老店</span></div>
-                <span class="pk-badge avoid">⚠ 相对不推荐</span>
-                <div class="pk-actions">
-                  <button class="btn" onclick="copyText('全季酒店(威海市政府威高广场店) 统一路26号','酒店地址')">复制地址</button>
-                </div>
-              </td>
-              <td><strong>2020 开业</strong><br/>4 家中最老<br/><span class="num">约 4.6–4.8/5</span></td>
-              <td><strong style="color:var(--bad);">仅约 27㎡！</strong><br/>2–5 层带窗<br/><span style="font-size:11.4px;color:var(--bad);">3 个成年男生住明显拥挤，放行李箱转身难</span></td>
-              <td>约 10 km<br/>打车 <strong>20–25 min</strong><br/><span style="font-size:11.4px;color:var(--warn);">5 人需叫 2 辆车</span></td>
-              <td>
-                <div class="pk-pro">✓ <strong>优</strong>：市政府/威高商圈位置熟，配免费停车场、智能马桶、洗衣房。</div>
-                <div class="pk-con">✗ <strong>坑</strong>：<strong>面积最小且开业最久</strong>；多条差评吐槽“假窗房”正对空调外机/采光被挡、个别前台沟通与吹风机老化。</div>
-              </td>
-              <td>
-                <div class="num" style="font-weight:800;color:var(--tile);">淡季约 ¥260–460/晚</div>
-                <div style="font-size:11px;color:var(--ink-3);">同价不如①②</div>
-                <div class="pk-actions">
-                  <a class="btn xhs" href="https://www.xiaohongshu.com/search_result?keyword=%E5%85%A8%E5%AD%A3%E5%A8%81%E6%B5%B7%E5%B8%82%E6%94%BF%E5%BA%9C%E5%A8%81%E9%AB%98%E5%B9%BF%E5%9C%BA%E5%BA%97" target="_blank" rel="noopener">小红书查实拍 ↗</a>
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="room-plan-grid">
-        <div class="rp-card">
-          <h4>🛏️ 2 女 + 3 男分房实操建议</h4>
-          <ul>
-            <li><strong>省钱主流（2 间房）</strong>：2 女住 1 间双床/大床 + 3 男住 <strong>1 间家庭房（1.8m+1.2m）</strong>。下单前<strong>必打电话确认 3 件事</strong>：① 是否确保两张独立床；② 允许 <strong>3 位成人登记</strong>；③ 早餐含 2 份还是 3 份。</li>
-            <li><strong>舒适升级（3 间房）</strong>：如家庭房溢价高或男生嫌挤，直接查同店「1 间双床/大床 + 2 间标准房」——冬季淡季两晚总价常只多 ¥300–500（<strong>人均仅多 ¥60–100</strong>），3 个男生睡得更爽。</li>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <span class="tag good" style="font-size:12px;">✓ 已预订确认</span>
+            <span class="tag sea">锦江酒店系</span>
+            <span class="tag">地暖开放 · 投屏 · 零压床垫</span>
+          </div>
+          <h3 style="margin:0 0 8px;font-size:19px;color:var(--sea-deep);">入住与房型核心信息</h3>
+          <ul style="margin:0;padding-left:18px;font-size:13.4px;line-height:1.75;color:var(--ink-2);">
+            <li><strong>入住 / 退房</strong>：2027-01-01（周五）约 <strong>22:00 到店</strong> → 2027-01-03（周日）<strong>12:00 前退房</strong></li>
+            <li><strong>取消政策</strong>：2026-12-31 18:00 前可免费取消</li>
+            <li><strong>已订家庭房</strong>：豪华家庭房（1 张大床 + 1 张单人床 · 27–29㎡ · 有窗 · 地暖开放 · 零压床垫 · 投屏）</li>
+            <li><strong>早餐提醒</strong>：1/1 无早；<strong>1/2、1/3 金卡家庭房各仅含 1 份早</strong>，其余成员去古陌早市或提前备干粮</li>
+            <li><strong>行李寄存</strong>：<strong>支持退房后免费寄存</strong>！1/3 周日不租车，早上退房直接把 5 人大箱存前台</li>
+            <li><strong>停车说明</strong>：仅周六（1/2）租领克 01 且当晚还回幸福门，<strong>无需过夜抢酒店车位！</strong></li>
           </ul>
         </div>
-        <div class="rp-card alert">
-          <h4>🚐 5 人用车关键避坑（务必看！）</h4>
-          <ul>
-            <li><strong>市区打车</strong>：普通出租/网约车最多坐 <strong>4 名乘客</strong>，5 人出行每次需<strong>叫 2 辆车</strong>或预约 <strong>6 座车</strong>（选住威海站①可直接省掉进出站双车费）。</li>
-            <li><strong>1/2 荣成东线用车</strong>：若请司机<strong>包车</strong>（5 乘客+1 司机=6 座），才需 7 座商务车（参考 ¥550–750/天）；你们改为<strong>自驾</strong>（5 人里含 1 司机=刚好 5 座），开已租的 <strong>领克 01（5 座 SUV）</strong>完全合法且更省钱好停！</li>
-          </ul>
-        </div>
-        <div class="rp-card">
-          <h4>💰 比价 &amp; 延迟退房神技</h4>
-          <ul>
-            <li><strong>三方比价</strong>：这 4 家<strong>全部属于华住集团</strong>，订房前务必同时打开 <strong>华住会 App + 美团 + 携程</strong> 交叉对比实时价和房态。</li>
-            <li><strong>叠会员权益</strong>：同行 5 人里只要有 <strong>华住会金卡/铂金卡</strong>，优先用本人账号下单——享免费早餐及 <strong>14:00 延迟退房</strong>，搭配 <strong>1/3 下午 14:40 返京</strong> 时间简直绝配！</li>
-          </ul>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div class="pc-block pro" style="margin:0;">
+            <strong>👍 公开口碑亮点（携程/Trip 综合 ~4.6 分）：</strong>
+            <ul>
+              <li><strong>地段极核</strong>：紧邻威高广场步行街，下楼吃喝购物、躲冷吹暖气超级方便，去幸福门/刘公岛码头都很近。</li>
+              <li><strong>地暖与卫生</strong>：冬季带地暖体感暖和，房间干净整洁、床品柔软、热水秒出，服务热情响应快。</li>
+              <li><strong>免费存箱</strong>：非常适合 1/3 退房后轻装玩半天再取箱去威海站。</li>
+            </ul>
+          </div>
+          <div class="pc-block con" style="margin:0;">
+            <strong>⚠ 真实小槽点（入住留意）：</strong>
+            <ul>
+              <li>部分房间隔音一般，或遇周边早间施工声（睡眠浅者入住时备注<strong>安静高楼层内侧</strong>）。</li>
+              <li>酒店早餐品类相对基础，叠加金卡仅 1 份早，强烈推荐去古陌早市吃海菜大包/烤海蛎子。</li>
+            </ul>
+          </div>
         </div>
       </div>
-      <div class="pk-note">
-        * 透明说明：上表地址、开业年份、家庭房面积与口碑来自华住官网、携程、Trip.com 公开数据及 2026 冬季规律；跨年夜/元旦房态紧张时价格可能上浮 20%–50%，且本文未直接抓取美团/携程当日实时锁价，下单前请以实时房型与报价为准。顺带避坑：小红书蒲公英接口搜“威海酒店”近期多为布鲁威斯/火炬八街海边民宿推广软文（已过滤未采信）。
+
+      <div style="margin-top:16px;padding-top:14px;border-top:1px solid #d5e6dc;">
+        <div style="font-size:12.8px;font-weight:800;color:var(--sea-deep);margin-bottom:9px;">🧭 从凯里亚德（公园路 8 号）出发到各关键点距离与方式</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px;">
+          <div class="booked-item"><strong>🚄 威海站（进出站）</strong><br/>约 9 km · 打车 <strong>20–30 min</strong><br/><span style="font-size:11.5px;color:var(--ink-3);">5 人拆 2 车 / 约 6 座（¥40–60/趟）</span></div>
+          <div class="booked-item"><strong>🚗 幸福门银座家居（取还车）</strong><br/>约 1.2 km · 步行 <strong>10–15 min</strong><br/><span style="font-size:11.5px;color:var(--ink-3);">打车 5 min；周六早取车、晚还车</span></div>
+          <div class="booked-item"><strong>⚓ 刘公岛旅游码头（3B）</strong><br/>打车约 <strong>10 min</strong><br/><span style="font-size:11.5px;color:var(--ink-3);">步行约 25 min；无车免找车位</span></div>
+          <div class="booked-item"><strong>🌊 海源公园（3A 首站）</strong><br/>打车约 <strong>10–15 min</strong><br/><span style="font-size:11.5px;color:var(--ink-3);">5 人拆 2 车/6 座下车即拍</span></div>
+          <div class="booked-item"><strong>🛍 威高广场 / 环翠楼</strong><br/>下楼步行 <strong>几分钟即达</strong><br/><span style="font-size:11.5px;color:var(--ink-3);">冷了随时进室内喝热饮回血</span></div>
+        </div>
       </div>
     </div>
 
     <div class="hotel-tips-box">
-      <strong>📋 冬季订威海酒店必查 6 条清单（下单前逐条核对）：</strong>
+      <strong>📋 入住与退房 3 件必办小事：</strong>
       <ul>
-        <li><strong>提前备注晚到</strong>：1/1 约 21:30 到威海站，预计 22:00 前后到店，下单后<strong>致电前台确认保留房间</strong>。</li>
-        <li><strong>确认供暖方式</strong>：问清是<strong>集中供暖 / 地暖</strong>还是只靠老旧空调（海边公寓靠空调冬季容易冷且噪）。</li>
-        <li><strong>家庭房人数与床型核验</strong>：3 位成人入住前电话确认<strong>可登记 3 名成人</strong>、具体床尺寸及早餐份数，防“2大1小”口径加钱。</li>
-        <li><strong>确认有无电梯 & 免费寄存行李</strong>：1/3 退房后大箱子需要免费寄存到中午取完再去威海站；老小区民宿多无电梯。</li>
-        <li><strong>翻近 1 个月实拍差评</strong>：防“假海景/假窗房”（空调外机遮挡）、防窗缝漏风噪音、防热水不稳。</li>
-        <li><strong>元旦房态早锁定</strong>：2027 元旦假期跨年房紧俏，威海站/韩乐坊正规连锁建议尽早锁可免费取消的房型。</li>
+        <li><strong>1/1 晚到备注</strong>：约 21:30 抵威海站、22:00 前后到店，提前致电前台确认保留房间并备注尽量安排<strong>高楼层安静房</strong>。</li>
+        <li><strong>早餐与补给</strong>：家庭房金卡仅含 1 份早/天，1/1 晚可在周边便利店给另两位男生备好干粮，或 1/3 早去古陌早市现吃。</li>
+        <li><strong>1/3 退房存箱</strong>：早上出门前直接办理退房，把 5 人行李免费寄存在前台，玩完海源线或刘公岛再回酒店取箱直奔威海站（13:55 前进站）。</li>
       </ul>
     </div>
   </section>
